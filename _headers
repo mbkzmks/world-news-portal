@@ -12,6 +12,6 @@
 /ads/banner/
   ! Content-Security-Policy
   ! X-Frame-Options
-  Content-Security-Policy: default-src 'none'; script-src 'self' https://adm.shinobi.jp https://admax.cnobi.jp https://sync.shinobi.jp https://dmp.im-apps.net 'unsafe-inline'; style-src 'unsafe-inline'; img-src https://admax.cnobi.jp https://*.shinobi.jp https://*.ninja.co.jp data:; connect-src https://adm.shinobi.jp https://dmp.im-apps.net; frame-src 'self' https://*.shinobi.jp https://*.ninja.co.jp; object-src 'none'; base-uri 'none'; frame-ancestors 'self'; form-action 'none'
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://*.shinobi.jp https://admax.cnobi.jp https://dmp.im-apps.net https://*.ad-stir.com https://*.mediago.io 'unsafe-inline'; style-src 'unsafe-inline' https://images.mediago.io; img-src https://*.shinobi.jp https://admax.cnobi.jp https://*.ninja.co.jp https://*.ad-stir.com https://*.popin.cc https://*.mediago.io data:; connect-src https://*.shinobi.jp https://admax.cnobi.jp https://dmp.im-apps.net https://*.ad-stir.com https://*.mediago.io https://*.popin.cc; frame-src 'self' https://*.shinobi.jp https://admax.cnobi.jp https://*.ninja.co.jp https://*.ad-stir.com https://*.criteo.com; object-src 'none'; base-uri 'none'; frame-ancestors 'self'; form-action 'none'
   X-Robots-Tag: noindex, nofollow
   Cache-Control: no-cache
