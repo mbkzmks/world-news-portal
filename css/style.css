@@ -8,7 +8,3 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .site-footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}.site-footer nav a{display:inline-flex;align-items:center;min-height:44px}.site-footer>.container{flex-wrap:wrap}.info-page{max-width:860px;padding-block:40px}.info-page p{font-size:16px;line-height:2}.info-page h2{margin-top:32px}.info-page a{text-decoration:underline}
-
-/* Keep the 300px banner centered independently of small-screen gutters. */
-.admax-banner{width:300px;margin:32px auto;text-align:center;position:relative;left:50%;transform:translateX(-50%);margin-left:0;margin-right:0}.admax-banner>small{display:block;font-size:11px;line-height:24px;color:#68746f}.admax-banner>iframe{display:block;width:300px;height:250px;border:0}
-@media(min-width:561px) and (max-width:820px){.admax-banner{grid-column:1 / -1}}

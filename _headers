@@ -3,7 +3,7 @@
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.open-meteo.com; font-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action https://www.google.com
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.open-meteo.com; font-src 'self'; frame-src 'self' https://world-news-portal.pages.dev; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action https://www.google.com
 
 /data/news.json
   Cache-Control: no-cache, max-age=0, must-revalidate
@@ -12,6 +12,6 @@
 /ads/banner/
   ! Content-Security-Policy
   ! X-Frame-Options
-  Content-Security-Policy: default-src 'none'; script-src 'self' https://*.shinobi.jp https://admax.cnobi.jp https://dmp.im-apps.net https://*.ad-stir.com https://*.mediago.io 'unsafe-inline'; style-src 'unsafe-inline' https://images.mediago.io; img-src https://*.shinobi.jp https://admax.cnobi.jp https://*.ninja.co.jp https://*.ad-stir.com https://*.popin.cc https://*.mediago.io data:; connect-src https://*.shinobi.jp https://admax.cnobi.jp https://dmp.im-apps.net https://*.ad-stir.com https://*.mediago.io https://*.popin.cc; frame-src 'self' https://*.shinobi.jp https://admax.cnobi.jp https://*.ninja.co.jp https://*.ad-stir.com https://*.criteo.com; object-src 'none'; base-uri 'none'; frame-ancestors 'self'; form-action 'none'
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://*.shinobi.jp https://admax.cnobi.jp https://dmp.im-apps.net https://*.ad-stir.com https://*.mediago.io 'unsafe-inline'; style-src 'unsafe-inline' https://images.mediago.io; img-src https://*.shinobi.jp https://admax.cnobi.jp https://*.ninja.co.jp https://*.ad-stir.com https://*.popin.cc https://*.mediago.io data:; connect-src https://*.shinobi.jp https://admax.cnobi.jp https://dmp.im-apps.net https://*.ad-stir.com https://*.mediago.io https://*.popin.cc; frame-src 'self' https://*.shinobi.jp https://admax.cnobi.jp https://*.ninja.co.jp https://*.ad-stir.com https://*.criteo.com; object-src 'none'; base-uri 'none'; frame-ancestors 'self' https://worldnewsportal.aipopcorn.jp; form-action 'none'
   X-Robots-Tag: noindex, nofollow
   Cache-Control: no-cache

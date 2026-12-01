@@ -19,3 +19,4 @@
 - 広告専用のnoindexページをsandbox付きiframeで読み込む。広告に必要なインライン処理と確認済み配信ホストは専用ページだけで許可し、本文のCSPは維持する。
 - document.writeを使う配信タグは同期読込を維持する。広告未配信でも本体の操作を妨げない。
 - 配信タグの302転送先admax.cnobi.jp、および本体の実広告DOMで確認した忍者の配信・同期・パスバック、AdStir、MediaGo/popInのホストを広告用CSPへ限定許可する。配信先変更時は本番描画を再点検する。
+- 広告iframeは既存Cloudflare既定ドメインの別オリジンから配信する。AdMaxが内部iframeへ書き込めるようallow-same-originを付けるが、本文とは別オリジンのため入力DOMへアクセスできない。参照元はoriginだけ渡す。
