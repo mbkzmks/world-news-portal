@@ -3,7 +3,15 @@
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.open-meteo.com; font-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action https://www.google.com
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.open-meteo.com; font-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action https://www.google.com
 
 /data/news.json
   Cache-Control: no-cache, max-age=0, must-revalidate
+
+# Vendor inline markup is permitted only in the sandboxed banner document.
+/ads/banner/
+  ! Content-Security-Policy
+  ! X-Frame-Options
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://adm.shinobi.jp https://dmp.im-apps.net 'unsafe-inline'; style-src 'unsafe-inline'; img-src https://*.shinobi.jp https://*.ninja.co.jp data:; connect-src https://adm.shinobi.jp https://dmp.im-apps.net; frame-src https://*.shinobi.jp https://*.ninja.co.jp; object-src 'none'; base-uri 'none'; frame-ancestors 'self'; form-action 'none'
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-cache
