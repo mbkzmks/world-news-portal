@@ -1,7 +1,367 @@
 {
-  "updatedAt": "2026-12-06T20:34:13.883Z",
+  "updatedAt": "2026-12-07T08:16:52.480Z",
   "isSample": false,
   "articles": [
+    {
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-govt-to-identify-additional-drought-hit-mandals/article71784659.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-07T08:12:20.000Z",
+      "originalTitle": "Telangana Govt to identify additional drought-hit mandals",
+      "title": "Telangana Govt to identify additional drought-hit mandals",
+      "summary": "Telangana Cabinet decided to have the drought-related losses reassessed in accordance with the revised guidelines issued by the 16th Finance Commission and submit fresh reports to the Centre",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.thehindu.com/entertainment/movies/makkal-kaavalan-controversy-ambedkar-manikandan-censor-board-cbfc-pa-ranjith/article71786133.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-07T08:08:42.000Z",
+      "originalTitle": "‘Makkal Kaavalan’ row: Controversy erupts over censoring Ambedkar’s name in Manikandan’s film",
+      "title": "‘Makkal Kaavalan’ row: Controversy erupts over censoring Ambedkar’s name in Manikandan’s film",
+      "summary": "Netizens have called the censorship as ironical, given that the film speaks about the trials and tribulations that a man named after an anti-caste revolutionary like Ambedkar goes through in a casteist society",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/telangana/invest-telangana-global-summit-hyderabad-live-updates-december-7-2026/article71785729.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-07T08:04:27.000Z",
+      "originalTitle": "Invest Telangana Global Summit in Hyderabad LIVE: CM Revanth Reddy will unveil 13 new policies",
+      "title": "Invest Telangana Global Summit in Hyderabad LIVE: CM Revanth Reddy will unveil 13 new policies",
+      "summary": "Union Defence Minister Rajnath Singh will visit the Telangana Pavilion and inaugurate the ‘Experience Telangana’ exhibition along with the Chief Minister",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/this-is-a-promise-rahul-gandhis-direct-message-to-yogi-adityanath-over-uppsc-exam-boycott/articleshow/136518975.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-07T07:51:40.000Z",
+      "originalTitle": "'This is a promise': Rahul Gandhi's direct message to Yogi Adityanath over UPPSC exam 'boycott'",
+      "title": "'This is a promise': Rahul Gandhi's direct message to Yogi Adityanath over UPPSC exam 'boycott'",
+      "summary": "",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.arabnews.com/saudi-arabia/saudi-rider-sara-jedea-trades-show-jumping-for-dressage-on-road-to-los-angeles-3013339",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-07T07:49:21.000Z",
+      "originalTitle": "Saudi rider Sara Jedea trades show jumping for dressage on road to Los Angeles",
+      "title": "Saudi rider Sara Jedea trades show jumping for dressage on road to Los Angeles",
+      "summary": "With fewer than two years to go until the Los Angeles Olympics, Saudi rider Sara Jedea is hoping to qualify for the event in a new discipline. When Arab News first profiled her in 2022, Jedea was a show jumper. She has since moved to dressa",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/7/an-eisenkot-israeli-govt-offers-little-hope-of-change-for-palestinians?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-07T07:47:59.000Z",
+      "originalTitle": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
+      "title": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
+      "summary": "Analysts say a new Eisenkot-led Israeli government offers a managed occupation, but little else for Palestinians.",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-07T07:47:28.000Z",
+      "originalTitle": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+      "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+      "summary": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.arabnews.com/entertainment/evanescence-to-headline-2027-abu-dhabi-grand-prix-after-race-concert-3015510",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-07T07:47:23.000Z",
+      "originalTitle": "Evanescence to headline 2027 Abu Dhabi Grand Prix after-race concert",
+      "title": "Evanescence to headline 2027 Abu Dhabi Grand Prix after-race concert",
+      "summary": "DUBAI: US rock band Evanescence have been announced as the first headliners for the 2027 Abu Dhabi Formula One Grand Prix after-race concerts. The two-time Grammy Award-winning band will take to the stage at Etihad Live on Yas Island on Dec",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.arabnews.com/sport/2nd-race-to-offer-kentucky-derby-pathway-increased-saudi-derby-points-3015507",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-07T07:47:10.000Z",
+      "originalTitle": "2nd race to offer Kentucky Derby pathway, increased Saudi Derby Points",
+      "title": "2nd race to offer Kentucky Derby pathway, increased Saudi Derby Points",
+      "summary": "RIYADH: A second race in Saudi Arabia will offer the chance to earn points for the prestigious Kentucky Derby, with the Saudi 2000 Guineas incorporated into The Road to Kentucky. The 1,600m event at King Abdulaziz Racecourse on Jan. 8 next ",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.arabnews.com/sport/dubai-capitals-edge-defending-champions-desert-vipers-by-4-runs-3015506",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-07T07:44:04.000Z",
+      "originalTitle": "Dubai Capitals edge defending champions Desert Vipers by 4 runs",
+      "title": "Dubai Capitals edge defending champions Desert Vipers by 4 runs",
+      "summary": "DUBAI: Dubai Capitals held their nerve to beat defending champions Desert Vipers by four runs in DP World ILT20 Season 5 at the Dubai International Stadium on Sunday. The result lifted the Capitals to fourth in the table with six points fro",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.arabnews.com/middle-east/fighting-in-southern-somali-city-of-baidoa-kills-at-least-40-residents-say-3015520",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-07T07:41:30.000Z",
+      "originalTitle": "Fighting in southern Somali city of Baidoa kills at least 40, residents say",
+      "title": "Fighting in southern Somali city of Baidoa kills at least 40, residents say",
+      "summary": "Clashes erupted in Baidoa between Somali federal forces and a militia, resulting in at least 40 deaths. Federal troops had taken control of the city earlier this year after opposing forces battled for power.",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-07T07:26:23.000Z",
+      "originalTitle": "Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’",
+      "title": "Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’",
+      "summary": "Itamar Ben-Gvir has accused prime minister-designate Gadi Eisenkot of forming a government with ‘terror supporters’.",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/elephants-teeth-tejashwi-targets-delimitation-bill-in-bihar-assembly-as-rjd-faces-cross-voting-heat/articleshow/136518309.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-07T07:10:40.000Z",
+      "originalTitle": "'Elephant's teeth': Tejashwi targets delimitation Bill in Bihar assembly as RJD faces cross-voting heat",
+      "title": "'Elephant's teeth': Tejashwi targets delimitation Bill in Bihar assembly as RJD faces cross-voting heat",
+      "summary": "",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-07T07:09:40.000Z",
+      "originalTitle": "Gambia’s Barrow wins third term despite broken term-limit pledge",
+      "title": "Gambia’s Barrow wins third term despite broken term-limit pledge",
+      "summary": "Gambian President Adama Barrow has won a third term, nearly a decade after promising a short transitional presidency.",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-07T07:06:04.000Z",
+      "originalTitle": "Nipah virus alert issued in southern India amid new infections",
+      "title": "Nipah virus alert issued in southern India amid new infections",
+      "summary": "Telangana authorities issue warning as new cases emerge linked to contaminated palm toddy consumption.",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.euronews.com/2026/12/07/how-does-eu-law-influence-football-ask-the-euronews-ai-chatbot",
+      "region": "eu",
+      "source": "Euronews",
+      "publishedAt": "2026-12-07T07:00:36.000Z",
+      "originalTitle": "How does EU law influence football? Ask the Euronews AI chatbot",
+      "title": "How does EU law influence football? Ask the Euronews AI chatbot",
+      "summary": "The Union of European Clubs (UEC) asked the EU Commission to investigate UEFA’s relationship to European Football Clubs (EFC), alleging a breach of EU law. But how does the EU regulate football? Ask the Euronews AI chatbot.",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/east-asia/taiwan-reviews-chip-export-controls-nvidia-scandal-6609616",
+      "region": "sea",
+      "source": "CNA",
+      "publishedAt": "2026-12-07T06:46:14.000Z",
+      "originalTitle": "Taiwan reviews chip export controls after Nvidia scandal",
+      "title": "Taiwan reviews chip export controls after Nvidia scandal",
+      "summary": "Taiwan is where Nvidia's industry-leading AI semiconductors are manufactured and assembled into servers destined for global data centres.",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377103/china-slams-baseless-us-defends-water-cannon-clash-philippine-coastguard",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-07T06:41:46.000Z",
+      "originalTitle": "China slams ‘baseless’ US, defends water cannon clash with Philippine coastguard",
+      "title": "China slams ‘baseless’ US, defends water cannon clash with Philippine coastguard",
+      "summary": "China has defended its use of a water cannon in a confrontation with the Philippine coastguard over the weekend and condemned the US for making “baseless accusations” against what it called legitimate marine scientific research. This came a",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.aljazeera.com/opinions/2026/12/7/the-democrats-have-a-chance-to-rebuild-us-higher-education?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-07T06:38:16.000Z",
+      "originalTitle": "The Democrats have a chance to rebuild US higher education",
+      "title": "The Democrats have a chance to rebuild US higher education",
+      "summary": "The Democratic Party laid the ground for Trump’s crackdown on universities. It now has a chance to redeem itself.",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/sc-makes-bilkis-bano-party-in-appeals-filed-by-gujarat-riots-gangrape-convicts/articleshow/136517383.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-07T06:29:44.000Z",
+      "originalTitle": "SC makes Bilkis Bano party in appeals filed by Gujarat riots gangrape convicts",
+      "title": "SC makes Bilkis Bano party in appeals filed by Gujarat riots gangrape convicts",
+      "summary": "",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/taunted-for-taking-cab-to-mp-assembly-bjp-mla-buys-scooty-on-emi-gets-stolen/articleshow/136516786.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-07T06:21:56.000Z",
+      "originalTitle": "Taunted for taking cab to MP assembly, BJP MLA buys scooty on EMI; gets stolen",
+      "title": "Taunted for taking cab to MP assembly, BJP MLA buys scooty on EMI; gets stolen",
+      "summary": "",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/asia/indonesia-evacuating-hundreds-riots-papua-6609531",
+      "region": "sea",
+      "source": "CNA",
+      "publishedAt": "2026-12-07T06:02:00.000Z",
+      "originalTitle": "Indonesia says evacuating hundreds from riot-hit Papuan cities",
+      "title": "Indonesia says evacuating hundreds from riot-hit Papuan cities",
+      "summary": "More than 11,000 people have been displaced by the unrest, which erupted after a deadly attack on a university residence for Papuan students in Sulawesi.",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/article/3377084/snowstorm-aftermath-grounds-more-330-flights-chinas-capital-monday",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-07T06:00:19.000Z",
+      "originalTitle": "Snowstorm aftermath grounds more than 330 flights from China’s capital on Monday",
+      "title": "Snowstorm aftermath grounds more than 330 flights from China’s capital on Monday",
+      "summary": "Beijing’s airports were still dealing with numerous cancellations and delays on Monday morning, even as flights began departing after the season’s first significant snowfall blanketed the capital and disrupted operations throughout Sunday. ",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.euronews.com/2026/12/07/conservative-mayor-of-cannes-david-lisnard-could-tie-with-marine-le-pen-in-french-election",
+      "region": "eu",
+      "source": "Euronews",
+      "publishedAt": "2026-12-07T05:59:08.000Z",
+      "originalTitle": "Conservative mayor of Cannes David Lisnard could tie with Marine Le Pen in French election run-off, poll says",
+      "title": "Conservative mayor of Cannes David Lisnard could tie with Marine Le Pen in French election run-off, poll says",
+      "summary": "If Cannes' mayor makes it to the second round of France's presidential elections, they could each win 50% of the vote.",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/double-standards-bjp-targets-rjd-over-womens-quota-as-lalus-family-rift-deepens/articleshow/136516395.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-07T05:54:35.000Z",
+      "originalTitle": "'Double standards': BJP targets RJD over women's quota as Lalu's family rift deepens",
+      "title": "'Double standards': BJP targets RJD over women's quota as Lalu's family rift deepens",
+      "summary": "",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/asia/malaysia-exam-paper-leak-teachers-plead-not-guilty-6608736",
+      "region": "sea",
+      "source": "CNA",
+      "publishedAt": "2026-12-07T04:25:00.000Z",
+      "originalTitle": "Malaysia exam paper leak: 3 teachers plead not guilty, court rejects bail",
+      "title": "Malaysia exam paper leak: 3 teachers plead not guilty, court rejects bail",
+      "summary": "Education Minister Fadhlina Sidek announced tighter security measures, including staff rotations every three to five years, biometric access controls and enhanced CCTV monitoring.",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/asia/malaysia-anwar-ron95-petrol-price-subsidy-6609096",
+      "region": "sea",
+      "source": "CNA",
+      "publishedAt": "2026-12-07T04:16:00.000Z",
+      "originalTitle": "Anwar says Malaysia’s subsidised petrol cheaper than that of oil-producing Arab countries",
+      "title": "Anwar says Malaysia’s subsidised petrol cheaper than that of oil-producing Arab countries",
+      "summary": "“Which country is willing and bold enough to lower petrol prices to RM1.99 per litre like Malaysia? … Brunei does, yes, but the others do not,” says Malaysian Prime Minister Anwar.",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/military/article/3377074/chinese-arms-makers-rebound-corruption-probes-global-revenues-hit-record",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-07T04:12:36.000Z",
+      "originalTitle": "Chinese arms makers rebound from corruption probes as global revenues hit record",
+      "title": "Chinese arms makers rebound from corruption probes as global revenues hit record",
+      "summary": "Combined revenues of eight Chinese companies ranked among the world’s top 100 arms contractors rose in 2025, recovering from the previous year’s notable dip linked to Beijing’s corruption investigations, according to a Swedish think tank. T",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-07T04:03:23.000Z",
+      "originalTitle": "For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy",
+      "title": "For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy",
+      "summary": "Senator Chuck Schumer, who said he will not seek re-election in 2028, was the first Jewish leader of the Senate. Other Jews, some of whom disagree with him on Israel, are now influential in the Senate and beyond.",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/science/article/3377020/china-sends-mice-orbit-world-first-wireless-brain-experiment",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-07T03:00:10.000Z",
+      "originalTitle": "China sends mice into orbit for world-first wireless brain experiment",
+      "title": "China sends mice into orbit for world-first wireless brain experiment",
+      "summary": "China has sent four mice into orbit – two carrying wireless brain implants – in what researchers describe as the world’s first experiment to record brain activity wirelessly from animals in space. The mission is aimed at helping scientists ",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/asia/search-missing-malaysia-airlines-mh370-plane-resumes-6607581",
+      "region": "sea",
+      "source": "CNA",
+      "publishedAt": "2026-12-07T02:17:00.000Z",
+      "originalTitle": "Malaysia confirms search for missing flight MH370 underway",
+      "title": "Malaysia confirms search for missing flight MH370 underway",
+      "summary": "The renewed search for missing MH370 comes more than 12 years after the Malaysia Airlines plane disappeared with 239 people on board, leaving families still waiting for answers.",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/politics/article/3377050/ex-public-security-official-meng-qingfeng-who-led-operation-fox-hunt-under-investigation",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-07T01:32:35.000Z",
+      "originalTitle": "Ex-public security official Meng Qingfeng, who led Operation Fox Hunt, under investigation",
+      "title": "Ex-public security official Meng Qingfeng, who led Operation Fox Hunt, under investigation",
+      "summary": "Meng Qingfeng, a former vice-minister of public security who oversaw Beijing’s campaign to track down fugitive officials, is under investigation for suspected “serious violations of discipline and the law” – a phrase often used to signal a ",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://en.mercopress.com/2026/12/07/canadian-pilot-who-dropped-leaflets-over-havana-missing-after-crash-in-the-everglades?utm_source=feed&utm_medium=rss&utm_content=latin-america&utm_campaign=rss",
+      "region": "latam",
+      "source": "MercoPress",
+      "publishedAt": "2026-12-07T01:30:00.000Z",
+      "originalTitle": "Canadian pilot who dropped leaflets over Havana missing after crash in the Everglades",
+      "title": "Canadian pilot who dropped leaflets over Havana missing after crash in the Everglades",
+      "summary": "Canadian pilot Steven Mylrea, 37, who on Friday flew over Havana without authorisation and dropped leaflets against the Cuban government, is missing after his ultralight aircraft crashed on Sunday night somewhere in Everglades National Park",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/06/us/roscoes-house-chicken-waffles-closes.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-07T00:32:34.000Z",
+      "originalTitle": "Roscoe’s House of Chicken ’n Waffles Closes All Locations",
+      "title": "Roscoe’s House of Chicken ’n Waffles Closes All Locations",
+      "summary": "The chain, visited by presidents and musicians, was a beacon of Black culture and a go-to for soul food in the Los Angeles area. But it was mired in a long-running bankruptcy case and ran out of time and money.",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/06/us/politics/schumer-political-career-timeline.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-06T22:43:12.000Z",
+      "originalTitle": "A Timeline of Chuck Schumer’s Long Political Career",
+      "title": "A Timeline of Chuck Schumer’s Long Political Career",
+      "summary": "Senator Chuck Schumer of New York has spent nearly 50 years in Congress, rising to become the top Senate Democrat. Here are some of his career milestones.",
+      "translationStatus": "original"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-06T22:42:13.000Z",
+      "originalTitle": "Senator Chuck Schumer Announces Retirement Plan: What to Know",
+      "title": "Senator Chuck Schumer Announces Retirement Plan: What to Know",
+      "summary": "Politicians offered praise, while the open Senate seat will be a big target for both parties, as will his Democratic leadership position.",
+      "translationStatus": "original"
+    },
     {
       "url": "https://www.arabnews.com/motorsport/tearful-verstappen-ends-season-with-record-sixth-win-at-abu-dhabi-3015478",
       "region": "mideast",
@@ -840,366 +1200,6 @@
       "originalTitle": "Cartoon by Amjad Rasmi. (Courtesy of Asharq Al-Awsat)",
       "title": "アムジャド・ラスミによる漫画。 (アシャルク・アル・アウサット氏提供)",
       "summary": "アムジャド・ラスミによる漫画。 (アシャルク・アル・アウサット氏提供)",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/middle-east/greek-orthodox-patriarchate-joins-diplomatic-parliamentary-efforts-in-brussels-to-safeguard-christian-presence-in-holy-land-3015371",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-05T20:08:55.000Z",
-      "originalTitle": "Greek Orthodox Patriarchate joins diplomatic, parliamentary efforts in Brussels to safeguard Christian presence in Holy Land",
-      "title": "ギリシャ正教総主教庁、聖地におけるキリスト教徒の存在を守るためブリュッセルでの外交・議会の取り組みに参加",
-      "summary": "アンマン：ギリシャ正教エルサレム総主教庁は先週、聖地における歴史的なキリスト教の存在を保護し、聖霊を守ることを目的としたブリュッセルでの一連の外交、議会、教会会議に参加した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-05T20:07:27.000Z",
-      "originalTitle": "Army Set to Execute Nidal Hasan by Firing Squad",
-      "title": "陸軍、銃殺隊によるニダル・ハサン処刑へ",
-      "summary": "最高裁判所はハサン氏に代わって介入することを拒否し、土曜日にテキサス州フォートフッドで銃殺隊が同氏を射殺する予定だった。死刑執行は事前にライブストリーミングされるように設定されていた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-05T20:06:41.000Z",
-      "originalTitle": "Is Iran’s influence weakening in Iraq?",
-      "title": "イラクにおけるイランの影響力は弱まっていますか?",
-      "summary": "石油と武器の国家管理を求める動きにより、テヘランとの緊張が高まる。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/football/palace-suffer-more-late-pain-to-leave-emotional-frank-still-without-win-3015375",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-05T20:03:12.000Z",
-      "originalTitle": "Palace suffer more late pain to leave emotional Frank still without win",
-      "title": "パレスは感情的なフランクをまだ勝てずに残すため、さらなる痛みに苦しんでいます",
-      "summary": "バーミンガム（英国）：最下位クラブのクリスタル・パレスの新監督トーマス・フランクは、土曜日にアストン・ヴィラとの試合で3点のリードを破って3-3引き分けたため、初勝利を待つことになったが、チームは今週2度目で重要な勝ち点を落とした。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-05T19:58:32.000Z",
-      "originalTitle": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
-      "title": "フォートフッド射手のニダル・ハサンが銃殺隊により処刑される",
-      "summary": "2009年に13人を殺害した元陸軍精神科医ニダル・マリク・ハサンがテキサス州フォートフッドで射殺された。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-05T19:56:43.000Z",
-      "originalTitle": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
-      "title": "セルビア次期政府はイスラエルへの武器輸出を阻止しないと学生運動が発言",
-      "summary": "学生リストのメンバーらはパレスチナ大使に対し、イスラエルのガザ戦争を大量虐殺と分類する政策を提唱すると伝えた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/motorsport/isack-hadjar-credits-mid-season-break-for-maiden-pole-in-abu-dhabi-3015374",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-05T19:53:16.000Z",
-      "originalTitle": "Isack Hadjar credits mid-season break for maiden pole in Abu Dhabi",
-      "title": "アイザック・ハジャル、シーズン半ばの休暇でアブダビ初ポールポジション獲得を称賛",
-      "summary": "アブダビ：アイザック・ハジャールは、日曜日のシーズン最終戦アブダビGPで自身初のポールポジションを獲得し、手首の骨折から回復するためにシーズン半ばに強制休暇をとったことでパフォーマンスレベルが向上したと語った。 22歳のフランス人選手グラブ",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/football/schick-sends-leverkusen-second-as-bundesliga-chasers-slip-up-3015373",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-05T19:47:55.000Z",
-      "originalTitle": "Schick sends Leverkusen second as Bundesliga chasers slip up",
-      "title": "ブンデスリーガ追撃者が遅れを見せる中、シックがレバークーゼンを2位に送る",
-      "summary": "パトリック・シックのハットトリックにより、バイエル・レバークーゼンはボルシア・メンヒェングラートバッハに対して3-1で勝利し、ブンデスリーガで2位に浮上した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/west-bengal/64-rescued-from-bonded-labour-like-condition-in-bengal-over-past-six-months/article71781476.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-05T19:43:09.000Z",
-      "originalTitle": "64 rescued from bonded labour like condition in Bengal over past six months",
-      "title": "ベンガルで過去6か月間で64人が強制労働のような状態から救出",
-      "summary": "これらの救出は、西ベンガル州のいくつかの地区にわたる州のレンガ窯、魚網製造施設、マカナプランテーション、冷蔵倉庫、その他の産業施設から地区行政によって実施された。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-05T19:42:57.000Z",
-      "originalTitle": "December 6 deadline looms for Israel’s government: Where do things stand?",
-      "title": "イスラエル政府には12月6日の期限が迫る：現状はどうなっているのか？",
-      "summary": "アイゼンコット氏はイスラエル大統領に政府を樹立した旨を伝えると予想されている。超正統派政党とアラブ政党がその運命を握っている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban-2?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-05T19:40:40.000Z",
-      "originalTitle": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
-      "title": "活動家らがメタ眼鏡の禁止を求めてレイバンの偽店舗をオープン",
-      "summary": "活動家グループ「Everyone Hates Elon」はアルジャジーラをレイバンの偽店舗に連れ込み、メタグラスの禁止を求めた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-05T19:35:28.000Z",
-      "originalTitle": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
-      "title": "ルイージ・マンジョーネ氏、自身は「英雄ではない」と25年の懲役を求刑",
-      "summary": "ユナイテッドヘルスケアのブライアン・トンプソンCEOを射殺したマンジョーネ氏は、大衆の賞賛は「不当で見当違い」だと述べた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/states-scramble-to-be-first-to-ratify-delimitation-women-quota-bill/articleshow/136488985.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-05T19:30:57.000Z",
-      "originalTitle": "States scramble to be first to ratify delimitation-women quota bill",
-      "title": "各国が女性割り当て制限法案の最初の批准を目指して競う",
-      "summary": "インドの少なくとも7つの州が2026年憲法（修正第132条）法案を批准する予定である。この法案は境界線と女性の割当てに関するものであり、ロク・サバ州とラジャ・サバ州によって可決された。承認にはアプリが必要です",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-05T19:27:13.000Z",
-      "originalTitle": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
-      "title": "「私は決して英雄ではありません。」ルイージ・マンジョーネ、判決前に謝罪文を書く",
-      "summary": "マンジョーネ氏は土曜日の裁判所への提出文書で、自身に対するいかなる賞賛も「不当で見当違い」だと述べた。彼の弁護士は25年以下の懲役を求めている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/cities/chennai/activists-urge-cm-to-opt-for-mechanical-elephants-in-temples/article71781650.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-05T19:22:40.000Z",
-      "originalTitle": "Activists urge CM to opt for mechanical elephants in temples",
-      "title": "活動家らは寺院に機械象を設置するようCMに要請",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/two-ias-officers-move-madras-high-court-seeking-documents-in-9825-crore-corporation-tender-irregularities-case/article71780852.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-05T19:19:18.000Z",
-      "originalTitle": "Two IAS officers move Madras High Court seeking documents in ₹98.25-crore Corporation tender irregularities case",
-      "title": "IAS職員2名が982億5,000万ルピーの企業入札不正事件で文書を求めてマドラス高等裁判所に移送",
-      "summary": "K.S.カンダサミー氏とK.ヴィジャヤカルティケヤン氏は裁判所に対し、DVACが要求した文書のコピーを提出せずに告訴状を提出することを差し控えるよう要請した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-objects-to-congress-remarks-against-mps-who-backed-delimitation-bills/article71781670.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-05T19:15:32.000Z",
-      "originalTitle": "Anbumani objects to Congress’ remarks against MPs who backed delimitation Bills",
-      "title": "アンブマニ氏、境界画定法案を支持した議員に対する議会の発言に異議を唱える",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/chennai-mayor-launches-projects-for-children/article71781439.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-05T19:05:15.000Z",
-      "originalTitle": "Chennai Mayor launches projects for children",
-      "title": "チェンナイ市長が子供向けプロジェクトを開始",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/jammu-and-kashmir-cm-omar-abdullah-says-rashids-vote-ruhullahs-exit-helped-bjp-in-delimitation-vote/articleshow/136487735.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-05T18:30:00.000Z",
-      "originalTitle": "Jammu and Kashmir CM Omar Abdullah says Rashid’s vote, Ruhullah’s exit helped BJP in delimitation vote",
-      "title": "ジャンムー・カシミール州のCMオマル・アブドラ氏は、ラシド氏の投票とルフラ氏の離脱がBJPの境界画定投票に貢献したと語る",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/ladakh-lg-thanks-people-for-72-turnout-in-hill-council-polls-says-talks-with-mha-to-resume-on-december-17/articleshow/136487871.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-05T18:30:00.000Z",
-      "originalTitle": "Ladakh LG thanks people for 72% turnout in hill council polls, says talks with MHA to resume on December 17",
-      "title": "ラダックLG、丘陵評議会の投票率72％に感謝、MHAとの協議は12月17日に再開すると発表",
-      "summary": "ラダックでは最近の丘陵開発評議会選挙で71.85％という驚くべき投票率を記録した。 V・K・サクセナ副知事は参加を称賛し、12月17日にラダック代表者との会談が予定されていると発表した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-05T18:25:34.000Z",
-      "originalTitle": "Trump pardons jazz singer Billie Holiday, dozens of others",
-      "title": "トランプ大統領、ジャズ歌手ビリー・ホリデイら数十人を恩赦",
-      "summary": "この影響力のある歌手は、1947年に連邦麻薬有罪判決で懲役1年と1日の判決を受けた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-05T18:18:56.000Z",
-      "originalTitle": "How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing",
-      "title": "グアンタナモの弁護士たちはニダル・ハサンの最後の法廷でどのような結末を迎えたのか",
-      "summary": "カンザスシティの連邦裁判所に彼らが出席していることは、軍における死刑事件がいかに稀であるかを示している。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/fadnavis-completes-two-years-as-maharashtra-cm-promises-faster-development-in-next-three-years/articleshow/136486064.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-05T17:35:56.000Z",
-      "originalTitle": "Fadnavis completes two years as Maharashtra CM: Promises faster development in next three years",
-      "title": "ファドナビス、マハラシュトラ州CMとしての2年間を終了：今後3年間でより迅速な発展を約束",
-      "summary": "デヴェンドラ・ファドナビス氏は、マハーラーシュトラ州首相としての2年間を誇らしげにマークし、政権の重要な成果と願望を強調した。同氏は、今後も続く課題を認識しながら、国民の揺るぎない支援に感謝の意を表した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/watch-rahul-kharge-venugopal-join-congress-leaders-at-ys-sharmilas-daughters-reception/articleshow/136485720.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-05T17:15:26.000Z",
-      "originalTitle": "Watch: Rahul, Kharge, Venugopal join Congress leaders at YS Sharmila's daughter's reception",
-      "title": "動画を見る：ラーフル、カーゲ、ヴェヌゴパルがYSシャルミラの娘のレセプションで議会指導者らに加わる",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-eu-2092-rdf",
-      "region": "eu",
-      "source": "DW",
-      "publishedAt": "2026-12-05T14:44:00.000Z",
-      "originalTitle": "Armenia's draft equality law leaves queer citizens skeptical",
-      "title": "アルメニアの平等法草案、クィア国民に懐疑を残す",
-      "summary": "アルメニアの平等法草案には初めて性的指向が盛り込まれている。パシニャン首相はEUの亡命申請を抑制することが目的だと述べているが、同性愛者のアルメニア人らは、強制執行がなければ何も変わらないと警告している。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-05T14:44:00.000Z",
-      "originalTitle": "Military’s Firing Squad Follows a Contentious Period of Executions in U.S.",
-      "title": "米国で物議をかもした処刑期間を経て、軍の銃殺隊が活動",
-      "summary": "クリスタ・パイクの死刑執行が失敗したことで、全米の死刑に対する注目が改めて高まった。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-05T14:22:41.000Z",
-      "originalTitle": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
-      "title": "アトランタの地域社会は、フロリダの海岸を襲った嵐からまだ立ち直りつつある",
-      "summary": "フロリダの海岸から遠く離れた内陸のコミュニティは、熱帯低気圧デビーによって引き起こされた洪水からまだ回復中です。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.scmp.com/news/china/military/article/3376969/chinas-interest-trimaran-warships-deepens-satellite-spots-new-vessel",
-      "region": "china",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-05T14:00:09.000Z",
-      "originalTitle": "China’s interest in trimaran warships deepens as satellite spots new vessel",
-      "title": "衛星が新型艦艇を発見し、トリマラン軍艦に対する中国の関心が深まる",
-      "summary": "自律航行と無人航行システムの進歩により軍艦の設計、乗組員、武装のあり方が再構築される中、中国はトリマラン（3つの船体を持つ船舶）の軍事用途の拡大を模索している。こうした技術開発は、",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-eu-2092-rdf",
-      "region": "eu",
-      "source": "DW",
-      "publishedAt": "2026-12-05T13:45:00.000Z",
-      "originalTitle": "'Act now' on AI weapons threat, warns UK spy chief",
-      "title": "AI兵器の脅威に「今すぐ行動せよ」英国スパイ長官が警告",
-      "summary": "MI6長官のブレーズ・メトレウェリ氏はカタールの安全保障フォーラムで、世界は「これから広範で複雑なサイバー混乱の時代」が訪れることを予期すべきだと述べた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.scmp.com/news/china/science/article/3376984/chinas-tianwen-2-probe-collects-first-samples-near-earth-asteroid-2016-ho3",
-      "region": "china",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-05T13:21:48.000Z",
-      "originalTitle": "China’s Tianwen-2 probe collects first samples from near-Earth asteroid 2016 HO3",
-      "title": "中国の天文2号探査機、地球近傍小惑星2016 HO3から最初のサンプルを収集",
-      "summary": "国家宇宙機関によると、中国の天文2号探査機は、地球の準衛星である小惑星2016 HO3から最初のサンプルを収集した。この偉業は、米国と日本に加わって中国政府が推進する画期的な出来事となる。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376979/chefs-new-york-subway-murder-sparks-widespread-grief-and-anger-chinese-social-media",
-      "region": "china",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-05T13:00:10.000Z",
-      "originalTitle": "Chef’s New York subway killing sparks widespread grief and anger on Chinese social media",
-      "title": "ニューヨーク地下鉄でのシェフ殺害事件、中国のソーシャルメディアで悲しみと怒りが広がる",
-      "summary": "ニューヨークの地下鉄襲撃事件で42歳の中国生まれのシェフが死亡したことは、ネット上で悲しみと怒りの広がりを引き起こし、海外の華人の脆弱性、青少年犯罪などの問題に対する懸念が高まっている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.bangkokpost.com/world/3367034/canadian-pm-to-be-awarded-charlemagne-prize",
-      "region": "sea",
-      "source": "Bangkok Post",
-      "publishedAt": "2026-12-05T12:45:00.000Z",
-      "originalTitle": "Canadian PM to be awarded Charlemagne Prize",
-      "title": "カナダ首相、シャルルマーニュ賞を受賞へ",
-      "summary": "アーヘン（ドイツ）－カナダのマーク・カーニー首相が、欧州連合との緊密な関係を築く努力が評価され、シャルルマーニュ賞を受賞すると主催者が土曜日に発表した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6065797/what-to-do-with-a-30-foot-sinkhole-a-massachusetts-town-made-it-a-tourist-attraction",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-05T12:40:04.000Z",
-      "originalTitle": "What to do with a 30-foot sinkhole? A Massachusetts town made it a tourist attraction",
-      "title": "30フィートの陥没穴をどうするか?マサチューセッツ州の町が観光名所に",
-      "summary": "あなたの街に陥没穴が現れたらどうすればよいでしょうか?マサチューセッツ州イーストハンプトンは、その約 30 フィートの空間を観光名所にしました。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6063910/trump-visits-chipmaking-site-after-jensen-huang-faces-bipartisan-scrutiny",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-05T12:40:00.000Z",
-      "originalTitle": "Trump visits chipmaking site after Jensen Huang faces bipartisan scrutiny",
-      "title": "ジェンセン・ファン氏が超党派の監視にさらされた後、トランプ大統領が半導体製造現場を訪問",
-      "summary": "トランプ大統領は、主要な半導体メーカー、エヌビディアのジェンセン・フアン最高経営責任者（CEO）に対する超党派の監視に傷ついた後、主要な半導体製造工場を訪問した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.batimes.com.ar/news/economy/dollar-flight-from-banks-reaches-highest-level-in-a-year.phtml",
-      "region": "latam",
-      "source": "Buenos Aires Times",
-      "publishedAt": "2026-12-05T12:27:37.000Z",
-      "originalTitle": "Dollar flight from banks reaches highest level in a year",
-      "title": "銀行からのドル流出が年間最高水準に達する",
-      "summary": "根強い外貨需要、ミレイ氏の再選への懸念、金融システムに貯蓄を維持することへの懸念の中、10月には約11億米ドルが銀行から流出した。リーマス",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.batimes.com.ar/news/economy/lula-and-milei-bring-their-feud-to-a-fracturing-mercosur.phtml",
-      "region": "latam",
-      "source": "Buenos Aires Times",
-      "publishedAt": "2026-12-05T12:16:21.000Z",
-      "originalTitle": "Lula and Milei bring their feud to a fracturing Mercosur",
-      "title": "ルーラとミレイ、亀裂が入るメルコスールに確執をもたらす",
-      "summary": "今年初めにイデオロギー上の対立が外交危機に発展して以来、両大統領がモンテビデオで初めて対面する。昨年とは異なり、彼らは相手の存在をぎこちなく認めることさえできなかった",
       "translationStatus": "translated"
     }
   ]
