@@ -1,7 +1,517 @@
 {
-  "updatedAt": "2026-12-09T11:27:42.890Z",
+  "updatedAt": "2026-12-10T03:05:46.982Z",
   "isSample": false,
   "articles": [
+    {
+      "url": "https://www.thehindu.com/news/national/pavan-kapoor-succeeds-vikram-misri-as-next-foreign-secretary/article71796597.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-10T02:56:49.000Z",
+      "originalTitle": "Pavan Kapoor, Deputy NSA and former Ambassador to Russia, appointed Foreign Secretary",
+      "title": "NSA副官で元駐ロシア大使のパヴァン・カプール氏が外務大臣に任命",
+      "summary": "カプール氏は12月30日にミスリ氏の後任となり、木曜日からはモディ首相とともに4か国を歴訪する予定",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-departure-statement-czech-us-canada-belgium/article71798197.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-10T02:53:01.000Z",
+      "originalTitle": "Will deepen India's strategic, economic ties: PM Modi kicks off four-nation tour",
+      "title": "インドの戦略的、経済的関係を深める：モディ首相、4カ国歴訪を開始",
+      "summary": "首相は退任声明の中で、米国マイアミでのサミットで成長、エネルギー、イノベーションに関するインドの視点を共有し、他のG20加盟国と協力することを楽しみにしていると述べた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/09/us/california-coastal-commission-trump.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-10T02:49:04.000Z",
+      "originalTitle": "Trump Halts Funding for California Coastal Commission, Escalating a Feud",
+      "title": "トランプ氏、カリフォルニア沿岸委員会への資金提供を停止、対立激化",
+      "summary": "トランプ政権は、州委員会が海洋石油の需要を無視し、政治的偏見を示していると非難した。ギャビン・ニューサム知事は、州は「後退しない」と述べ、この動きを批判した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/fishermen-seek-exclusive-fishing-rights-up-to-100-nautical-miles/article71796554.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-10T02:45:50.000Z",
+      "originalTitle": "Fishermen seek exclusive fishing rights up to 100 nautical miles",
+      "title": "漁師たちは最大100海里の独占的漁業権を求めている",
+      "summary": "参加者らは、タミル・ナドゥ州の1リットルあたり18ルピーとアンドラプラデーシュ州の9ルピーの差を指摘し、州全体で一律のディーゼル補助金を求めた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-10T02:36:28.000Z",
+      "originalTitle": "Iraq bans Grand Theft Auto VI",
+      "title": "イラク、グランド・セフト・オートVIを禁止",
+      "summary": "同国のメディア規制当局は、社会と子供たちは「有害な」コンテンツから守られなければならないと述べている。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/video/thailand/3369881/preparations-under-way-for-queen-sirikits-royal-funeral-processions-in-bangkok-thailand",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2026-12-10T02:34:00.000Z",
+      "originalTitle": "Preparations under way for Queen Sirikit’s royal funeral processions",
+      "title": "シリキット王妃の王室葬列の準備が進む",
+      "summary": "チャオプラヤ川を見下ろすラマ 8 世橋からの眺め。2026 年 12 月 10 日にサナーム ルアンの敷地内で、故シリキット王太后（皇太后）の王室葬列の準備が行われている。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-officials-mamdani-hatch-act.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-10T02:25:53.000Z",
+      "originalTitle": "Trump Officials Broke Law by Campaigning Against Mamdani, Watchdog Says",
+      "title": "トランプ政権関係者がマムダニに対するキャンペーンで法律違反を犯したと監視団体が指摘",
+      "summary": "連邦政府の特別検察官事務所は、ハワード・ラトニック氏、スコット・ベッセント氏、クリスティ・ノエム氏がハッチ法に違反したと認定した。ホワイトハウスは閣僚の行動を異常なことではないと擁護した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/international/canadas-mark-carney-to-skip-pm-modis-toronto-rally-on-december-11/article71798177.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-10T02:24:45.000Z",
+      "originalTitle": "Canada’s Mark Carney to skip PM Modi's Toronto rally on December 11",
+      "title": "カナダのマーク・カーニー氏、12月11日のモディ首相のトロント集会を欠席",
+      "summary": "ある当局者は、両国が自由貿易協定の締結を目指す中、カーニー首相が12月12日にモディ首相をオタワに迎えることを楽しみにしていると述べた。正義を求めるシーク教徒、金曜日の集会で抗議活動を計画",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/saudi-arabia/saudi-anti-corruption-forum-highlights-bribery-risks-international-cooperation-3015893",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-10T02:24:07.000Z",
+      "originalTitle": "Saudi anti-corruption forum highlights bribery risks, international cooperation",
+      "title": "サウジ汚職撲滅フォーラム、贈収賄リスクと国際協力を強調",
+      "summary": "サウジアラビア監視汚職防止局（ナザハ）は、第15回汚職防止年次フォーラムを開催し、国際協力と透明性向上を通じて贈収賄と闘うことの重要性を強調した。ハイライトされたイベント",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-10T02:21:22.000Z",
+      "originalTitle": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
+      "title": "Nvidia、ジェンスン・ファン氏の給与を1ドルに減額、「重大な」罰則のリスクを警告",
+      "summary": "半導体大手、内部統制の「脆弱性」を理由に期限を過ぎた後、最新の四半期決算を発表。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/mumbai/man-poses-as-writer-steals-clothes-worth-50000-from-janhvi-kapoors-mumbai-residence-arrested/article71797060.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-10T02:13:12.000Z",
+      "originalTitle": "Man poses as writer, steals clothes worth ₹50,000 from Janhvi Kapoor’s Mumbai residence; arrested",
+      "title": "作家を装った男がムンバイのヤンヴィ・カプール邸から5万ポンド相当の衣類を盗む。逮捕された",
+      "summary": "情報筋によると、カラリカルさんは俳優に会うまで30分以上待ったという。しかし、彼の行動は国内スタッフの間で疑惑を引き起こした",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/national-herald-case-delhi-hc-may-hold-final-hearing-on-december-14/articleshow/136608929.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-10T02:08:51.000Z",
+      "originalTitle": "National Herald case: Delhi HC may hold final hearing on December 14",
+      "title": "ナショナル・ヘラルド事件：デリーHCは12月14日に最終公聴会を開く可能性がある",
+      "summary": "EDはガンジーが「犯罪収益」として142Crを受け取ったと主張",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-10T02:05:53.000Z",
+      "originalTitle": "Ukraine, US and Europe weigh peace talks with Russia",
+      "title": "ウクライナ、米国、欧州がロシアとの和平交渉を検討",
+      "summary": "米国のジャレッド・クシュナー特使は、ロシア・ウクライナ戦争終結に向けた取り組みは依然として「重大な課題」に直面していると警告した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-10T02:05:05.000Z",
+      "originalTitle": "Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls",
+      "title": "セサール・チャベス、少女らを巻き込んだ性的違法行為で新たに告発",
+      "summary": "2つの訴訟は、1980年代に10歳未満の少女2人を性的虐待したとして、統一農場労働者の指導者を告発している。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/10-of-14-down-as-four-more-states-ratify-delimitation-bill/articleshow/136608828.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-10T02:03:20.000Z",
+      "originalTitle": "10 of 14 down as four more states ratify delimitation bill",
+      "title": "さらに4州が境界画定法案を批准し、14州中10州が減少",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-10T02:00:56.000Z",
+      "originalTitle": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+      "title": "ルビオ米国務長官、スーダンでの90日間の即時停戦を呼びかけ",
+      "summary": "この動きは、壊滅的な紛争の終結を目指す国々のクアッドブロックからUAEが離脱した直後に行われた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/gross-cropped-area-up-over-10-shows-agri-census/articleshow/136608794.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-10T01:59:41.000Z",
+      "originalTitle": "Gross cropped area up over 10%, shows agri census",
+      "title": "農業国勢調査によると、総作付面積は10%以上増加",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/prime-minister-modis-canada-visit-canadian-pm-mark-carney-to-skip-toronto-diaspora-rally/articleshow/136608427.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-10T01:58:31.000Z",
+      "originalTitle": "'He will have his separate rally': Canadian PM Carney to skip PM Modi event in Toronto",
+      "title": "「彼は別の集会を開くだろう」：カナダのカーニー首相、トロントでのモディ首相のイベントを欠席",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/fcra-panel-to-seek-extension-bill-unlikely-this-session-of-parliament/articleshow/136608761.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-10T01:57:17.000Z",
+      "originalTitle": "FCRA panel to seek extension, bill unlikely this session of Parliament",
+      "title": "FCRA委員会は延長を求めるが、今議会で法案が提出される可能性は低い",
+      "summary": "NCP-SP、DMKは修正案に反対",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-10T01:46:19.000Z",
+      "originalTitle": "Trump Nominee Won’t Say if Women Can Be Fired for Getting Pregnant",
+      "title": "トランプ大統領候補、女性が妊娠を理由に解雇できるかどうかは語らない",
+      "summary": "職場差別法を施行する予定のマシュー・ザンディ氏は、1978年の法律に明記されているにもかかわらず、妊娠を理由に労働者を解雇することは違法であるとの発言を拒否した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/world/3369851/eisenkot-on-course-to-become-israel-pm-ousting-netanyahu",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2026-12-10T01:45:00.000Z",
+      "originalTitle": "Eisenkot on course to become Israel PM, ousting Netanyahu",
+      "title": "アイゼンコット氏、ネタニヤフ首相を追放しイスラエル首相に就任",
+      "summary": "エルサレム - 元陸軍長官ガディ・アイゼンコット氏は木曜日、数週間にわたる連立政権構築を経て、二分化したベンヤミン・ネタニヤフ首相の長期にわたる任期に終止符を打ち、イスラエル首相に就任する方向で見通しを立てた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-10T01:44:51.000Z",
+      "originalTitle": "Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools",
+      "title": "トランプ政権、米国法曹協会からロースクールの認定権限を剥奪",
+      "summary": "この動きは米国最大の法律組織への打撃であり、高等教育の再構築を目指すトランプ政権の取り組みの一例となる。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/saudi-pro-league/saudi-soccer-league-to-expand-limit-on-foreign-players-to-16-per-club-3015892",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-10T01:33:56.000Z",
+      "originalTitle": "Saudi soccer league to expand limit on foreign players to 16 per club",
+      "title": "サウジサッカーリーグ、外国人選手の出場枠を各クラブ16人に拡大",
+      "summary": "サウジアラビアの多額の費用を投じるサッカーリーグは、今後数年間でさらに多くの外国人選手が中東に移籍することを望んでいる。サウジプロリーグは、2028年から各クラブが最大16人の外国人選手と契約できるよう制限を変更する。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/world/putin-stages-marathon-year-end-news-conference-as-war-drags-on-3015891",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-10T01:33:38.000Z",
+      "originalTitle": "Putin stages marathon year-end news conference as war drags on",
+      "title": "戦争が長引く中、プーチン大統領が年末記者会見をマラソンで実施",
+      "summary": "ウラジーミル・プーチン大統領は、ウクライナ紛争が続くさなか年末記者会見を行い、停戦を拒否し、多大な死傷者を出しながらも軍事努力を継続すると約束した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-10T01:16:11.000Z",
+      "originalTitle": "Hezbollah supporters clash with riot police on ninth day of protests",
+      "title": "抗議活動9日目、ヒズボラ支持者らが機動隊と衝突",
+      "summary": "ヒズボラ支持者らはレバノン首相の公式本拠地であるベイルートのグランド・セライユ付近で一晩中機動隊と衝突した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/politics/article/3377434/stabilise-reset-deliver-what-zhang-guoqings-shanghai-mission-looks",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-10T01:00:07.000Z",
+      "originalTitle": "Stabilise, reset, deliver: what Zhang Guoqing’s Shanghai mission looks like",
+      "title": "安定化、リセット、実現: 張国清の上海でのミッションとはどのようなものなのか",
+      "summary": "政治局員の陳済寧氏の衝撃的な追放を受けて、張国清副首相が中国金融ハブのリーダーに就任する中、歴史的な前例と張氏のテクノクラートとしての実績はすべて、現実的な共産党の戦略を示している。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377500/fcc-chief-says-us-end-tech-supply-reliance-china-and-other-nations-within-decade",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-10T00:48:09.000Z",
+      "originalTitle": "FCC chief says US to end tech-supply reliance on China and other nations within a decade",
+      "title": "FCC長官、米国は10年以内に中国など他国への技術供給依存を終わらせると発言",
+      "summary": "FCCのブレンダン・カー委員長は水曜日、米国は重要な技術サプライチェーンにおける中国や他国への依存を10年以内に終わらせることを目指していると述べ、米国は中国関連の製品に対する国家安全保障上の制限を引き続き求めていくと付け加えた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/asia/singapore-envoy-malaysia-vanu-gopala-menon-clinic-robbery-testify-court-6660256",
+      "region": "sea",
+      "source": "CNA",
+      "publishedAt": "2026-12-10T00:41:00.000Z",
+      "originalTitle": "Singapore envoy to Malaysia testifies in KL court over clinic robbery that left him injured",
+      "title": "駐マレーシア・シンガポール特使がクアラルンプールの法廷でクリニック強盗で負傷を証言",
+      "summary": "バヌ・ゴパラ・メノン氏は法廷で、外交関係に関するウィーン条約に基づいて証拠提出を強制できないため、自主的に証言していると述べた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377499/us-lawmakers-experts-warn-china-holds-lead-physical-ai-robotics-arms-race",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-10T00:16:51.000Z",
+      "originalTitle": "US lawmakers, experts warn China holds lead in ‘physical AI’ robotics arms race",
+      "title": "米議員と専門家、中国が「物理AI」ロボット軍拡競争で主導権を握っていると警告",
+      "summary": "国家安全保障の専門家らは水曜日、南・中央アジアに関する下院外交小委員会の公聴会で、先進ロボット工学と「物理的AI」産業の独占をめぐる世界的な競争において、米国は中国に後れを取る危険性があると警告した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/business/general/3369569/thai-sporting-goods-sales-set-to-increase-next-year",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2026-12-10T00:10:00.000Z",
+      "originalTitle": "Thai sporting goods sales set to increase next year",
+      "title": "タイのスポーツ用品売上高は来年増加する見込み",
+      "summary": "Central Retail Corporation Plc (CRC) の子会社である Supersports は、フィットネスとエクササイズに対する消費者の関心の高まりにより、タイのスポーツ用品市場が来年も引き続き成長すると予想しています。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/world/egypt-raises-fuel-prices-by-around-10-percent-amid-global-energy-market-pressures-3015890",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-09T23:55:35.000Z",
+      "originalTitle": "Egypt raises fuel prices by around 10 percent amid global energy market pressures",
+      "title": "エジプト、世界的なエネルギー市場の圧力を受けて燃料価格を約10％値上げ",
+      "summary": "カイロ：エジプト石油省は水曜、地政学的緊張が世界の石油とガス価格に影響を与える中、エジプトは幅広い燃料製品の価格を約10パーセント値上げし、2026年に2回目の値上げとなると発表した。省サイ",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/football/beier-late-show-helps-dortmund-sink-inter-in-champions-league-3015889",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-09T23:41:29.000Z",
+      "originalTitle": "Beier late show helps Dortmund sink Inter in Champions League",
+      "title": "バイエルのレイトショーでドルトムントがチャンピオンズリーグでインテルを撃破",
+      "summary": "ドルトムント：水曜日のチャンピオンズリーグで、ボルシア・ドルトムントがホームでインテル・ミラノを2-1で逆転勝利し、途中出場のマクシミリアン・バイアーがロスタイム終了間際にゴールを決めた。過密なサッカーカレンダーで明らかに疲れ果てている",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070629/trump-administration-faces-supreme-court-questions-on-third-country-deportations",
+      "region": "us",
+      "source": "NPR News",
+      "publishedAt": "2026-12-09T23:35:59.000Z",
+      "originalTitle": "Trump administration faces Supreme Court questions on third-country deportations",
+      "title": "トランプ政権、第三国強制送還に関する最高裁判所の質問に直面",
+      "summary": "最高裁判所は、関係のない国に移民を排除するという政権の政策の合法性をめぐる議論を審理した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/sports/3369749/thais-begin-la-2028-quest-next-month",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2026-12-09T23:24:00.000Z",
+      "originalTitle": "Thais begin LA 2028 quest next month",
+      "title": "タイ人は来月からロサンゼルス2028のクエストを開始する",
+      "summary": "タイの2028年ロサンゼルスオリンピック出場権獲得ポイント獲得への取り組みは、来月、UCIアジアコンチネンタルシリーズに昇格したマウンテンバイクイベント、タイMTBカップ2027の開催に向けて本格化する。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/business/general/3369639/thai-growth-set-to-slow-amid-uneven-recovery",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2026-12-09T23:16:00.000Z",
+      "originalTitle": "Thai growth set to slow amid uneven recovery",
+      "title": "タイの経済成長は不均一な回復の中で鈍化する見通し",
+      "summary": "サイアム商業銀行の調査部門であるSCBエコノミック・インテリジェンス・センター（EIC）は、集中的な成長と不均一な回復の中で、来年のタイ経済の拡大は緩やかになると予想している。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-09T23:15:17.000Z",
+      "originalTitle": "US House passes Chinese car ban after lengthy negotiations",
+      "title": "米下院、長期にわたる交渉の末、中国自動車禁止令を可決",
+      "summary": "米国下院は水曜日、制限をどの程度広範囲に適用するかについての数か月にわたる交渉を経て、中国関連のコネクテッドビークルを米国市場から締め出す法案を可決した。コネクテッドビークルのセキュリティ",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6069484-e1/ceremony-marks-the-start-of-construction-for-the-uss-doris-miller",
+      "region": "us",
+      "source": "NPR News",
+      "publishedAt": "2026-12-09T22:35:43.000Z",
+      "originalTitle": "Ceremony marks the start of construction for the USS Doris Miller",
+      "title": "USSドリス・ミラーの建設開始を記念する式典",
+      "summary": "第二次世界大戦のアフリカ系アメリカ人の英雄にちなんで名付けられた戦艦ドリス・ミラーの建設開始式が週末に行われた。トランプ政権は名称変更を検討していた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377495/not-passing-buck-rubio-distances-nvidia-scandal-defends-xi-trump-diplomacy",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-09T22:10:58.000Z",
+      "originalTitle": "‘Not passing the buck’: Rubio distances from Nvidia scandal, defends Xi-Trump diplomacy",
+      "title": "「責任を転嫁していない」：ルビオ氏、NVIDIAスキャンダルから距離を置き、習対トランプ外交を擁護",
+      "summary": "マルコ・ルビオ米国務長官は水曜日の年末会見の大部分を、米中両国の直接対話を擁護しながらも、エヌビディアのスキャンダルや制限付きAIチップの中国への流出疑惑から距離を置くことに費やした。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/east-asia/us-china-ai-chip-curbs-nvidia-security-6598876",
+      "region": "sea",
+      "source": "CNA",
+      "publishedAt": "2026-12-09T22:00:00.000Z",
+      "originalTitle": "Can China remain competitive in AI without the world’s most advanced chips?",
+      "title": "中国は世界最先端のチップなしでAI分野で競争力を維持できるでしょうか?",
+      "summary": "米国のチップ制限は、中国による最先端のAIモデル開発の取り組みを妨げる可能性があるが、アナリストらは、中国政府がAIアプリケーションをより安価でより効率的に実行できる能力を備えていれば、商業的競争力を維持するのに役立つ可能性があると述べている。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.batimes.com.ar/news/economy/argentinas-industrial-output-fell-27-year-on-year-in-october-reports-indec.phtml",
+      "region": "latam",
+      "source": "Buenos Aires Times",
+      "publishedAt": "2026-12-09T21:46:22.000Z",
+      "originalTitle": "Argentina’s industrial output fell 2.7% year-on-year in October, reports INDEC",
+      "title": "INDECの報告によると、10月のアルゼンチンの工業生産は前年比2.7%減少した",
+      "summary": "INDECのデータによると、製造業16部門のうち8部門で2025年10月よりも低い生産量を記録した。建設活動も縮小し、前年比3.2％減となった。リーマス",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.batimes.com.ar/news/latin-america/colombian-presidents-helicopter-targeted-in-drone-strike-one-dead.phtml",
+      "region": "latam",
+      "source": "Buenos Aires Times",
+      "publishedAt": "2026-12-09T21:36:18.000Z",
+      "originalTitle": "Colombian president's helicopter targeted in drone strike, one dead",
+      "title": "コロンビア大統領のヘリコプターがドローン攻撃の標的に １人死亡",
+      "summary": "アベラルド・デ・ラ・エスプリエラさんは水曜日、エクアドルとの国境近くで自身のヘリコプターがドローン攻撃の標的となり、１人が死亡、１人が重傷を負ったと発表した。リーマス",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.batimes.com.ar/news/economy/argentinas-unconventional-oil-production-now-almost-triple-conventional-output.phtml",
+      "region": "latam",
+      "source": "Buenos Aires Times",
+      "publishedAt": "2026-12-09T20:37:52.000Z",
+      "originalTitle": "Argentina's unconventional oil production now almost triple conventional output",
+      "title": "アルゼンチンの非在来型石油生産は現在、従来型のほぼ3倍となっている",
+      "summary": "INDECの報告によると、10月の非在来型原油採掘量は前年比24.9％増加したが、従来型原油の生産量は8.1％減少した。全体の鉱山生産量は 8.8% 増加しました。リーマス",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.euronews.com/2026/12/09/should-europe-rearm-no-matter-the-cost-meps-debate-defence-on-the-ring",
+      "region": "eu",
+      "source": "Euronews",
+      "publishedAt": "2026-12-09T20:10:42.000Z",
+      "originalTitle": "Should Europe rearm no matter the cost? MEPs debate defence on The Ring",
+      "title": "ヨーロッパはどんな犠牲を払ってでも再軍備すべきでしょうか？下院議員らがザ・リングで防衛討論",
+      "summary": "欧州連合の長期予算に先立つ緊迫した協議により、国防がしっかりと議題に上っている。一方、欧州もまた、ウクライナへの支援を徐々に増やしながら、ハイブリッド戦争を払拭しようとしている。オズレム・デミレル議員とペッカ・トヴェリ議員",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-eu-2092-rdf",
+      "region": "eu",
+      "source": "DW",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "originalTitle": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
+      "title": "アゼルバイジャン野党指導者カリムリ氏に懲役17年の判決",
+      "summary": "アゼルバイジャンのイルハム・アリエフ大統領の政敵カリムリ氏は1年以上刑務所に収監されている。現在、バクーの裁判所は彼に懲役17年の判決を下した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.euronews.com/2026/12/09/europe-is-arming-itself-for-a-trade-fight-with-china-will-it-pull-the-trigger",
+      "region": "eu",
+      "source": "Euronews",
+      "publishedAt": "2026-12-09T16:23:29.000Z",
+      "originalTitle": "Europe is arming itself for a trade fight with China. Will it pull the trigger?",
+      "title": "欧州は中国との貿易戦争に備えて武装している。それは引き金を引くでしょうか？",
+      "summary": "欧州委員会の新たな貿易兵器は、欧州の中国への依存を軽減し、経済的強制を抑止することを目的としているが、その効果は企業の多角化への意欲と政府の対立志向にかかっている。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking",
+      "region": "eu",
+      "source": "Euronews",
+      "publishedAt": "2026-12-09T15:15:46.000Z",
+      "originalTitle": "'You're fired!' EU moves to ban algorithmic sacking",
+      "title": "「あなたはクビだ！」 EU、アルゴリズムによる解雇を禁止へ",
+      "summary": "漏洩した欧州委員会の質の高い雇用法の草案は、アルゴリズムによる労働者の解雇を禁止し、脳データ処理や感情追跡などの行為を非合法化し、労働組合が損害賠償を伴う欠陥のあるシステムの見直しを要求できるようにし、労働者の安全保障を強化している。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-eu-2092-rdf",
+      "region": "eu",
+      "source": "DW",
+      "publishedAt": "2026-12-09T15:04:00.000Z",
+      "originalTitle": "Turkish Cypriot election result boosts federal camp ahead of UN talks",
+      "title": "トルコ・キプロスの選挙結果、国連協議を前に連邦陣営を後押し",
+      "summary": "日曜日の選挙でキプロス系トルコ系左派の勝利は、キプロス問題の解決と島の分断終結を目指した交渉再開を目指す木曜日のニューヨーク国連での協議にとって何を意味するのか。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.euronews.com/2026/12/09/eu-sanctions-under-scrutiny-as-delisted-tanker-delivers-russian-gas-to-belgium",
+      "region": "eu",
+      "source": "Euronews",
+      "publishedAt": "2026-12-09T14:03:47.000Z",
+      "originalTitle": "EU sanctions under scrutiny as delisted tanker delivers Russian gas to Belgium",
+      "title": "リストから除外されたタンカーがベルギーにロシア産ガスを輸送、EU制裁が精査される",
+      "summary": "この船はブリュッセルが昨年制裁を解除した後、所有者、名前、船籍を変更しており、モスクワのエネルギー輸出に制限を課すEUの能力に疑問が生じている。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.euronews.com/2026/12/09/eu-turns-up-pressure-on-countries-refusing-to-take-back-migrants",
+      "region": "eu",
+      "source": "Euronews",
+      "publishedAt": "2026-12-09T13:49:57.000Z",
+      "originalTitle": "EU turns up pressure on countries refusing to take back migrants",
+      "title": "EU、移民の受け入れを拒否する国々に圧力を強める",
+      "summary": "EU大使らは、ビザや貿易上の特恵、援助削減の可能性を第三国へのてことして利用し、非正規移民の受け入れを促す計画を支持する予定だ。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.batimes.com.ar/news/culture/latin-america-was-worlds-most-dangerous-region-for-journalists-in-2026-rsf-warns.phtml",
+      "region": "latam",
+      "source": "Buenos Aires Times",
+      "publishedAt": "2026-12-09T13:03:19.000Z",
+      "originalTitle": "Latin America was world's most dangerous region for journalists in 2026, RSF warns",
+      "title": "ラテンアメリカは2026年にジャーナリストにとって世界で最も危険な地域だった、とRSFが警告",
+      "summary": "今年は35人のジャーナリストが仕事のせいで殺害されたと、報道の自由団体「国境なき記者団」が年次報告書で明らかにした。リーマス",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
+      "region": "us",
+      "source": "NPR News",
+      "publishedAt": "2026-12-09T13:00:00.000Z",
+      "originalTitle": "Hacks on water facilities more widespread than previously thought, new research finds",
+      "title": "水道施設へのハッキングがこれまで考えられていたよりも広範囲に及んでいることが新たな研究で判明",
+      "summary": "サイバーセキュリティの専門家らは、夏の間にハッカーが全米の数百の水処理施設を侵害し、20カ国以上の数千台の産業機器を攻撃したと述べている。",
+      "translationStatus": "translated"
+    },
     {
       "url": "https://www.thehindu.com/news/national/telangana/internet-freedom-foundation-questions-hyderabad-police-over-booking-journalist-for-circus-remark/article71794976.ece",
       "region": "india",
@@ -690,516 +1200,6 @@
       "originalTitle": "Korn blames Anutin for 'K-shaped' economy",
       "title": "コーン氏、「K字型」経済のせいでアヌティン氏を非難",
       "summary": "民主党のコーン・チャティカヴァーニ国会議員は、エネルギー価格の取り扱いを誤り、違法資本の資本市場への参入を許し、会計の確保を怠ったとして、アヌティン・チャーンヴィラクル首相とエクニティ・ニティサンプラパス財務大臣を非難した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.bangkokpost.com/property/3369014/origin-focuses-on-condo-inventory",
-      "region": "sea",
-      "source": "Bangkok Post",
-      "publishedAt": "2026-12-08T22:04:00.000Z",
-      "originalTitle": "Origin focuses on condo inventory",
-      "title": "Originはコンドミニアムの在庫に重点を置いています",
-      "summary": "SET上場のデベロッパーであるオリジン・プロパティは、購買力の弱さと住宅ローンの引き締めが住宅需要を圧迫しているため、新規発売よりもコンドミニアムの在庫を優先しており、2027年に計画しているプロジェクトは3件のみとなっている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml",
-      "region": "latam",
-      "source": "Buenos Aires Times",
-      "publishedAt": "2026-12-08T22:01:58.000Z",
-      "originalTitle": "Milei floats sovereign bond buyback after Argentina debt rout",
-      "title": "ミレイ氏、アルゼンチン債務破綻を受け国債買い戻しを表明",
-      "summary": "大統領は、債券価格が大統領が過度に低いと考える水準まで下落した場合、政府はソブリン債の買い戻しを検討する可能性があると述べた。具体的な計画、スケジュール、資金源などは示されていない。リーマス",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.channelnewsasia.com/asia/not-everyone-can-afford-have-air-purifier-delhis-pollution-spurs-cheaper-alternatives-6632886",
-      "region": "sea",
-      "source": "CNA",
-      "publishedAt": "2026-12-08T22:00:00.000Z",
-      "originalTitle": "‘Not everyone can afford to have an air purifier’: Delhi's pollution spurs cheaper alternatives",
-      "title": "「誰もが空気清浄機を所有できるわけではない」：デリーの大気汚染により、より安価な代替品が登場",
-      "summary": "デリーの年間PM2.5レベルは世界保健機関のガイドラインの20倍近くに達しており、空気清浄機の売り上げが急増している。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.batimes.com.ar/news/sports/lionel-messi-says-he-lost-his-joy-of-playing-following-the-death-of-his-father.phtml",
-      "region": "latam",
-      "source": "Buenos Aires Times",
-      "publishedAt": "2026-12-08T21:55:02.000Z",
-      "originalTitle": "Lionel Messi says he lost his 'joy' of playing following the death of his father",
-      "title": "リオネル・メッシ、父親の死を受けてプレーする「喜び」を失ったと語る",
-      "summary": "アルゼンチンのスーパースターは、父親であり代理人でもあるホルヘ・メッシの死を受けて、2026年末に「いつもプレーしていた幸福と喜び」を失ったと語った。リーマス",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/rape-murder-convict-condemned-to-jail-till-death-set-free-by-supreme-court/articleshow/136574001.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-08T21:47:04.000Z",
-      "originalTitle": "Rape-murder convict, condemned to jail till death, set free by Supreme Court",
-      "title": "強姦殺人有罪判決、死刑判決、最高裁が釈放",
-      "summary": "10年以上投獄された後、最高裁判所は強姦殺人事件で男性に無罪判決を下した。裁判所は、DNA改ざんの可能性など、検察の訴訟には複数の抜け穴があることを強調した。若い被害者は20年に行方不明になった",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/football/feisty-mourinho-takes-swipe-at-man-city-over-economical-corruption-3015728",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-08T21:38:19.000Z",
-      "originalTitle": "Feisty Mourinho takes swipe at Man City over ‘economical corruption’",
-      "title": "元気いっぱいのモウリーニョ監督、「経済汚職」でマンチェスター・シティを厳しく批判",
-      "summary": "ロンドン：ジョゼ・モウリーニョ監督は、プレミアリーグでの告発に関してマンチェスター・シティを「経済腐敗」で非難し、レアル・マドリードのスター、ベルナルド・シウバに2018年のタイトル争いで獲得したメダルを「私にくれ」と冗談を言った。レアルのチャンピオンズ・ルのためにロンドンへ",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/saudi-arabia/attack-on-gas-facility-in-saudi-arabias-khamis-mushayt-injures-4-workers-3015658",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-08T21:31:34.000Z",
-      "originalTitle": "Attack on gas facility in Saudi Arabia’s Khamis Mushayt injures 4 workers",
-      "title": "サウジアラビアのカミス・ムシャイトのガス施設が攻撃され、作業員４人が負傷",
-      "summary": "イエメン正統性回復連合の報道官トゥルキ・アル・マリキ少将によると、フーシ派の無人機がハミス・ムシャイトのガス施設を標的にし、少なくとも４人が負傷した。伝えられるところによると、防空部隊が迎撃し撃墜した",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-08T21:27:41.000Z",
-      "originalTitle": "Beijing residents react to NYC subway killing of Chinese immigrant",
-      "title": "ニューヨーク市の地下鉄で中国人移民が殺害された事件に北京住民が反応",
-      "summary": "中国系移民が撲殺されたことを受け、北京の住民らは米国での差別について懸念を表明した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/telangana/two-nipah-related-deaths-in-telanganas-jagtial-results-of-two-more-deceased-awaited-428-contacts-under-watch/article71790471.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-08T21:27:05.000Z",
-      "originalTitle": "Four Nipah deaths confirmed in Telangana, surveillance stepped up",
-      "title": "テランガーナ州でニパ族4人の死亡確認、監視強化",
-      "summary": "テランガーナ州政府は、公衆衛生への備え、緊急対応、調整を行うための州レベルの 24 時間 365 日のコントロール ルームを設立しました。市民は情報を入手したり懸念事項を共有したりするために 7330733166 に電話できます。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/path-cleared-for-trial-court-proceedings-in-herald-case/articleshow/136573724.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-08T21:23:35.000Z",
-      "originalTitle": "Path cleared for trial court proceedings in Herald case",
-      "title": "ヘラルド事件の公判手続きへの道が開けた",
-      "summary": "デリー高等裁判所は、スブラマニアン・スワミー氏がガンジー家に対する訴えを取り下げることを認めた。この撤回により、長い遅延を経て公判手続きが再開される道が開かれることになる。スワミーは、ある証拠を提出しようとしていた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/kalyan-banerjee-meets-rahul-gandhi-lauds-his-fight-against-bjp/article71792528.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-08T21:20:52.000Z",
-      "originalTitle": "Kalyan Banerjee meets Rahul Gandhi, lauds his fight against BJP",
-      "title": "カリヤン・バナジー氏、ラーフル・ガンジー氏と面会、インド人民党との戦いを称賛",
-      "summary": "「私はトリナモールに協力しており、ディディ（ママタ・バネルジー）が望むまで協力し続ける」とベテラン議員は会議後メディア関係者に語った。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6069487/whats-next-for-the-family-of-liang-jie-cai-who-was-slain-in-the-subway",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-08T21:10:33.000Z",
-      "originalTitle": "What's next for the family of Liang Jie Cai, who was slain in the subway",
-      "title": "地下鉄で殺害された梁潔蔡さんの家族は今後どうなるのか",
-      "summary": "NPRのアイルサ・チャンは、ニューヨーク市の地下鉄で暴行を受けて死亡した男性、梁潔蔡の家族の弁護士であるジェニファー・ウーと対談した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/nia-court-orders-let-chief-hafiz-saeeds-appearance-in-26/11-case/articleshow/136573690.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-08T21:09:52.000Z",
-      "originalTitle": "NIA court orders LeT chief Hafiz Saeed's appearance in 26/11 case",
-      "title": "NIA裁判所、LeT長官ハフィズ・サイードの出廷を命令 11/26事件",
-      "summary": "NIA裁判所は、26/11ムンバイ攻撃に関連したハフィズ・サイードらに対する公的声明を出した。裁判所は、パキスタンでは保釈不可能な令状が発行されたが執行されなかったと指摘している。判事はインターポールが問題を提起したと認めた",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/maharashtra/actor-imran-khan-should-be-directed-to-leave-india-apology-not-enough-bjp-leader/article71790203.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-08T21:03:08.000Z",
-      "originalTitle": "Actor Imran Khan should be directed to ‘leave India’, apology not enough: BJP leader",
-      "title": "俳優イムラン・カーン氏は「インドを離れる」よう指示されるべき、謝罪だけでは十分ではない：インド人民党党首",
-      "summary": "サタム氏の発言は、ボンベイ高等裁判所が外国人地域登録局（FRRO）が発行したインド離脱通知（LIN）に対してカーン氏に暫定保護を与えた翌日に行われた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-govt-to-issue-joint-sop-to-protect-revenue-and-police-personnel-facing-attacks-from-illegal-sand-smugglers/article71792702.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-08T20:45:54.000Z",
-      "originalTitle": "Maharashtra govt to issue joint SOP to protect revenue and police personnel facing attacks from illegal sand smugglers",
-      "title": "マハラシュトラ州政府、不法砂密輸業者からの攻撃に直面している歳入と警察職員を守るため共同SOP発行へ",
-      "summary": "今年 3 月、1966 年土地歳入法第 37A 条に、国有地の取り扱いについて「事前許可」から「承認」への改正が行われました。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-08T20:33:58.000Z",
-      "originalTitle": "Two Bills pertaining to innovation authority and AI university passed in Karnataka Legislative Council",
-      "title": "イノベーション当局とAI大学に関する2つの法案がカルナータカ州立法議会で可決",
-      "summary": "カルナータカ州立法議会は、2026 年カルナータカイノベーション庁（修正）法案と 2026 年カルナータカ人工知能大学法案という 2 つの法案を可決しました。これらは先に立法議会を通過しました。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/pil-points-out-extortion-blockades-on-manipur-nh-supreme-court-seeks-centre-states-stand/articleshow/136573294.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-08T20:15:09.000Z",
-      "originalTitle": "PIL points out extortion & blockades on Manipur NH, Supreme Court seeks Centre, state’s stand",
-      "title": "PIL、マニプールNHでの恐喝と封鎖を指摘、最高裁判所は州の立場であるセンターを求める",
-      "summary": "最高裁判所は、NH-2の安全に関して連邦政府とマニプール州政府に回答を求めた。この重要な道路は、経済や人々の移動を混乱させる封鎖や恐喝が頻繁に発生しています。 NGO迷亭A",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.scmp.com/news/us/article/3377350/new-york-expands-national-guard-subway-patrols-after-chinese-chef-jacky-liangs-killing",
-      "region": "china",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-08T19:03:59.000Z",
-      "originalTitle": "New York expands National Guard subway patrols after Chinese chef Jacky Liang’s killing",
-      "title": "中国人シェフ、ジャッキー・リャンさん殺害を受け、ニューヨーク州州兵の地下鉄パトロールを拡大",
-      "summary": "キャシー・ホチョル知事とゾーラン・マムダニ市長は火曜日、中国人シェフのジャッキー・リャン・ジエツァイ氏殺害を受け、ニューヨーク市は地下鉄への警察と州兵の駐留を強化していると発表した。ホチョルは警備隊がパトロールを行っていると発表した",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-08T19:00:00.000Z",
-      "originalTitle": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-      "title": "トランプ大統領は北極気候報告書への資金提供を削減した。とにかく科学者がそれを作り出した",
-      "summary": "今年の北極通信簿では、気候変動によりこの地域が地球の他の地域よりも早く温暖化し続けていることが判明した。科学界は連邦政府の資金提供を失った後、報告書を完成させるために結集した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.scmp.com/news/china/article/3377349/eu-reaches-economic-heavy-artillery-china-trade-fears-mount",
-      "region": "china",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-08T18:16:22.000Z",
-      "originalTitle": "EU reaches for economic heavy artillery as China trade fears mount",
-      "title": "中国貿易への懸念が高まる中、EUは経済的重砲に手を伸ばす",
-      "summary": "欧州委員会は水曜日にEU経済防衛の抜本的な見直しに着手し、中国製品への関税賦課や中国政府による経済報復への対応を容易にする強力な新たな兵器を提案する予定だ。アンエ",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377346/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-indictment-alleges",
-      "region": "china",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-08T17:02:34.000Z",
-      "originalTitle": "US indicts Megaspeed-linked executive in US$2.5 billion Nvidia chip-smuggling case",
-      "title": "米国、25億米ドルのNvidiaチップ密輸事件でMegaspeed関連幹部を起訴",
-      "summary": "シンガポールに本拠を置くメガスピード社の代表として働く中国人テクノロジー企業幹部が、中国系アメリカ人および台湾人の実業家と共謀し、米国の輸出規制を回避し、エヌビディアの高性能チップを搭載したハイエンドコンピューターを転用した",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.euronews.com/2026/12/08/russian-fertilisers-keep-flowing-into-eu-despite-tariffs-exposing-gaps-in-sanctions",
-      "region": "eu",
-      "source": "Euronews",
-      "publishedAt": "2026-12-08T16:18:40.000Z",
-      "originalTitle": "Russian fertilisers keep flowing into EU despite tariffs, exposing gaps in sanctions",
-      "title": "関税にもかかわらずロシアの肥料がEUに流入し続け、制裁の穴が明らかになった",
-      "summary": "2025年半ばにロシアの特定の肥料にEU関税が課せられた後、EUへの納入量は2026年最初の9カ月で58％減少した。しかし、カリやリン酸塩などの非課税肥料はそれぞれ11％、10％増加したとしている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.channelnewsasia.com/singapore/gic-lic-prism-oyo-hotels-ipo-lead-anchor-investment-6641431",
-      "region": "sea",
-      "source": "CNA",
-      "publishedAt": "2026-12-08T15:57:00.000Z",
-      "originalTitle": "GIC, LIC set to lead anchor investment in SoftBank-backed Oyo parent's IPO: Sources",
-      "title": "GICとLIC、ソフトバンク支援のOyo親会社のIPOへのアンカー投資を主導する予定：情報筋",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.dw.com/en/is-the-russia-north-korea-alliance-on-the-rocks/a-80170149?maca=en-rss-en-eu-2092-rdf",
-      "region": "eu",
-      "source": "DW",
-      "publishedAt": "2026-12-08T15:31:00.000Z",
-      "originalTitle": "Is the Russia-North Korea alliance on the rocks?",
-      "title": "ロシアと北朝鮮の同盟は暗礁に乗り上げているのか？",
-      "summary": "ロシアと北朝鮮の間に完全な亀裂が生じているという報道は大げさかもしれないが、ウクライナの戦場の変化は同盟の魅力が薄れる可能性があることを意味している。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.euronews.com/2026/12/08/how-the-european-commission-is-quietly-steering-the-eu-budget-talks",
-      "region": "eu",
-      "source": "Euronews",
-      "publishedAt": "2026-12-08T15:22:18.000Z",
-      "originalTitle": "How the European Commission is quietly steering the EU budget talks",
-      "title": "欧州委員会はどのようにしてEU予算交渉を密かに主導しているのか",
-      "summary": "欧州理事会のアントニオ・コスタ議長はEU予算交渉を主導しているが、その推進については欧州委員会への依存を強めている。倹約国は両国とも団結の友の側に立っていると非難しているが、どの国の指導者もステップアップしているわけではない",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-eu-2092-rdf",
-      "region": "eu",
-      "source": "DW",
-      "publishedAt": "2026-12-08T14:36:00.000Z",
-      "originalTitle": "Serbia: Muted presidential race after a political earthquake",
-      "title": "セルビア：政治的激震の後、大統領選挙は沈黙",
-      "summary": "議会選挙での学生リストの勝利によってもたらされた抜本的な変化からわずか数週間後、セルビアは新大統領を選ぶ準備を進めているが、10月の世論調査に伴う高揚感はまったくなかった。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.batimes.com.ar/news/argentina/diego-kravetz-denies-santiago-caputo-side-links-as-he-sets-his-sights-on-lanus.phtml",
-      "region": "latam",
-      "source": "Buenos Aires Times",
-      "publishedAt": "2026-12-08T14:31:49.000Z",
-      "originalTitle": "Diego Kravetz denies Santiago Caputo-SIDE links as he sets his sights on Lanús",
-      "title": "ディエゴ・クラベッツ、ラヌースに狙いを定めサンティアゴ・カプトとSIDEの関係を否定",
-      "summary": "教皇レオ14世の訪問を受けてアルゼンチン側情報機関の作戦長官を辞任した後、元ブエノスアイレス市警察署長兼治安当局者は、2027年のブエノスアイレス市長選挙に立候補しようとしている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.channelnewsasia.com/east-asia/china-russia-closer-strategic-coordination-6635821",
-      "region": "sea",
-      "source": "CNA",
-      "publishedAt": "2026-12-08T14:04:08.000Z",
-      "originalTitle": "China, Russia pledge closer strategic coordination at security talks in Beijing",
-      "title": "中国とロシア、北京での安全保障協議で緊密な戦略的連携を約束",
-      "summary": "両国は近年、外交、経済、安全保障上の関係を深め、相互信頼関係は「前例のないレベル」にあると宣伝している。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-08T13:59:29.000Z",
-      "originalTitle": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
-      "title": "アジアのスターらが追悼の意を表し、中国料理シェフの米国死で中国国内で怒りが爆発",
-      "summary": "多くの人が米国の人種差別と安全保障について懸念を表明したが、ヨーさんはインスタグラムで哀悼の意を表し、梁さんを献身的な父親と呼んだ。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.euronews.com/2026/12/08/kill-switch-diversification-connected-cars-whats-in-the-eus-new-china-trade-package",
-      "region": "eu",
-      "source": "Euronews",
-      "publishedAt": "2026-12-08T13:30:54.000Z",
-      "originalTitle": "'Kill switch', diversification, connected cars: What's in the EU's new China trade package",
-      "title": "「キルスイッチ」、多様化、コネクテッドカー：EUの新たな対中貿易パッケージの内容",
-      "summary": "欧州委員会は水曜日、経済的強制に対する「キルスイッチ」、迅速な多角化ツール、コネクテッドカーのセキュリティルール、貿易の迅速化などを含む、EUの中国への依存を抑制するための貿易パッケージを発表する予定である。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.channelnewsasia.com/asia/thailand-pattaya-suitcase-murder-teenager-father-appeal-6635076",
-      "region": "sea",
-      "source": "CNA",
-      "publishedAt": "2026-12-08T13:06:21.000Z",
-      "originalTitle": "Thai teenager's father appeals for justice in Pattaya murder case against Australian",
-      "title": "タイ人少年の父親、オーストラリア人に対するパタヤ殺人事件で正義を訴える",
-      "summary": "17歳の遺体は6月にパタヤでスーツケースの中から発見された。タイ警察はオーストラリア人のサイモン・ピーター・カーマン容疑者が国外へ逃亡する準備をしていたところを拘束した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.channelnewsasia.com/asia/indonesia-papua-riots-survivors-6637346",
-      "region": "sea",
-      "source": "CNA",
-      "publishedAt": "2026-12-08T12:02:58.000Z",
-      "originalTitle": "Survivors of Indonesia’s Papua riots unsure of return home",
-      "title": "インドネシアのパプア暴動の生存者、帰国の見通しが立たない",
-      "summary": "「すべてが焼き払われました…私たちは着の身着のままで逃げました」と、致命的な暴動で避難した数千人の中の4人の子供の母親は語る。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-08T11:52:35.000Z",
-      "originalTitle": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'",
-      "title": "ドン・ベイヤー下院議員、トランプ大統領のアーチ資金提供は「数百年にわたる前例」を覆すものだと語る",
-      "summary": "トランプ大統領のワシントン改造のための3億ドルの出所はもはや謎ではない。ドン・ベイヤー下院議員は、民主党が1月に資金提供にどのように異議を唱える可能性があるかを説明する。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.euronews.com/2026/12/08/epp-suspends-vucics-sns-over-ties-with-russia-and-china",
-      "region": "eu",
-      "source": "Euronews",
-      "publishedAt": "2026-12-08T11:14:52.000Z",
-      "originalTitle": "EPP suspends Vučić's SNS over ties with Russia and China",
-      "title": "EPP、ロシアと中国との関係を理由にブチッチ氏のSNSを停止",
-      "summary": "セルビア進歩党はモスクワと北京に近づきすぎたため、大衆の抗議行動とメディアの弾圧を命じた。方針を転換し、会員を取り戻すまでに12カ月の猶予が与えられている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-08T10:00:00.000Z",
-      "originalTitle": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
-      "title": "経済学者らは、米国の人口減少が繁栄を脅かすと述べている。なぜホワイトハウスが祝うのか？",
-      "summary": "ほとんどの経済学者や人口統計学者は、米国の人口減少が深刻な影響をもたらすと警告している。トランプ政権はこれを勝利と称賛している。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.dw.com/en/ukraine-updates-zelenskyy-finnish-pm-host-civil-defense-summit/live-80164143?maca=en-rss-en-eu-2092-rdf",
-      "region": "eu",
-      "source": "DW",
-      "publishedAt": "2026-12-08T09:14:00.000Z",
-      "originalTitle": "Ukraine updates: Zelenskyy, Finnish PM host civil defense summit",
-      "title": "ウクライナ最新情報：ゼレンスキー氏、フィンランド首相が民間防衛サミットを主催",
-      "summary": "ゼレンスキー大統領とフィンランドのペッテリ・オルポ首相はヘルシンキで民間防衛サミットを主催し、ヨーロッパ諸国とNGOが1億ユーロ以上の拠出を約束した。一方、ウクライナは徴兵忌避者を取り締まる予定だ。 DWには最新のものがあります。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-eu-2092-rdf",
-      "region": "eu",
-      "source": "DW",
-      "publishedAt": "2026-12-08T08:04:00.000Z",
-      "originalTitle": "UK youth social media ban set to start in May",
-      "title": "英国の青少年向けソーシャルメディア禁止は5月に開始予定",
-      "summary": "英国政府は、16歳未満の若者はいくつかのソーシャルメディアプラットフォームの使用を禁止されると発表した。この動きは、世界中の多くの国がすでに同様の禁止措置を施行しているか、検討している中で行われた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.euronews.com/2026/12/08/can-eu-law-make-european-football-fairerand-keep-it-competitive",
-      "region": "eu",
-      "source": "Euronews",
-      "publishedAt": "2026-12-08T07:15:24.000Z",
-      "originalTitle": "Can EU law make European football fairer and keep it competitive?",
-      "title": "EU法は欧州サッカーをより公平にし、競争力を維持できるだろうか?",
-      "summary": "欧州クラブ連合（UEC）は、UEFAと欧州サッカークラブ（EFC）との独占的関係がEU競争法に違反する可能性があるとEU委員会に警告した。委員会は行動するかどうかを決定する。しかし、E にはどのような力と制限があるのでしょうか。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/07/us/michael-jackson-thriller-jacket.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-08T01:52:40.000Z",
-      "originalTitle": "Michael Jackson’s ‘Thriller’ Jacket Sells for More Than $13 Million",
-      "title": "マイケル・ジャクソンの「スリラー」ジャケットが1300万ドル以上で落札",
-      "summary": "アブダビのオークションには、ジャクソン氏の支持者たちが児童への性的虐待疑惑を含む遺産を無視しているため、彼の有名なスパンコール付きの手袋も出品された。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.channelnewsasia.com/east-asia/tokyo-rainfall-japan-weather-6618986",
-      "region": "sea",
-      "source": "CNA",
-      "publishedAt": "2026-12-08T01:48:00.000Z",
-      "originalTitle": "Central Tokyo logs record annual rainfall: Japan weather agency",
-      "title": "東京都心部が年間降雨量を記録：気象庁",
-      "summary": "東京は1875年の記録開始以来、最も降水量の多い年となった。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-08T01:44:35.000Z",
-      "originalTitle": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
-      "title": "米国議員がNVIDIAのトップ弁護士ティム・テター氏との会談記録を公開",
-      "summary": "米国下院議員に対するテター氏の証言には、エヌビディアがコンピューティング企業メガスピードをどのように精査したかに関する情報が含まれていた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/world/schumer-says-democrats-will-launch-majority-with-bills-on-stock-trading-health-care-and-tariffs-3015599",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-08T01:34:57.000Z",
-      "originalTitle": "Schumer says Democrats will launch majority with bills on stock trading, health care and tariffs",
-      "title": "シューマー氏、株式取引、医療、関税に関する法案で民主党が過半数を獲得するだろうと発言",
-      "summary": "次期多数党院内総務のチャック・シューマー氏は、民主党は議題の一部として、政府関係者による株式取引の禁止、医療費負担適正化法の保険税額控除の復活、トランプ大統領の関税引き上げの撤回に焦点を当てると発表した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/three-injured-in-compressor-blast-at-private-hospital-in-kadapa/article71787600.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-08T01:30:57.000Z",
-      "originalTitle": "Three injured in compressor blast at private hospital in Kadapa",
-      "title": "Three injured in compressor blast at private hospital in Kadapa",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-08T01:27:35.000Z",
-      "originalTitle": "German parties back unified candidate in state vote to block far-right AfD",
-      "title": "ドイツ各党、極右AfD阻止の州投票で統一候補を支持",
-      "summary": "ドイツの主流政党は長年、極右勢力を政権から締め出す政治的な「ファイアウォール」を維持してきた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-08T01:23:59.000Z",
-      "originalTitle": "Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money.",
-      "title": "トランプ大統領、ワシントンDCのプロジェクトにお金を払っていると発言。彼は実際に公金を使っている。",
-      "summary": "トランプ大統領は、ワシントンの大部分を作り直す中で、ますます追跡が困難になっている歳入源から公的資金を密かに利用している。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/karnataka/government-forms-committee-to-review-financial-and-pension-affairs-of-universities/article71773495.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-08T01:23:30.000Z",
-      "originalTitle": "Government forms committee to review financial and pension affairs of universities",
-      "title": "政府は大学の財務と年金問題を検討する委員会を設立",
-      "summary": "バサバラジ・ラヤラディ高等教育大臣は、特別会計監査は州内の公立大学32校すべてを対象とし、近いうちに結果の詳細を議員らと共有すると述べた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/world/chinese-newspaper-says-space-weapon-assertions-are-us-hype-to-justify-defense-spending-3015597",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-08T01:19:21.000Z",
-      "originalTitle": "Chinese newspaper says space weapon assertions are US hype to justify defense spending",
-      "title": "中国紙、宇宙兵器主張は米国の国防支出を正当化するための誇大広告だと主張",
-      "summary": "北京：中国が宇宙で兵器の実験を行ったという主張は、同国の防衛支出の増加を正当化するための米国の誇大宣伝であると、広く読まれている国営新聞の環球時報は火曜日に報じた。ロイター通信は先週、中国が詐欺行為を行ったと報じた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.scmp.com/news/china/military/article/3377207/zhuhai-air-show-visitors-get-first-look-huge-engine-model-long-march-9b",
-      "region": "china",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-08T01:15:13.000Z",
-      "originalTitle": "Zhuhai air show visitors get a first look at engine for Starship rival Long March-9B",
-      "title": "Zhuhai air show visitors get a first look at engine for Starship rival Long March-9B",
-      "summary": "中国は、次世代重量物打ち上げロケットの第 1 段エンジン部分を公開した。このロケットは、火星やその先への中国の深宇宙への野望を推進するために設計されたロケットである。 The full-scale white model is on display at the Zhuhai air",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.scmp.com/news/china/science/article/3377125/us-has-kill-switch-chinese-robots-it-self-destruct-button",
-      "region": "china",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-08T01:00:08.000Z",
-      "originalTitle": "The US has a kill switch for Chinese robots. Is it a self-destruct button?",
-      "title": "米国には中国製ロボット用のキルスイッチがある。自爆ボタンですか？",
-      "summary": "Nvidia のシリコンは地政学的嵐に無縁ではありません。しかし、ほとんどすべての注目は、データセンター向けの先進的な AI チップに集中しています。 Nvidia チップの別のファミリーである Jetson には、あまり注目されていません。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/telangana/350-under-surveillance-after-two-suspected-nipah-deaths-in-telanganas-jagtial-district/article71787315.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-08T00:59:28.000Z",
-      "originalTitle": "350 under surveillance after two suspected Nipah deaths in Telangana’s Jagtial district",
-      "title": "テランガーナ州ジャグティアル地区でニパ容疑者2人死亡、350人が監視下に",
-      "summary": "トディの収集、販売、消費が一時的に禁止される。政府病院にも特別隔離施設が設置される",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.channelnewsasia.com/asia/malaysia-anthony-loke-resume-transport-minister-king-order-6618881",
-      "region": "sea",
-      "source": "CNA",
-      "publishedAt": "2026-12-08T00:59:00.000Z",
-      "originalTitle": "Anthony Loke to resume duties as Malaysia’s transport minister following king’s decree",
-      "title": "アンソニー・ローク氏、国王の布告を受けてマレーシア運輸大臣としての任務を再開",
-      "summary": "同党は12月7日の声明で、民主行動党幹事長は残りの任期中、閣僚の給与と手当を教育目的に寄付すると発表した。",
       "translationStatus": "translated"
     }
   ]
