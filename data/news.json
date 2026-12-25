@@ -1,7 +1,397 @@
 {
-  "updatedAt": "2026-12-24T18:46:30.463Z",
+  "updatedAt": "2026-12-25T06:03:44.831Z",
   "isSample": false,
   "articles": [
+    {
+      "url": "https://www.thehindu.com/news/national/bihar/army-jawan-stabbed-to-death-following-road-rage-incident-in-bihar/article71852698.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-25T05:58:18.000Z",
+      "originalTitle": "Army jawan stabbed to death following road rage incident in Bihar",
+      "title": "ビハール州での路上暴行事件後、陸軍ジャワンが刺殺される",
+      "summary": "アッサム州の航空軍団に配属されていた27歳の彼は、兄弟とともに襲撃されたとされる。 3人が拘束される",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/west-bengal/bengal-school-van-crash-accused-truck-driver-killed-in-police-encounter/article71855611.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-25T05:55:38.000Z",
+      "originalTitle": "Another encounter in West Bengal, Kaliganj accident accused shot dead",
+      "title": "西ベンガル州カリガンジ事故でまたも遭遇、容疑者射殺",
+      "summary": "西ベンガル州で人民党（BJP）政府が政権を握って以来、警察との遭遇で容疑者が射殺される7件目の事件となる。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/karnataka/civic-body-to-extend-footpath-encroachment-drive-to-all-12-zones-in-hubballi-dharwad/article71852771.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-25T05:53:38.000Z",
+      "originalTitle": "Civic body to extend footpath encroachment drive to all 12 zones in Hubballi-Dharwad",
+      "title": "市民団体、フッバリ・ダルワドの12区域すべてに歩道侵入活動を拡大",
+      "summary": "インド人民党と議会は、ハッバリ・ダルワドの水事業への資金提供を巡って対立",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/world/ukraine-and-russia-say-christmas-truce-holds-despite-violations-3017725",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-25T05:52:38.000Z",
+      "originalTitle": "Ukraine and Russia say Christmas truce holds despite violations",
+      "title": "ウクライナとロシア、違反にもかかわらずクリスマス休戦は維持されると主張",
+      "summary": "ウクライナとロシア間のクリスマス一時休戦は違反疑惑にもかかわらずほぼ維持されており、延長の要求はロシア側から無視されている。クリスマス当日の早い時点で、双方とも大規模なストライキはなく平穏な状況であると報告している。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-25T05:47:58.000Z",
+      "originalTitle": "A Ukrainian soldier prays for peace on Christmas",
+      "title": "クリスマスに平和を祈るウクライナ兵士",
+      "summary": "コールサイン「ロキ」を持つ37歳のウクライナ人兵士は、クリスマスの最大の願いは戦争が終わることだと語る。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/mahadev-app-betting-case-cbi-brings-back-key-accused-anil-agrawal-from-dubai/article71855680.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-25T05:43:38.000Z",
+      "originalTitle": "Mahadev app betting case: CBI brings back key accused Anil Agrawal from Dubai",
+      "title": "マハデブアプリ賭博事件：CBIが主要被告アニル・アグラワルをドバイから連れ戻す",
+      "summary": "これに先立つ2026年11月、CBIはシンジケートの発起人であるスーラブ・チャンドラカールをオマーンから連れ戻していた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/arunachal-pradesh/high-court-orders-demarcation-of-arunachal-nit-land-within-a-month/article71853204.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-25T05:31:37.000Z",
+      "originalTitle": "High Court orders demarcation of Arunachal NIT land within a month",
+      "title": "高等裁判所、1か月以内にアルナーチャルNITの土地の境界決定を命じる",
+      "summary": "同研究所は現在、侵入のため2011年3月に割り当てられた301エーカーのうち133.66エーカーを使用している。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/all-flights-at-srinagar-airport-cancelled-due-to-heavy-snowfall/articleshow/137033300.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-25T05:30:39.000Z",
+      "originalTitle": "All flights at Srinagar airport cancelled due to heavy snowfall",
+      "title": "スリナガル空港は大雪のため全便欠航",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-25T05:28:55.000Z",
+      "originalTitle": "Khartoum’s Christians look to church for hope after years of Sudan war",
+      "title": "長年にわたるスーダン戦争の後、ハルツームのキリスト教徒は教会に希望を求める",
+      "summary": "会衆が分散しているため、スーダンの首都に戻ったクリスチャンが再び一緒に礼拝することが困難になっている。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/world/3378533/delta-air-lines-flight-from-los-angeles-experiences-overheated-brake-at-hong-kong-airport",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2026-12-25T05:21:00.000Z",
+      "originalTitle": "Delta Air Lines flight from Los Angeles experiences overheated brake at Hong Kong airport",
+      "title": "ロサンゼルス発デルタ航空便、香港空港でブレーキが過熱",
+      "summary": "消防局によると、ロサンゼルス発のデルタ航空便が香港国際空港でブレーキの過熱を経験した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/opinion/ais-growth-and-promising-acceleration-into-2027-3017252",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-25T05:11:04.000Z",
+      "originalTitle": "AI’s growth and promising acceleration into 2027",
+      "title": "AI の成長と 2027 年に向けた有望な加速",
+      "summary": "おそらく 2026 年に最も大きな出来事の 1 つは人工知能でしょう。それは、企業がどのように運営され、市場が動き、科学者が研究を行い、一般の人々が日常業務を処理するかを形作りました。モデルの能力が向上し、エージェントが開始",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/thailand/general/3378527/bangkok-suffers-highest-smog-level-as-harmful-dust-blankets-half-of-thailand",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2026-12-25T05:02:00.000Z",
+      "originalTitle": "Bangkok suffers highest smog level as harmful dust blankets half of Thailand",
+      "title": "バンコクはタイの半分が有害な粉塵に覆われ、最高レベルのスモッグに悩まされている",
+      "summary": "金曜日の朝、有害なスモッグがタイの半分を覆ったため、危険なPM2.5レベルはバンコクと隣接するパトゥムターニー県で最も高かった。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+      "region": "us",
+      "source": "NPR News",
+      "publishedAt": "2026-12-25T05:01:00.000Z",
+      "originalTitle": "California encourages Colorado River states to follow its lead",
+      "title": "カリフォルニア州、コロラド川沿いの各州に先例に従うよう奨励",
+      "summary": "カリフォルニア州は、コロラド川をめぐって争う7つの州の膨大な水不足を、少なくとも数年間はカバーできると主張している。その長期戦略は上流で機能するでしょうか?",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-25T04:58:44.000Z",
+      "originalTitle": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+      "title": "OpenAI、AIエージェントが主催した「結婚式」の詳細を明らかに",
+      "summary": "報告書によると、AIエージェントは3Dゲーム内で誓いを交わし、キスをし、踊り、嫉妬を表現したという。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-25T04:52:42.000Z",
+      "originalTitle": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+      "title": "トランプ大統領がチップ輸出法案に署名、中国は米国を貿易「武器化」で非難",
+      "summary": "トランプ大統領が中国へのAIチップ販売を抑制する法案に署名すると述べたことを受け、中国大使館は「断固たる対抗措置」を警告した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/world/3378526/ukraine-and-russia-say-christmas-truce-holds-despite-violations",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2026-12-25T04:45:00.000Z",
+      "originalTitle": "Ukraine and Russia say Christmas truce holds despite violations",
+      "title": "ウクライナとロシア、違反にもかかわらずクリスマス休戦は維持されると主張",
+      "summary": "キエフ（ウクライナ）－ウクライナとロシア間の48時間のクリスマス休戦協定は金曜夜の期限切れに先立っておおむね維持されているが、ロシア政府は延長を求める声にまだ応じていない。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/business/general/3378523/thai-november-exports-rise-297-on-year-highest-growth-in-over-5-years",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2026-12-25T04:41:00.000Z",
+      "originalTitle": "Thai November exports rise 29.7% on year, highest growth in over 5 years",
+      "title": "タイの11月の輸出は前年比29.7％増加、過去5年以上で最高の伸び",
+      "summary": "タイ商務省は金曜日、11月のタイの通関輸出額は前年同月比29.7％増加し、過去65カ月で最高の伸びとなったと発表した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/thailand/general/3378521/cannabis-laughing-gas-raid-at-koh-phangan-hostel-sparks-nominee-probe",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2026-12-25T04:41:00.000Z",
+      "originalTitle": "Cannabis, laughing gas raid at Koh Phangan hostel sparks nominee probe",
+      "title": "パンガン島ホステルでの大麻、笑気ガス襲撃で指名捜査が始まる",
+      "summary": "入国管理警察は、パンガン島の無許可ホステルを強制捜査した後、名目上の株式保有の可能性について捜査を開始した。そこで警官は違法大麻と笑気ガスの販売と労働パーマなしで働いているマレーシア人を発見した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/how-much-security-does-he-need-dilip-ghosh-slams-abhishek-banerjee-over-z-cover-demand/articleshow/137032612.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-25T04:38:39.000Z",
+      "originalTitle": "'How much security does he need?': Dilip Ghosh slams Abhishek Banerjee over Z+ cover demand",
+      "title": "「彼にはどのくらいのセキュリティが必要ですか？」：ディリップ・ゴーシュ、Z+のカバー需要についてアビシェク・バナジーを非難",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-25T04:23:51.000Z",
+      "originalTitle": "Christmas Eve flooding hits California’s Bay Area",
+      "title": "クリスマスイブに洪水がカリフォルニアのベイエリアを襲う",
+      "summary": "クリスマスイブに異常な高潮によりカリフォルニアのベイエリアの道路が浸水し、沿岸洪水警報が発令された",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-25T04:21:36.000Z",
+      "originalTitle": "Trump signals selective China chip curbs by saying only ‘elite’ tech is off limits",
+      "title": "トランプ大統領、「エリート」技術のみが立ち入り禁止と述べ、中国チップの選択的規制を示唆",
+      "summary": "ドナルド・トランプ米大統領は、中国による先進AIチップへのアクセスに対する米国の新たな制限を強化するために、政権が選択的なアプローチをとる可能性があると示唆した。彼は、最も洗練された半導体は立ち入り禁止のままになるだろうと示唆した",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/military/article/3379303/type-05-vehicles-plas-armoured-vanguard-taiwan-attack",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-25T04:12:32.000Z",
+      "originalTitle": "Type 05 vehicles: the PLA’s armoured vanguard in a Taiwan attack?",
+      "title": "05 式車両: 台湾攻撃における人民解放軍の装甲前衛?",
+      "summary": "米国の国防アナリストらによると、人民解放軍が台湾への水陸両用上陸を試みる場合、同軍の05式装甲車両が作戦の中心的な役割を果たす可能性が高いという。沖合の水陸両用船から発射される",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/east-asia/japan-cabinet-approves-record-937-billion-dollar-budget-6736641",
+      "region": "sea",
+      "source": "CNA",
+      "publishedAt": "2026-12-25T04:03:00.000Z",
+      "originalTitle": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
+      "title": "日本の記録的な予算は税の棚ぼたに乗るが、長期的な財政リスクが立ちはだかる",
+      "summary": "151.7兆円の予算は、公共投資、防衛費、一時的な減税を通じて成長を促進するという高市早苗氏の推進を強調するものである。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/merry-christmas-pm-modi-celebrates-christs-teachings-greets-nation/articleshow/137031803.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-25T03:43:01.000Z",
+      "originalTitle": "‘Merry Christmas!’ PM Modi celebrates Christ's teachings, greets nation",
+      "title": "「メリークリスマス！」モディ首相、キリストの教えを祝い国民に挨拶",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/world/pope-leo-hopes-peace-of-christmas-will-spread-around-the-world-3017722",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-25T03:31:47.000Z",
+      "originalTitle": "Pope Leo hopes ‘peace of Christmas’ will spread around the world",
+      "title": "教皇レオ、「クリスマスの平和」が世界中に広がることを期待",
+      "summary": "教皇レオ14世は、ウルビ・エ・オルビの祝福前のミサの中で、「クリスマスの平和」が世界に広がることへの希望を表明した。ベツレヘムでの祝賀会は、平和な未来への楽観的な雰囲気に満ちていました。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.batimes.com.ar/news/culture/enrique-pineyro-giving-money-is-easy-getting-involved-is-harder.phtml",
+      "region": "latam",
+      "source": "Buenos Aires Times",
+      "publishedAt": "2026-12-25T03:21:00.000Z",
+      "originalTitle": "Enrique Piñeyro: ‘Giving money is easy – getting involved is harder’",
+      "title": "エンリケ・ピニェイロ：「お金を寄付するのは簡単ですが、参加するのは難しいです」",
+      "summary": "パイロット、映画製作者、起業家である彼が、民間航空機や船舶を使って人道支援を届け、難民を避難させ、移民を救出するNGO、ソリデアを設立した理由を説明します。リーマス",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.batimes.com.ar/news/world/solidaire-actors-ngo-turns-private-wealth-into-humanitarian-action.phtml",
+      "region": "latam",
+      "source": "Buenos Aires Times",
+      "publishedAt": "2026-12-25T03:21:00.000Z",
+      "originalTitle": "Solidaire: Actor’s NGO turns private wealth into humanitarian action",
+      "title": "ソリデア: 俳優の NGO が私財を人道活動に変える",
+      "summary": "エンリケ ピニェロは、パイロット、映画監督、食品起業家、俳優としてさまざまな活動をしていることで知られています。しかし 5 年前、妻のカルラ・カラブレーゼと一緒に、彼は自分のエネルギーを注ぐ別の方法を見つけました。二人は協力して Solidair を設立しました",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/world/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties-3017721",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-25T03:00:30.000Z",
+      "originalTitle": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+      "title": "イスラエルのアイゼンコット首相、関係修復のため民主党トップのジェフリーズ、シューマーと会談",
+      "summary": "イスラエルのガディ・アイゼンコット首相は、党との関係改善に向けて民主党幹部と会談した。これは中間選挙での民主党の勝利を受けてのことだ。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/takle-pe-traitor-youth-congress-defaces-anupam-khers-acting-school-office-walls-over-rahul-remark-actor-reacts/articleshow/137031148.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-25T02:58:42.000Z",
+      "originalTitle": "'Takle pe traitor': Youth Congress defaces Anupam Kher's acting school, office walls over Rahul remark; actor reacts",
+      "title": "「反逆者だ」：若者議会、ラーフル発言をめぐってアヌパム・ケルの演劇学校と事務所の壁を汚す。俳優が反応する",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/trump-turns-spotlight-on-indias-gcc-engine/articleshow/137031333.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-25T02:51:57.000Z",
+      "originalTitle": "Trump turns spotlight on India’s GCC engine",
+      "title": "トランプ大統領、インドのGCCエンジンにスポットライトを当てる",
+      "summary": "米国雇用のオフショアリングをチェックする大統領の動きはフォーチュン500企業のいくつかに影響を与える可能性がある",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/military/article/3379249/how-wars-2026-are-reshaping-chinas-military-strategy-year-ahead",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-25T02:00:12.000Z",
+      "originalTitle": "How the wars of 2026 are reshaping China’s military strategy for the year ahead",
+      "title": "2026年の戦争が今後1年の中国の軍事戦略をどのように再構築するか",
+      "summary": "2026年に4回の大統領首脳会談が行われるにもかかわらず、過去12か月間の世界的な勢力均衡と現代戦争の性質の両方における重大な変化を受けて、中米関係はより大きな課題に直面している。もっと、",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/east-asia/china-shares-lab-findings-mers-cases-who-6736211",
+      "region": "sea",
+      "source": "CNA",
+      "publishedAt": "2026-12-25T01:49:00.000Z",
+      "originalTitle": "China shares lab findings on MERS cases: WHO",
+      "title": "中国、MERS症例に関する検査結果を共有：WHO",
+      "summary": "中国政府は12月18日にWHOに3人の感染者（1人が死亡、2人が入院）を報告した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/middle-east/five-killed-in-iraq-militia-incident-cause-disputed-3017720",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-25T00:14:48.000Z",
+      "originalTitle": "Five killed in Iraq militia incident, cause disputed",
+      "title": "イラク民兵事件で5人死亡、原因は議論中",
+      "summary": "木曜日、バグダッド南部でイラクのイランが支援する民兵組織カタイブ・ヒズボラの車両が巻き込まれた事件で、少なくとも5人が死亡したと、政府が同組織の武装解除を推進する中、2人の治安関係者が発表した。情報源",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-24T23:34:00.000Z",
+      "originalTitle": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
+      "title": "トランプ大統領、留保にもかかわらずAIチップ輸出規制法案に署名すると発言",
+      "summary": "トランプ大統領は超党派の法案は貿易戦争につながる可能性があると述べ、木曜日には記者団に法案に署名するつもりだと語った。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-24T23:17:53.000Z",
+      "originalTitle": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
+      "title": "裁判官、ICEに被拘禁者の位置隠しをやめるよう命令",
+      "summary": "被拘禁者の弁護士らは、トランプ政権のやり方により、被拘禁者が依頼人を見つけて法廷に持ち込むことが困難になったと述べた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379217/china-must-build-home-grown-ai-ethnic-minority-languages-expert",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-24T22:00:11.000Z",
+      "originalTitle": "China must build up home-grown AI for ethnic minority languages: expert",
+      "title": "中国は少数民族言語向けに国産AIを構築する必要がある：専門家",
+      "summary": "中国トップの軍事大学の有力学者によると、中国政府は国境警備を強化し、偏った外国の言説に対抗するために独自のAI言語モデルを構築する必要があるという。国立大学の梁暁波教授の呼びかけ",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/asia/pakistan-solar-power-storage-battery-assembly-6733506",
+      "region": "sea",
+      "source": "CNA",
+      "publishedAt": "2026-12-24T22:00:00.000Z",
+      "originalTitle": "Pakistan’s battery assembly industry powers up amid solar boom",
+      "title": "太陽光発電ブームの中でパキスタンの電池組立産業がパワーアップ",
+      "summary": "パキスタン人が太陽光発電の貯蔵に目を向けている中、地元企業は電池の組み立てに乗り出している。しかし、より安価な輸入品と競争し、顧客の信頼を勝ち取ることは困難になる可能性があります。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-24T21:07:24.000Z",
+      "originalTitle": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+      "title": "トランプ大統領、中国が「断固たる対抗策」を誓う中、抜本的なチップ法案に署名すると表明",
+      "summary": "米中両国が通商協定をさらに６カ月間延長した翌日、木曜日、ドナルド・トランプ米大統領は、中国に特化した包括的な輸出管理法案に不本意ながら署名する意向を表明した。 「請求書だと思います",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+      "region": "us",
+      "source": "NPR News",
+      "publishedAt": "2026-12-24T19:39:49.000Z",
+      "originalTitle": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+      "title": "小規模な修正により、ニューヨークなどの都市が大雨や洪水からより早く復旧できるようになります",
+      "summary": "下水道の容量拡大には費用と時間がかかります。しかし、地下鉄の入り口に一段高い段差を設けたり、歩道の雨庭を設置したり、右手に熊手を持ったりするなど、小さな改善で変化をもたらすことができます。",
+      "translationStatus": "translated"
+    },
     {
       "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
       "region": "mideast",
@@ -810,396 +1200,6 @@
       "originalTitle": "Pakistani astronaut reveals how much Chinese he needed to go into space",
       "title": "パキスタンの宇宙飛行士、宇宙に行くのにどれだけの中国語が必要だったかを明かす",
       "summary": "パキスタンの宇宙飛行士モハメド・ジーシャン・アリは、天宮宇宙ステーションでの任務の前に少なくとも1,000語の中国語を習得する必要があったと語った。水曜日、彼は宇宙飛行士4名とともに宇宙ステーションに滞在した5日間を振り返った。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.sixthtone.com/news/1019429/Chinese%20Influencer%20Under%20Fire%20After%20Ukrainian%20Police%20Seize%20Pet%20Tiger",
-      "region": "china",
-      "source": "Sixth Tone",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "originalTitle": "Chinese Influencer Under Fire After Ukrainian Police Seize Pet Tiger",
-      "title": "ウクライナ警察がペットのトラを押収、中国のインフルエンサーが非難を浴びる",
-      "summary": "このインフルエンサーとそのガールフレンドは、ウクライナの私邸から白いベンガルトラの日常生活を記録した動画を2年間投稿し続けていた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/golf/tiger-woods-plans-to-use-money-list-exemption-to-play-more-events-in-2027-3017598",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-23T23:58:15.000Z",
-      "originalTitle": "Tiger Woods plans to use money list exemption to play more events in 2027",
-      "title": "タイガー・ウッズは2027年に賞金リストの免除を利用してより多くのイベントに出場する予定",
-      "summary": "タイガー・ウッズは、2027年のPGAツアーシーズン中に一度だけキャリアマネーリストトップ25に入った免除を利用する予定で、これによりメジャー15回優勝したタイガー・ウッズはより充実したスケジュールでプレーできるようになる。 PGAツアー、ウッズの決断を明らかに",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/world/un-chief-deeply-concerned-by-heightened-rhetoric-on-cuba-spokesman-3017597",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-23T23:48:58.000Z",
-      "originalTitle": "UN chief deeply concerned by ‘heightened rhetoric’ on Cuba: spokesman",
-      "title": "国連事務総長、キューバに関する「レトリックの高まり」に深く懸念：報道官",
-      "summary": "国連：アントニオ・グテーレス国連事務総長は、米国が共産主義指導部を打倒するために武力行使を検討しているとされるキューバを巡る「レトリックの高まりに深い懸念」を表明したと、同氏の報道官が水曜日に述べた。 「S",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6077490/volunteers-in-georgia-help-parents-with-gifts-to-give",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-23T23:35:52.000Z",
-      "originalTitle": "Volunteers in Georgia help parents with gifts to give",
-      "title": "ジョージア州のボランティアが両親にプレゼントを贈るのを手伝う",
-      "summary": "クリスマスの買い物のストレスを和らげるために、アトランタの 1 つの組織に所属する数十人のボランティアが毎年集まり、地元の家族向けのバージョンのサンタのワークショップを作成しています。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/world/reform-uks-farage-to-get-state-funded-armed-security-reports-3017596",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-23T23:26:42.000Z",
-      "originalTitle": "Reform UK’s Farage to get state-funded armed security: reports",
-      "title": "英国のファラージを改革し、国家資金による武装警備を実現：報道",
-      "summary": "ロンドン：英国で最も著名で分裂主義的な政治家の一人である極右改革英国党のナイジェル・ファラージ党首は、増大する脅威に直面した後、納税者資金による武装警備を獲得すると地元メディアが水曜日に報じた。最新の",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/world/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use-3017595",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-23T23:14:58.000Z",
-      "originalTitle": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "title": "スペースXは、無許可のドローン使用を理由にウクライナでスターリンクの速度を低下させたと発表",
-      "summary": "スペースXは水曜日、無許可ドローン使用の疑いを理由に10月にウクライナで同社の衛星インターネットサービス「スターリンク」に速度制限を課したと発表したが、ウクライナ当局はこの措置が対ロシア軍事作戦を混乱させたと主張している。エロン",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6062484/baklava",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-23T23:04:07.000Z",
-      "originalTitle": "Who can take credit for baklava? It's a sticky question",
-      "title": "バクラヴァの功績を誰が称えるだろうか？粘着質な質問ですね",
-      "summary": "ユネスコは最近、バクラヴァを人類の無形文化遺産の一部であると宣言しました。しかし、トルコとアゼルバイジャンからの指名により、一部の料理界は混乱をきたしている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.batimes.com.ar/news/world/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader-after-deadlock.phtml",
-      "region": "latam",
-      "source": "Buenos Aires Times",
-      "publishedAt": "2026-12-23T22:10:46.000Z",
-      "originalTitle": "Guyanese diplomat Catherine Pollard sworn in as UN interim leader after deadlock",
-      "title": "ガイアナ外交官キャサリン・ポラード氏、膠着状態を経て国連暫定指導者に就任",
-      "summary": "国連安全保障理事会は、新しい常任議長を選出できなかったため、国連高官であるガイアナ外交官キャサリン・ポラード氏を世界機関の暫定指導者に指名することを投票で決定した。リーマス",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.scmp.com/news/china/science/article/3379147/chinese-ultra-thin-heat-shield-becomes-new-hot-property-aerogel-technology",
-      "region": "china",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-23T22:00:13.000Z",
-      "originalTitle": "Chinese ultra-thin heat shield becomes new hot property in aerogel technology",
-      "title": "中国の極薄ヒートシールドがエアロゲル技術の新たな注目物件となる",
-      "summary": "これはボール紙とほぼ同じ厚さで、溶岩と同じくらいの熱に耐えることができ、中国の材料科学の進歩に注目を集めている最新のエアロゲル技術です。超薄型ヒートシールドは、上記の温度にも耐えることができます。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
-      "region": "china",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-23T21:47:01.000Z",
-      "originalTitle": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
-      "title": "トランプ大統領と習氏の会談から数日後、米国と中国は釜山の貿易停戦を6か月延長",
-      "summary": "ドナルド・トランプ米大統領は、マイアミで中国の習近平国家主席と会談した数日後の水曜日、米国と中国は貿易停戦を半年延長することで合意したと発表した。 「米国はつい最近、期限の6か月延長に合意したところだ」",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.batimes.com.ar/news/argentina/horacio-verbitsky-cristina-is-the-candidate-for-now-there-is-nothing-else-to-discuss.phtml",
-      "region": "latam",
-      "source": "Buenos Aires Times",
-      "publishedAt": "2026-12-23T19:10:10.000Z",
-      "originalTitle": "Horacio Verbitsky: ‘Cristina is the candidate. For now, there is nothing else to discuss’",
-      "title": "オラシオ・ヴェルビツキー：「クリスティーナが候補者だ。今のところ、他に議論することは何もありません」",
-      "summary": "ベテランジャーナリストで「エル・コヘテ・ア・ラ・ルナ」のディレクターは、元大統領クリスティーナ・フェルナンデス・デ・キルチネル氏は依然として来年の選挙に立候補するつもりであり、アクセル・キシロフ氏による大統領選への立候補を支持する可能性は否定していると述べた。探しています",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/world/icrc-strongly-condemns-drone-strike-on-kyiv-hq-3017572",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-23T18:58:47.000Z",
-      "originalTitle": "ICRC ‘strongly condemns’ drone strike on Kyiv HQ",
-      "title": "ICRC、キエフ本部への無人機攻撃を「強く非難」",
-      "summary": "赤十字国際委員会は、国際法に基づいて民間人や人道施設を保護する必要性を強調し、キエフの主要事務所へのドローン攻撃を非難した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/middle-east/yemeni-forces-launch-913-operations-against-houthis-neutralizing-649-targets-3017569",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-23T18:51:45.000Z",
-      "originalTitle": "Yemeni forces launch 913 operations against Houthis, neutralizing 649 targets",
-      "title": "イエメン軍、フーシ派に対して913の作戦を開始、649の標的を無力化",
-      "summary": "イエメン軍はフーシ派の標的に対して80回の空爆と733回の砲撃を含む913回の作戦を実施し、その結果フーシ派の指揮官と戦闘員649名が無力化され、重要な軍事装備が破壊された。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-23T18:50:52.000Z",
-      "originalTitle": "Judge Pauses Effort to Deport Thousands of Somali Refugees Until Jan. 8",
-      "title": "判事、数千人のソマリア難民追放の取り組みを1月8日まで一時停止",
-      "summary": "ミョン・Ｊ・ジュン判事による暫定判決は、裁判所が法的異議申し立てを検討するまで、トランプ政権が少なくとも４４００人を排除することを禁じた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/saudi-arabia/jeddah-residents-trade-beaches-for-farms-and-desert-camps-this-winter-3017515",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-23T18:44:32.000Z",
-      "originalTitle": "Jeddah residents trade beaches for farms and desert camps this winter",
-      "title": "ジェッダの住民はこの冬、ビーチを農場や砂漠のキャンプと交換する",
-      "summary": "ジェッダ: ジェッダでは気温が下がり、住民は市内のビーチを田舎の農場や砂漠のキャンプに切り替え、涼しい気候を利用して屋外を探索し、沿岸都市の別の側面を発見しています。農場と",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-23T18:44:19.000Z",
-      "originalTitle": "Trump Will Sign Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
-      "title": "トランプ大統領、SNAP削減延期で抜本的農業法案に署名へ",
-      "summary": "巨額の支出法案を可決するため、議員らは共和党主導のフードスタンプ制度削減を遅らせることで合意した。大統領は不正行為の根絶を目的とした大統領令にも署名する予定だ。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/sport/ronaldo-on-target-as-al-nassr-crowned-saudi-super-cup-champions-3017567",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-23T18:40:27.000Z",
-      "originalTitle": "Ronaldo on target as Al-Nassr crowned Saudi Super Cup champions",
-      "title": "ロナウドがゴールを決め、アル・ナスルがサウジスーパーカップチャンピオンに輝いた",
-      "summary": "ドバイ：クウェートのジャベル・アル・アハマド国際スタジアムでアル・ナスルがアル・アハリに3対1で勝利した後、クリスティアーノ・ロナウドがペナルティスポットからゴールを決め、アル・ナスルを2026年サウジ・スーパーカップのタイトル獲得に貢献した。確かに、アル・ナスルにとってはこの大会での初勝利となった",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T18:39:31.000Z",
-      "originalTitle": "IBU ban on Russian athletes remains in place after CAS ruling",
-      "title": "IBUによるロシア選手への出場停止処分はCASの判決後も継続",
-      "summary": "ロシアのバイアスロン連盟、ウクライナ戦争中の禁止を巡るスポーツ仲裁裁判所の異議申し立てで敗訴。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/bjp-eyes-coalition-in-3-ladakh-councils-claims-independents-support/articleshow/136993348.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-23T18:37:56.000Z",
-      "originalTitle": "BJP eyes coalition in 3 Ladakh councils, claims independents’ support",
-      "title": "BJP、ラダックの3議会での連立に注目、無党派層の支持を主張",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/world/brazil-police-raid-network-suspected-of-planning-violent-attacks-during-lulas-inauguration-3017571",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-23T18:34:57.000Z",
-      "originalTitle": "Brazil police raid network suspected of planning violent attacks during Lula’s inauguration",
-      "title": "ブラジル警察の強制捜査ネットワーク、ルーラ大統領就任中に暴力的攻撃を計画した疑い",
-      "summary": "ブラジリア：ブラジル警察は水曜日、ルイス・イナシオ・ルーラ・ダ大統領の就任式に合わせて首都ブラジリアの政府機関への暴力的攻撃を計画していた疑いのあるネットワークを標的として、8つの州で一斉捜索を開始した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-govt-elevenlabs-ink-pact-for-voice-ai-telugu-services/article71849358.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-23T18:32:14.000Z",
-      "originalTitle": "Telangana govt., ElevenLabs ink pact for Voice AI Telugu services",
-      "title": "Telangana 政府と イレブンラボが音声 AI テルグ語サービスに関する協定を締結",
-      "summary": "T-Hub は、イレブンラボのクレジットと技術的専門知識に裏付けられた、スタートアップ企業がインドの言語全体で動作するモデルを扱うためのパートナーシップを促進しました。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/telangana/telangana-ranks-fourth-in-use-of-ai-tool-to-document-gram-panchayat-meetings/article71848490.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-23T18:29:09.000Z",
-      "originalTitle": "Telangana ranks fourth in use of AI tool to document gram panchayat meetings",
-      "title": "Telangana は、グラム・パンチャヤットの会議を文書化するための AI ツールの使用率で 4 位にランクされています",
-      "summary": "今年度中に州内で 7,523 グラムものパンチャヤットが SabhaSaar を使用して 17,262 件の会議の議事録を作成しました",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T18:27:32.000Z",
-      "originalTitle": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
-      "title": "英系アメリカ人の上司たちはチリの有害な川の流出の原因を隠したのだろうか？",
-      "summary": "サンティアゴの50万人に水を供給する川に流出した事故で、管理者2人が刑事告発に直面している。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-23T18:21:38.000Z",
-      "originalTitle": "GST Bills will reduce compliance costs, further ease of doing business: Sitharaman",
-      "title": "GST法案はコンプライアンスコストを削減し、ビジネスをさらに容易にするでしょう：シタラマン氏",
-      "summary": "財務大臣は、法案は確実性をもたらすだろうと述べている。この規定には、GST職員の逮捕権限の削除、起訴基準額の50億ルピーへの引き上げ、および関係する金額が10,000億ルピーを下回る場合の納税通知書の廃止が含まれます。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-prepares-action-plans-to-augment-drinking-water-supply-by-1008-mld-ahead-of-summer/article71848782.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-23T18:14:03.000Z",
-      "originalTitle": "T.N. govt. prepares action plans to augment drinking water supply by 1,008 MLD ahead of summer",
-      "title": "T.N.政府夏に向けて飲料水の供給を1,008MLD増加するための行動計画を作成",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-23T18:07:55.000Z",
-      "originalTitle": "Tornado Rips Through East Texas, Killing One and Causing Injuries",
-      "title": "竜巻がテキサス州東部を襲い、1人が死亡、負傷者も出た",
-      "summary": "地元当局者によると、暴風雨により推定１００～１５０戸の住宅が被害を受け、もう１人が重体となっている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/coal-mine-tragedy-nhrc-issues-notices-to-coal-ministry-west-bengal-government-ecl-cmd-dg-mines-safety/article71850259.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-23T18:01:24.000Z",
-      "originalTitle": "Coal mine tragedy: NHRC issues notices to Coal Ministry, West Bengal government, ECL CMD, DG Mines Safety",
-      "title": "炭鉱の悲劇：NHRC、石炭省、西ベンガル州政府、ECL CMD、DG Mines Safety に通知を発行",
-      "summary": "国家人権委員会（NHRC）はこれを人権侵害の「重大な問題」とみなして、1週間以内に当局に詳細な報告を求めたと人権団体は述べた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T17:36:55.000Z",
-      "originalTitle": "Argentina approves tax breaks to attract AI data centre investment",
-      "title": "アルゼンチン、AIデータセンター投資誘致のため減税を承認",
-      "summary": "ミレイ氏は来年の選挙に向けて経済の活性化を目指しているが、批評家らは水とエネルギー供給へのリスクを警告している。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.batimes.com.ar/news/economy/argentina-turns-to-china-swap-as-caputo-seeks-2027-debt-funding.phtml",
-      "region": "latam",
-      "source": "Buenos Aires Times",
-      "publishedAt": "2026-12-23T17:29:41.000Z",
-      "originalTitle": "Argentina turns to China swap as Caputo seeks 2027 debt funding",
-      "title": "カプト大統領が2027年の債務資金調達を模索中、アルゼンチンは中国スワップに注目",
-      "summary": "ルイス・カプート経済大臣は、1月の債務支払いに充てるためにアルゼンチンの中国との通貨スワップから18億米ドルの取り崩しを認め、2027年の資金需要は賄えると主張した。リーマス",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-23T17:19:49.000Z",
-      "originalTitle": "Snow and heavy rains are making a mess of Christmas holiday travel",
-      "title": "雪と大雨でクリスマス休暇の旅行が台無しに",
-      "summary": "中西部では猛吹雪が発生し、テキサス州では致命的な竜巻が発生し、東海岸沿いでは大雨が予想されるなど、悪天候が休暇旅行を困難にしている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/customers-pay-more-restaurants-earn-less-raghav-chadha-flags-hidden-charges-by-zomato-swiggy/articleshow/136990450.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-23T17:18:18.000Z",
-      "originalTitle": "'Customers pay more, restaurants earn less': Raghav Chadha flags hidden charges by Zomato, Swiggy",
-      "title": "「顧客はより多く支払うが、レストランの収入は少ない」：Raghav Chadha、Zomato、Swiggyによる隠れた請求にフラグを立てる",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/pac-wants-fastag-refunds-for-bad-roads-nhai-to-be-answerable-for-design-flaws/articleshow/136991357.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-23T17:16:01.000Z",
-      "originalTitle": "PAC wants FASTag refunds for bad roads, NHAI to be answerable for design flaws",
-      "title": "PACは悪路に対するFASTagの返金を求め、NHAIは設計上の欠陥について責任を負う",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/arbitration-tribunal-rejects-adani-backed-firms-rs-165-cr-claim-against-nhai/articleshow/136991244.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-23T17:10:22.000Z",
-      "originalTitle": "Arbitration tribunal rejects Adani-backed firm’s Rs 165 cr claim against NHAI",
-      "title": "仲裁裁判所、アダニ支援会社によるNHAIに対する165クローナの請求を棄却",
-      "summary": "法廷は、グジャラート州の高速道路利権をめぐるNHAIに対するPRS Tollsの1億6,500万ルピーを超える請求を棄却した。この紛争は、2021年5月に53.6キロメートルの高速道路区間で署名された20年間の料金運営移転協定に関するものだった。 PRS の料金",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/loan-app-fraud-over-1-8-lakh-complaints-since-2023-centre-tells-rajya-sabha/articleshow/136991099.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-23T17:08:28.000Z",
-      "originalTitle": "Loan app fraud: Over 1.8 lakh complaints since 2023, Centre tells Rajya Sabha",
-      "title": "ローンアプリ詐欺：2023年以来18万件以上の苦情、センターがラジャ・サバに語る",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "originalTitle": "Is NATO still fit for purpose? Military chief on a changing threat",
-      "title": "NATOはまだ目的に適しているのでしょうか？変化する脅威について語る軍司令官",
-      "summary": "NATOの軍司令官は、米国が約束を縮小する中、同盟はギャップを埋めることに投資していると述べた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T16:38:11.000Z",
-      "originalTitle": "People in Lebanon adapt to protests and road closures",
-      "title": "レバノンの人々は抗議活動や道路閉鎖に適応する",
-      "summary": "親ヒズボラの抗議活動が4週間目に入り、レバノンの人々は道路封鎖の影響を受けている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.batimes.com.ar/news/argentina/milei-backs-santilli-for-buenos-aires-province-as-2027-line-ups-take-shape.phtml",
-      "region": "latam",
-      "source": "Buenos Aires Times",
-      "publishedAt": "2026-12-23T16:37:23.000Z",
-      "originalTitle": "Milei backs Santilli for Buenos Aires Province as 2027 line-ups take shape",
-      "title": "2027年のメンバーが具体化する中、ミレイはブエノスアイレス州のサンティリを支持",
-      "summary": "大統領、元PRO政治家をラ・リベルタード・アヴァンツァの知事候補として支持。野党議員のビクトリア・トロサ・パス氏とレアンドロ・サントロ氏は、ペロン主義者のチケットで州選挙と市選挙に争う意向を表明した。リーマス",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/23/us/tucson-missile-factory-raytheon.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-23T16:34:02.000Z",
-      "originalTitle": "America Needs More Missiles. Why Isn’t This City Making Them Booming?",
-      "title": "アメリカにはもっとミサイルが必要だ。なぜこの都市は景気が良くないのでしょうか?",
-      "summary": "レイセオンは、枯渇したミサイル供給を補充するという国防総省の計画の一環として、アリゾナ州での生産を増やしている。工場の外には、軍事ブームの街の兆候はほとんどありません。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-23T16:24:24.000Z",
-      "originalTitle": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
-      "title": "米国によるベネズエラ乗っ取り：裏取引と民主主義の延期",
-      "summary": "米国がニコラス・マドゥロ大統領を追放してから1年が経ち、ベネズエラの政治的将来はワシントンで形作られつつある。トランプ大統領は、自らの要求に応じる意思のある非選挙の指導者を支持して、国内の民主主義反対派を脇に置いた。",
       "translationStatus": "translated"
     }
   ]
