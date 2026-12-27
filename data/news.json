@@ -1,7 +1,377 @@
 {
-  "updatedAt": "2026-12-26T17:42:06.491Z",
+  "updatedAt": "2026-12-27T05:49:18.300Z",
   "isSample": false,
   "articles": [
+    {
+      "url": "https://www.arabnews.com/world/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor-3017896",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-27T05:40:22.000Z",
+      "originalTitle": "Hasina will be ‘arrested immediately’ if she returns: Bangladesh chief prosecutor",
+      "title": "ハシナ氏は帰国すれば「直ちに逮捕」されるだろう：バングラデシュ首席検察官",
+      "summary": "バングラデシュの元首相シェイク・ハシナ氏は、インド亡命先から帰国すれば即時逮捕される可能性があると同国の首席検察官が警告した。この声明は、ハシナさんが帰国の計画を立てている中で出たものである。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/mohammed-shami-likely-to-join-rld-during-jayant-chaudharys-visit-to-his-native-village/articleshow/137075097.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-27T05:18:52.000Z",
+      "originalTitle": "Mohammed Shami likely to join RLD during Jayant Chaudhary's visit to his native village",
+      "title": "モハメド・シャミは、ジャヤン・チョーダリーの故郷の村訪問中にRLDに参加する可能性が高い",
+      "summary": "クリケット選手のモハメド・シャミ氏は、日曜日に連合大臣兼党首のジャヤント・チョーダリー氏がアムロハを訪問し、クリケット選手の村での集会で演説する際に、ラシュトリヤ・ロク・ダルに参加すると予想されている。もし彼がRLDに加入すれば、シャミはFrに出場する可能性がある",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/education/pondicherry-university-to-launch-five-online-degrees-in-january-2027/article71861315.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-27T05:14:42.000Z",
+      "originalTitle": "Pondicherry University to launch five online degrees in January 2027",
+      "title": "ポンディシェリ大学、2027年1月に5つのオンライン学位を開設へ",
+      "summary": "この立ち上げは、以前は遠隔教育総局であった大学の遠隔・オンライン教育センター (CDOE) にとって新たな章の始まりとなります。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/middle-east/hezbollah-says-will-suspend-beirut-airport-road-blockade-on-sunday-3017878",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-27T05:14:38.000Z",
+      "originalTitle": "Hezbollah says will suspend Beirut airport road blockade on Sunday",
+      "title": "ヒズボラ、日曜日にベイルート空港の道路封鎖を中止すると発表",
+      "summary": "ベイルート：ヒズボラは日曜日、レバノン首都発着の航空便の停止につながったベイルート空港への道路封鎖の座り込みを中止すると発表した。 「委員会は日曜朝から空港道路での座り込みを中止する」",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-techie-murder-police-bring-back-suspect-arrested-in-goa-updates/article71861295.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-27T05:07:15.000Z",
+      "originalTitle": "Coimbatore techie murder: Police bring back suspect arrested in Goa; interrogation likely today",
+      "title": "コインバトール技術者殺人事件：ゴアで逮捕された容疑者を警察が連れ戻す。取り調べは今日行われる可能性が高い",
+      "summary": "警察関係者によると、被害者の生首の検死は今日正午までに完了する予定で、その後遺体は遺族に引き渡される予定だという。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-27T05:06:12.000Z",
+      "originalTitle": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+      "title": "米国大使、キューバはこれまでで「最も孤立している」と語る",
+      "summary": "マイク・ウォルツ米国国連大使は、キューバは「これまでで最も外交的に孤立している」と述べた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/solution-to-our-problems-lies-with-nda-sanjay-nishad-rules-out-split-amid-quota-row/articleshow/137075003.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-27T04:54:22.000Z",
+      "originalTitle": "'Solution to our problems lies with NDA': Sanjay Nishad rules out split amid quota row",
+      "title": "「私たちの問題の解決策はNDAにあります」：サンジェイ・ニシャド氏、割り当て問題での分裂を否定",
+      "summary": "留保要求によりサンジャイ・ニシャド氏とインド人民党指導部との協議が形づくられたが、ニシャド氏は2027年のウッタル・プラデーシュ州議会世論調査に向けて同党とNDAとの連携を再確認した。同氏によると、当局は地域社会の苦情に対して何らかの措置を講じると約束したという。マラ",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/world/3379054/nine-fans-die-in-crowd-crush-at-french-rappers-show-in-cameroon",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2026-12-27T04:45:00.000Z",
+      "originalTitle": "Nine fans die in crowd crush at French rapper's show in Cameroon",
+      "title": "カメルーンでのフランス人ラッパーのショーで群衆に押しつぶされファン9人死亡",
+      "summary": "カメルーン、ヤウンデ - 同国国営放送によると、土曜日にフランス人ラッパーがパフォーマンスを予定していたカメルーンの首都のスタジアムに群衆が入場し、少なくとも9人の女性が圧死した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/west-bengal/asansol-bengal-mine-blast-14th-day-updates/article71861302.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-27T04:44:10.000Z",
+      "originalTitle": "Bengal mine blast: Rescue operation enters 14th day, 20 still feared trapped",
+      "title": "ベンガル鉱山爆発：救助活動は14日目、20人がまだ閉じ込められる恐れ",
+      "summary": "12月13日の爆発で死亡が確認された42人のうち、これまでに36人の遺体が回収され、DNA鑑定後に家族に引き渡された。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/thailand/general/3379052/frost-hits-doi-inthanon-phu-ruea-as-winter-crowds-surge",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2026-12-27T04:43:00.000Z",
+      "originalTitle": "Frost hits Doi Inthanon, Phu Ruea as winter crowds surge",
+      "title": "冬に人出が急増、ドイ・インタノンとフー・ルアを霜が襲う",
+      "summary": "日曜朝、ドイ・インタノンの気温が摂氏４度まで下がったため、キウ・メー・パン自然遊歩道沿いの芝生は霜で覆われ、休暇のピーク時には１日７３００人以上の観光客が訪れた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/thailand/general/3379051/arsenic-level-in-community-water-supply-25-times-safety-limit",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2026-12-27T04:41:00.000Z",
+      "originalTitle": "Arsenic level in community water supply 25 times safety limit",
+      "title": "地域水道のヒ素濃度は安全基準の25倍",
+      "summary": "チェンライの地域水道に国の安全基準の25倍のヒ素が含まれていることが判明し、水道の閉鎖とさらなる調査を求める声が上がっている。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/middle-east/hezbollah-confirms-death-of-senior-commander-in-israeli-strike-3017873",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-27T04:31:57.000Z",
+      "originalTitle": "Hezbollah confirms death of senior commander in Israeli strike",
+      "title": "ヒズボラ、イスラエル攻撃で上級司令官の死亡を確認",
+      "summary": "イスラエル軍は「差し迫った脅威」を理由に、ベイルート近郊でヒズボラ幹部に対する攻撃を実施した。この人物の身元に関する詳細はまだ明らかにされていない。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/as-india-and-abu-dhabi-build-new-museums-its-our-time-to-retell-the-story/articleshow/137074827.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-27T04:24:02.000Z",
+      "originalTitle": "As India and Abu Dhabi build new museums, ‘it’s our time to retell the story’",
+      "title": "インドとアブダビが新しい博物館を建設中、「今こそ私たちがその物語を語り直す時だ」",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/photos/news-in-frames-mumbai-drinks-dapurmal-walks/article71861288.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-27T04:20:15.000Z",
+      "originalTitle": "News In Frames: Mumbai drinks, Dapurmal walks",
+      "title": "フレーム内のニュース: ムンバイの飲み物、ダプルマルの散歩",
+      "summary": "ムンバイの需要を満たすバイタルナ中流ダム近くの部族の村ダプルマルは、年間を通じて水危機に直面している。変圧器の不足により水道管による給水計画は機能しないままであり、村民は状況の悪化を懸念している。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-27T04:11:01.000Z",
+      "originalTitle": "Israel releases footage of deadly airstrike in southern Syria",
+      "title": "イスラエル、シリア南部での致命的な空爆の映像を公開",
+      "summary": "イスラエル軍は日曜日、シリア南部で個人が死亡したとする空爆の映像を公開した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/middle-east/israeli-military-says-kills-militant-in-strike-in-southern-syria-3017895",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-27T04:01:33.000Z",
+      "originalTitle": "Israeli military says kills militant in strike in southern Syria",
+      "title": "イスラエル軍、シリア南部の攻撃で武装勢力を殺害と発表",
+      "summary": "イスラエル軍は、シリア南部で拠点の1つが攻撃され、過激派を殺害したと発表した。空爆は、その地域の差し迫った脅威を無力化することを目的とした。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/military/article/3379080/how-chinas-navy-teaming-manned-patrol-planes-drones-hunt-submarines",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-27T04:00:07.000Z",
+      "originalTitle": "How China’s navy is teaming manned patrol planes with drones to hunt submarines",
+      "title": "中国海軍は潜水艦を追跡するために有人哨戒機とドローンをどのように連携させているのか",
+      "summary": "中国の有人航空機と無人機の統合が進み、対潜水艦戦（ASW）能力が変化していると中国の軍事雑誌が指摘し、今年初めの演習を指摘した。この演習には人民解放軍海軍が参加した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/karnataka/nine-killed-as-car-with-two-families-returning-from-tirupati-crashes-on-bengalurumysuru-highway/article71861260.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-27T03:59:02.000Z",
+      "originalTitle": "Nine killed as car with two families returning from Tirupati crashes on Bengaluru–Mysuru highway",
+      "title": "ティルパティから帰る家族2人を乗せた車がベンガルール・ミスル間高速道路で衝突、9人死亡",
+      "summary": "2人の子供が重傷を負った。ビダディ県ケタガナハリ付近で車両が道路分離帯に衝突し横転",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-27T03:55:34.000Z",
+      "originalTitle": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+      "title": "セルビア、死者を出した工場爆発の影で大統領選挙へ向かう",
+      "summary": "致命的な工場爆発で選挙活動が中断された後、学生支持の候補者がセルビア大統領選でリードしている。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/east-asia/japan-new-year-traditions-rising-costs-6738056",
+      "region": "sea",
+      "source": "CNA",
+      "publishedAt": "2026-12-27T03:52:03.000Z",
+      "originalTitle": "‘Too much trouble’: Why Japan is walking away from its new year traditions",
+      "title": "「面倒すぎる」：日本が新年の伝統から遠ざかろうとしている理由",
+      "summary": "手書きの挨拶から会社の酒盛りパーティーに至るまで、日本で最もなじみ深い年末の儀式のいくつかは、人々が社会的義務を果たすために費やす時間とお金を再考するにつれて、その魅力を失いつつある。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/life/tech/3379034/ugreen-and-pop-mart-launch-vibrant-green-hacipupu-tech-collection",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2026-12-27T03:51:00.000Z",
+      "originalTitle": "Ugreen and Pop Mart launch vibrant green Hacipupu tech collection",
+      "title": "Ugreen と Pop Mart が鮮やかなグリーンの Hacipupu テクノロジー コレクションを発売",
+      "summary": "中国のコンピューターエレクトロニクスハブであるUGREENは、POP MARTとコラボレーションした新しいコレクションを発売しました。人気キャラクターHACIPUPUを鮮やかなグリーンをテーマにフィーチャーし、キャラクターの収集価値のある魅力とさまざまな充電ACを組み合わせています。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-27T03:44:05.000Z",
+      "originalTitle": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+      "title": "抗議活動参加者がシャー・ルク・カーン監督の最新映画のポスターを破壊",
+      "summary": "抗議活動参加者は、物議を醸している戦闘シーンを理由に、ボリウッドのスター、シャー・ルク・カーンの最新映画『キング』のポスターを破壊した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/life/tech/3379031/microsoft-may-block-windows-11-27h2-installs-without-secure-boot-update",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2026-12-27T03:41:00.000Z",
+      "originalTitle": "Microsoft may block Windows 11 27H2 installs without Secure Boot update",
+      "title": "Microsoft はセキュア ブート アップデートなしの Windows 11 27H2 インストールをブロックする可能性があります",
+      "summary": "Microsoft は、次期 Windows リリースのインストール要件を厳格化する予定で、セキュア ブート証明書が最新バージョンに更新されていない場合、コンピュータによるオペレーティング システムのインストールがブロックされると報告されています。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/middle-east/yemeni-armed-forces-target-houthi-tankers-moving-fuel-from-taiz-3017894",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2026-12-27T03:28:17.000Z",
+      "originalTitle": "Yemeni armed forces target Houthi tankers moving fuel from Taiz",
+      "title": "イエメン軍、タイズから燃料を輸送するフーシ派タンカーを標的に",
+      "summary": "イエメン軍は、タイズ地方からフーシ派支配地域に燃料を輸送するフーシ派の石油タンカーを標的にし、タイズ市からの必需品の供給を奪い、タイズの人道危機を悪化させた。 Yの正当性を回復するための連合",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-27T03:21:40.000Z",
+      "originalTitle": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+      "title": "ヒズボラ司令官を標的としたイスラエルの攻撃、「脆弱な」停戦を脅かす",
+      "summary": "ヒズボラの司令官ビラル・アブ・イッサを標的としたイスラエルの攻撃は、レバノンの脆弱な停戦を破る恐れがある。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/article/3378545/beijing-miami-10-key-reads-xi-jinping-and-donald-trumps-4-summits-2026",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-27T03:20:06.000Z",
+      "originalTitle": "From Beijing to Miami: 10 key reads on Xi Jinping and Donald Trump’s 4 summits in 2026",
+      "title": "北京からマイアミへ：2026年の習近平とドナルド・トランプの4回の首脳会談に関する10の重要な読み物",
+      "summary": "今年の習近平とドナルド・トランプの会談に関するSCMPの最大の記事のいくつかをご覧ください。私たちのレポートをさらにご覧になりたい場合は、購読をご検討ください。 1. 最も長い日 – 習・トランプ首脳会談はいかにして中米関係をリセットしたか",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/yearend-special-26-firsts-for-2026/articleshow/137074060.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-27T03:12:54.000Z",
+      "originalTitle": "Yearend special: 26 firsts for 2026",
+      "title": "年末スペシャル: 2026 年の初の 26 件",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/my-army-is-bigger-brazils-lula-aims-to-build-support-network-larger-than-india-china/articleshow/137073918.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2026-12-27T02:41:08.000Z",
+      "originalTitle": "'My army is bigger': Brazil's Lula aims to build support network larger than India, China",
+      "title": "「私の軍隊はもっと大きい」：ブラジルのルーラはインド、中国よりも大きな支援ネットワークの構築を目指す",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/asia/bangladesh-india-exile-return-sheikh-hasina-6738011",
+      "region": "sea",
+      "source": "CNA",
+      "publishedAt": "2026-12-27T02:32:13.000Z",
+      "originalTitle": "Indian border traders fear disruption from ousted Bangladesh PM Hasina’s promised return",
+      "title": "インドの国境貿易業者らは追放されたバングラデシュのハシナ首相の復帰約束による混乱を懸念",
+      "summary": "シェイク・ハシナ氏は、2024年8月に抗議活動参加者の群衆が彼女の宮殿を襲撃した際にヘリコプターで逃亡して以来、インドで亡命生活を送っている。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3379055/escaping-chinese-countryside-feel-we-have-arrived",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-27T01:30:07.000Z",
+      "originalTitle": "Escaping to the Chinese countryside to feel we have arrived",
+      "title": "中国の田舎に逃げ込んで到着を実感",
+      "summary": "シャンシャンシャシャン（「山に登って田舎に下る」）の運動は、文化大革命中に何百万もの人々の生活を形作りました。 1968年から毛沢東主席は紅衛兵を含む都市部の若者を「再教育」のために派遣した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-florida.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-27T00:57:38.000Z",
+      "originalTitle": "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida",
+      "title": "フロリダ州の殺人自殺未遂で母親と子供3人死亡",
+      "summary": "クリスマスの翌日に起きたこの殺害事件は、フロリダ州の住宅で大人によって子供３人が殺害される事件としては、ここ５週間で２度目となった。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+      "region": "us",
+      "source": "NPR News",
+      "publishedAt": "2026-12-26T23:30:51.000Z",
+      "originalTitle": "Nor'easter could disrupt travel as millions head home after Christmas",
+      "title": "ノーイースターはクリスマス後に数百万人が帰宅するため、旅行に混乱をもたらす可能性がある",
+      "summary": "この嵐は、嵐が国の一部に大雨と吹雪のような状況をもたらしてからほぼ3日後に到来する予定です。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6043046-e1/new-documentary-examines-meaning-of-friendship-and-justice-after-wrongful-conviction",
+      "region": "us",
+      "source": "NPR News",
+      "publishedAt": "2026-12-26T22:21:29.000Z",
+      "originalTitle": "New documentary examines meaning of friendship and justice after wrongful conviction",
+      "title": "冤罪後の友情と正義の意味を問う新しいドキュメンタリー",
+      "summary": "NPRのフアナ・サマーズが、ドーン・ポーターとランサム・ワトキンスと、ワトキンスと2人の友人が36年間の刑務所を経て無罪となった経緯を描いたHBOの新しいドキュメンタリー『証人が撤回するとき』について語る。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6081359/what-happens-when-half-of-the-perfect-innocent-couple-disappears-without-explanation",
+      "region": "us",
+      "source": "NPR News",
+      "publishedAt": "2026-12-26T22:21:28.000Z",
+      "originalTitle": "What happens when half of the perfect innocent couple disappears without explanation?",
+      "title": "完璧で無邪気なカップルの半分が説明もなく失踪したらどうなるでしょうか？",
+      "summary": "NPR のフェリックス・コントレラスが、ニューハンプシャー公共ラジオの本格犯罪ポッドキャスト「ベア・ブルック」の司会者ジェイソン・ムーンに、番組の新シーズン「プライベート・マター」について語りました。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6091323/clint-eastwoods-co-star-in-gran-torino-weighs-in-on-films-complex-legacy",
+      "region": "us",
+      "source": "NPR News",
+      "publishedAt": "2026-12-26T22:19:19.000Z",
+      "originalTitle": "Clint Eastwood's co-star in 'Gran Torino' weighs in on film's complex legacy",
+      "title": "クリント・イーストウッドの『グラン・トリノ』共演者が映画の複雑な遺産について語る",
+      "summary": "クリント・イーストウッド監督の『グラン・トリノ』に主演したとき、ビー・ヴァンはまだ10代だった。 20年近く経った今、この映画はアジア系アメリカ人、特にモン族コミュニティにとって複雑な遺産となっていると彼は言う。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/asia/indonesia-tempeh-food-producers-unesco-soybean-prices-6725341",
+      "region": "sea",
+      "source": "CNA",
+      "publishedAt": "2026-12-26T22:00:00.000Z",
+      "originalTitle": "Despite UNESCO nod, Indonesia’s tempe artisans are struggling to break even",
+      "title": "ユネスコの承認にもかかわらず、インドネシアのテンペ職人は損益分岐点で苦戦している",
+      "summary": "インドネシアで最も広く普及している食品の一つであるテンペの生産者は、大豆価格の上昇、ルピア安、都市開発の圧力の中でなんとかやっていけと苦戦している。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-26T20:06:22.000Z",
+      "originalTitle": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
+      "title": "イルハン・オマル入国管理の徹底調査で少なくとも80件の召喚状が出された",
+      "summary": "バージニア州の女性に発行された大陪審の召喚状は、オマールさんの移民歴に関する大規模な犯罪捜査に関係した少なくとも80件のうちの1件である。",
+      "translationStatus": "translated"
+    },
     {
       "url": "https://www.thehindu.com/news/national/tamil-nadu/will-stalin-hold-aloft-constitution-copy-like-rahul-asks-thirumavalavan/article71860104.ece",
       "region": "india",
@@ -830,376 +1200,6 @@
       "originalTitle": "Experience",
       "title": "経験",
       "summary": "歴史的な日時計の 15 分間のガイド付きツアーを通じてタントラ広場の歴史を学び、アルウラの農民が季節の変化を追跡し、植栽を計画し、水の分配を管理するのにそれがどのように役立ったかを学びましょう。詳細については、 experiencealula.c をご覧ください。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/ksa-today/adventure-3017807",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-25T22:58:48.000Z",
-      "originalTitle": "Adventure",
-      "title": "冒険",
-      "summary": "サンド ストームで砂漠を体験しましょう。豪華なキャンプ、ガイド付きアクティビティ、チームビルディング ゲーム、ライブ音楽、軽食とディナーのほか、乗馬やラクダの乗馬、アーチェリー、バレーボール、四輪バイク、バギー乗り物、砂丘バなどのアクティビティが楽しめます。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-25T22:23:20.000Z",
-      "originalTitle": "Faith leaders warn AI personhood would harm society",
-      "title": "宗教指導者らはAIの人格が社会に悪影響を与えると警告",
-      "summary": "宗教や政治的立場を超えた指導者たちは、人工知能に法的権利を与えることは社会に害を及ぼすことになると警告している。 「人間のアイデンティティと人間の運命が危機に瀕している」と彼らは公開書簡で書いている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.channelnewsasia.com/asia/dinosaurs-thailand-fossil-tourism-discovery-6717166",
-      "region": "sea",
-      "source": "CNA",
-      "publishedAt": "2026-12-25T22:00:00.000Z",
-      "originalTitle": "Ancient giants, new ambitions: Inside Thailand’s dinosaur kingdom",
-      "title": "古代の巨人、新たな野望: タイの恐竜王国の内部",
-      "summary": "タイ初の恐竜発見から 50 年が経ち、新たな化石発見の波が国際的な科学的注目を集めており、タイの北東部の田舎での経済機会への期待が高まっています。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.channelnewsasia.com/asia/ousted-pm-sheikh-hasina-bangladesh-return-6737071",
-      "region": "sea",
-      "source": "CNA",
-      "publishedAt": "2026-12-25T21:04:00.000Z",
-      "originalTitle": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
-      "title": "バングラデシュの首相を追放されたシェイク・ハシナ氏、死刑判決にもかかわらず帰国の予定",
-      "summary": "バングラデシュは、死刑判決と新たな不安の懸念にもかかわらず、シェイク・ハシナがインドからの帰国を計画しているため、国境と空港の警備を強化している。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-25T18:50:32.000Z",
-      "originalTitle": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
-      "title": "休暇中も冬の到来から逃れられない中、嵐により旅行に支障が続いている",
-      "summary": "数百の飛行機の遅延や欠航を余儀なくされ、数千人の旅行者の休日の旅行計画に混乱をもたらした嵐は、長い週末まで続いている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/middle-east/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power-3017785",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-25T18:43:39.000Z",
-      "originalTitle": "Libya’s Khalifa Haftar formally hands command to son, consolidating family’s grip on power",
-      "title": "リビアのハリファ・ハフタル氏が息子に正式に指揮を委譲、一族の権力掌握を強化",
-      "summary": "リビア東部司令官ハリファ・ハフタル氏は正式に軍の指揮を息子のサダム・ハフタル氏に引き継ぎ、同地域に対する一族の支配を強化した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/kerala/devaswom-minister-visits-sabarimala-amid-bjp-protests-pilgrim-woes-draws-flak/article71857401.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-25T18:33:55.000Z",
-      "originalTitle": "Devaswom Minister visits Sabarimala amid BJP protests, pilgrim woes draws flak",
-      "title": "デヴァスウォーム大臣、インド人民党の抗議活動のさなかサバリマラを訪問、巡礼者の苦境で非難集中",
-      "summary": "ムラリーダラン氏は記者団に対し、サバリマラの状況は正常に戻り、巡礼は順調に進んでいると語った。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-eu-2092-rdf",
-      "region": "eu",
-      "source": "DW",
-      "publishedAt": "2026-12-25T18:28:00.000Z",
-      "originalTitle": "Falling birth rates: Russia's controversial anti-abortion drive",
-      "title": "出生率の低下：物議を醸すロシアの中絶反対運動",
-      "summary": "ロシアの出生率は過去２世紀で最低となっている。州は中絶反対プロジェクトに数百万ルーブルを投資している。彼らの後ろにいるのは誰ですか？",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/cricket/tribe-to-miss-rest-of-englands-cricket-tour-of-south-africa-after-eye-surgery-3017782",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-25T18:17:50.000Z",
-      "originalTitle": "Tribe to miss rest of England’s cricket tour of South Africa after eye surgery",
-      "title": "部族、目の手術を受けてイングランド代表の南アフリカクリケットツアーの残りを欠場",
-      "summary": "ヨハネスブルグ：アサ・トライブは木曜日にヨハネスブルグの病院で目の手術を受けたため、イングランドの南アフリカでのクリケットツアーの残りを欠場することになった。 22歳のグラモーガン開幕投手は、W杯でイングランドの218ラン勝利でテストデビューを果たした",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/cities/Delhi/17-year-old-boy-found-shot-dead-inside-rented-thar-in-east-delhis-madhu-vihar/article71856009.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-25T18:13:28.000Z",
-      "originalTitle": "17-year-old’s body with gun shot wound, broken spine, found in an open ground in East Delhi",
-      "title": "デリー東部の空き地で、銃撃による傷と背骨の骨折を負った17歳の遺体が発見された",
-      "summary": "4か月前にデヘラードゥンからデリーに引っ越してきたクラス11の生徒サクシャムは、マヒンドラタールの賃貸住宅でクリスマスイブのパーティーに出席するため友人グループと出かけた後、12月24日夜に行方不明になったと報告された。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/world/china-vows-to-retaliate-against-us-chip-export-controls-3017780",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-25T18:09:59.000Z",
-      "originalTitle": "China vows to retaliate against US chip export controls",
-      "title": "中国、米国のチップ輸出規制への報復を誓う",
-      "summary": "中国は、ドナルド・トランプ大統領の署名で成立が予定されている半導体チップ輸出に対する米国の新たな制限に対する報復を明言した。議会の支持を受けたこの動きは、人工知能に不可欠な技術に対する管理を強化することを目的としている",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-25T18:05:03.000Z",
-      "originalTitle": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
-      "title": "トランプ大統領のマール・ア・ラーゴの内部、ワシントンの現実の外側の世界",
-      "summary": "トランプ大統領はクリスマスのワーキングホリデーをフロリダを拠点とするお祭りに変え、自分が受けるべき賞賛に対して不満をぶちまけ、今後2年間は戦いに費やすつもりであることを示唆した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/world/the-north-koreans-risking-all-on-the-perilous-journey-to-reach-south-korea-3017779",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-25T18:01:40.000Z",
-      "originalTitle": "The North Koreans risking all on the perilous journey to reach South Korea",
-      "title": "北朝鮮人はすべてを危険にさらして韓国に到達する",
-      "summary": "富川：北朝鮮兵士が電線フェンスの下を這い、動物の足跡をたどって地雷原を避け、重武装した陸路の国境をすり抜け韓国に入国した。海上では北朝鮮民間人が小型木造船で逃走",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/mgnrega-left-in-disarray-in-uttar-pradesh-cm-must-answer-congress/article71855777.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-25T18:00:11.000Z",
-      "originalTitle": "U.P. govt. failed to provide 100 days of work under MGNREGA, says Congress",
-      "title": "上。政府MGNREGAの下で100日間の仕事を提供できなかったと議会が主張",
-      "summary": "ジャイラム・ラメシュは全能神教会の報告書に対する答えを求めている。同氏は、義務付けられた100日間の労働を享受できたのは世帯のわずか2～7％であり、賃金は未払いのままだと主張している。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/railways-amendment-bill-to-be-introduced-on-mon-proposes-rs-3k-spot-fine-for-linen-theft-seat-damage/articleshow/137047388.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-25T17:58:49.000Z",
-      "originalTitle": "Railways amendment bill to be introduced on Mon proposes Rs 3k spot fine for linen theft, seat damage",
-      "title": "月曜に提出予定の鉄道改正案、リネン類の盗難や座席の破損に3,000ルピーのスポット罰金を提案",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-25T17:57:12.000Z",
-      "originalTitle": "Stampede at Nigeria Christmas charity event kills 19",
-      "title": "ナイジェリアのクリスマス慈善イベントで大混雑、19人死亡",
-      "summary": "アムネスティ・ナイジェリアは、貧困と食糧不安が増大する中、致死的な慈善活動の殺到について調査を求めている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/world/taiwan-condemns-china-maritime-drills-urges-ships-to-disregard-orders-3017778",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-25T17:55:04.000Z",
-      "originalTitle": "Taiwan condemns China maritime drills, urges ships to disregard orders",
-      "title": "台湾、中国の海洋訓練を非難、船舶に命令無視を要請",
-      "summary": "北京/台北：中国政府が台湾東方で「特別法執行」作戦と救出訓練を開始し、海上交通の激化を受けて、台湾は木曜日、島周辺海域を航行する船舶に対し、中国の海上交通管制命令に反抗するよう要請した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/karnataka/34-year-old-man-murdered-over-illicit-affair-four-arrested-in-kanakapura/article71856717.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-25T17:53:21.000Z",
-      "originalTitle": "34-year-old man murdered over illicit affair; four arrested in Kanakapura",
-      "title": "34歳男性が不倫で殺害。カナーカプラで4人逮捕",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-25T17:51:58.000Z",
-      "originalTitle": "Air attack kills two at Yemen fuel port",
-      "title": "イエメン燃料港で空襲で２人死亡",
-      "summary": "タイズでの戦闘で数千家族が避難する中、サウジ主導連合はリヤドに向かうフーシ派の無人機を破壊したと発表した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/vijay-invites-southern-states-chief-ministers-to-vettri-tamil-nadu-thiruvizha-shivakumar-confirms-attendance/article71856613.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-25T17:47:04.000Z",
-      "originalTitle": "Vijay invites southern States’ Chief Ministers to Vettri Tamil Nadu Thiruvizha; Shivakumar confirms participation",
-      "title": "ビジェイは南部諸州の首相をヴェトリ・タミル・ナドゥ・ティルビジャに招待する。シヴァクマール氏が参加を表明",
-      "summary": "2027年1月12日から14日までマドゥライで開催予定の3日間の芸術文化フェスティバルでは、T.N.の伝統的な芸術と工芸品が紹介され、職人、農民、若者が自らの才能と才能を披露する活気に満ちたプラットフォームを提供します。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-25T17:33:44.000Z",
-      "originalTitle": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
-      "title": "重力だけでは十分ではありません。ゴマダラランボの排泄物処理システムにはカタパルトが必要",
-      "summary": "新しい研究により、マダラランボバエが粘着性の老廃物を排出するための革新的な解決策が明らかになりました。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/days-after-assembly-protest-sanjay-nishad-launches-statewide-sc-quota-campaign/articleshow/137046131.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-25T16:55:49.000Z",
-      "originalTitle": "Days after assembly protest, Sanjay Nishad launches statewide SC quota campaign",
-      "title": "議会の抗議から数日後、サンジャイ・ニシャド氏は州全体のSC割当キャンペーンを開始",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/lok-sabha-sets-new-record-with-154-private-members-bills-introduced-in-a-day/articleshow/137045645.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-25T16:38:19.000Z",
-      "originalTitle": "Lok Sabha sets new record with 154 private members' bills introduced in a day",
-      "title": "国会議員が1日に154件の民間議員法案を提出し新記録を樹立",
-      "summary": "国会は木曜日、154件の民間議員の請求書を提出し、1日の紹介の記録を樹立した。これらの提案は、少数派の安全、ヘビ咬傷の防止、弁護士の保護、教育、薬物乱用、地域社会の利益に焦点を当てていました。の",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/no-enemy-no-footstep-lightning-sets-off-landmine-in-jks-poonch/articleshow/137045314.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-25T16:32:24.000Z",
-      "originalTitle": "No enemy, no footstep: Lightning sets off landmine in J&K’s Poonch",
-      "title": "敵なし、足音なし: 稲妻が J&K のプーンチに地雷を仕掛ける",
-      "summary": "当局者らによると、金曜日にプーンチ州ガンタリアンで雷による地雷が爆発し、爆発のような音が３回発生した。死傷者は報告されておらず、管理線に沿って地雷爆発が繰り返し発生した。 12月19日",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-25T16:09:27.000Z",
-      "originalTitle": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-      "title": "AIハッキングの疑いで韓国への旅行者86万人のデータが流出",
-      "summary": "当局は旅行者の名前、生年月日、パスポートの詳細に影響を及ぼす大規模なデータ侵害を調査している。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/win-their-hearts-pm-modi-sets-voter-outreach-target-for-bjp-workers/articleshow/137044919.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-25T16:08:31.000Z",
-      "originalTitle": "'Win their hearts': PM Modi sets voter outreach target for BJP workers",
-      "title": "「彼らの心を勝ち取る」：モディ首相、インド人民党労働者への有権者支援目標を設定",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-25T15:49:03.000Z",
-      "originalTitle": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
-      "title": "米国のチップ取り締まりはAI分野で時間を稼ぐ可能性がある中国との競争",
-      "summary": "専門家やニューヨーク・タイムズの分析によると、NVIDIAスキャンダル後、新たな輸出規制と密輸の取り締まりにより、米国のリードは2カ月近く伸びるはずだという。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-25T15:11:51.000Z",
-      "originalTitle": "Europe’s far right says it is saving Christmas; but from whom?",
-      "title": "ヨーロッパの極右はクリスマスを救うと主張する。でも誰から？",
-      "summary": "アナリストらによると、キャロルからキリスト降誕のシーンに至るまで、キリスト教のシンボルが政治バッジに変わりつつあるという。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-25T15:10:00.000Z",
-      "originalTitle": "Finland says it likely shot down an armed Russian cruise missile",
-      "title": "フィンランド、ロシアの武装巡航ミサイルを撃墜した可能性があると発表",
-      "summary": "フィンランドはロシア大使を召喚し、同国が意図的に標的にされた証拠はないと大統領が発言した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.bangkokpost.com/world/3378594/china-vows-to-retaliate-against-us-chip-controls",
-      "region": "sea",
-      "source": "Bangkok Post",
-      "publishedAt": "2026-12-25T14:45:00.000Z",
-      "originalTitle": "China vows to retaliate against US chip controls",
-      "title": "中国、米国のチップ規制への報復を誓う",
-      "summary": "北京 - 中国は金曜日、ドナルド・トランプ大統領が署名を準備している半導体輸出に対する米国の新たな制限に対して報復すると誓い、その実施は世界のサプライチェーンに「混乱」を引き起こすと警告した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.bangkokpost.com/world/3378597/tourism-reaches-for-the-stars-at-french-observatory",
-      "region": "sea",
-      "source": "Bangkok Post",
-      "publishedAt": "2026-12-25T14:45:00.000Z",
-      "originalTitle": "Tourism reaches for the stars at French observatory",
-      "title": "フランスの天文台で観光客が星を狙う",
-      "summary": "ピク・デュ・ミディ、フランス - 満天の星空の下、雪をかぶったフランスのピレネー山脈の頂が暗闇の中でかろうじて見える中、スペイン人の若いカップルが周囲の美しさに驚嘆しています。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.bangkokpost.com/world/3378590/finland-says-downed-object-highly-likely-russian-missile",
-      "region": "sea",
-      "source": "Bangkok Post",
-      "publishedAt": "2026-12-25T14:30:00.000Z",
-      "originalTitle": "Finland says downed object ‘highly likely’ Russian missile",
-      "title": "フィンランド、撃墜された物体はロシアのミサイル「可能性が高い」と発表",
-      "summary": "ヘルシンキ - 今週初めにフィンランド空軍が撃墜した物体はおそらく爆発物を積んだロシアのミサイルだったとアレクサンダー・スタッブ大統領が金曜日に述べ、モスクワに対する広範な怒りを引き起こした。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/25/us/three-manhattan-subway-lines-are-suspended-mta-says.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-25T14:23:52.000Z",
-      "originalTitle": "Three Manhattan Subway Lines Suspended Overnight",
-      "title": "マンハッタンの地下鉄3路線が一晩で運休",
-      "summary": "この停電により、金曜日の早朝まで、80ブロックにわたる1、2、3番列車に影響が及んだ。この問題は、サードレールへの電力が供給されなくなったときに発生しました。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.bangkokpost.com/business/general/3378592/thai-airways-board-makes-new-ceos-appointment-official",
-      "region": "sea",
-      "source": "Bangkok Post",
-      "publishedAt": "2026-12-25T14:17:00.000Z",
-      "originalTitle": "Thai Airways board makes new CEO’s appointment official",
-      "title": "タイ国際航空取締役会が新CEOの任命を正式に発表",
-      "summary": "タイ国際航空の取締役会は、航空事業責任者ヴァランカナ・ルエロジヴォン氏を国営航空会社初の女性最高経営責任者に正式に任命した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379356/can-china-russia-ties-survive-shifting-balance-power",
-      "region": "china",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-25T14:00:08.000Z",
-      "originalTitle": "Can China-Russia ties survive a shifting balance of power?",
-      "title": "中国とロシアの関係は、パワーバランスの変化の中で存続できるだろうか？",
-      "summary": "中国とロシアの有名な戦略的パートナーシップは、中国政府の影響力の増大と軍事力の差の縮小によって試される可能性がある、と中国の観察者は警告した。それでも、その力関係の変化により、冷戦のパターンが繰り返される可能性は低くなりました。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.bangkokpost.com/world/3378571/bangladeshis-fear-violence-as-hasina-vows-to-return",
-      "region": "sea",
-      "source": "Bangkok Post",
-      "publishedAt": "2026-12-25T13:45:00.000Z",
-      "originalTitle": "Bangladeshis fear violence as Hasina vows to return",
-      "title": "ハシナ氏が帰国を誓う中、バングラデシュ人は暴力を恐れている",
-      "summary": "バングラデシュ・ベナポール - 追放されたシェイク・ハシナ首相がインドでの2年間の亡命生活を経て帰国する計画を明らかにしたことを受け、金曜日、バングラデシュ国境地区の住民は新たな無政府状態と暴力を恐れている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379321/beyond-beijing-why-so-many-world-leaders-went-chinas-industrial-hubs-2026",
-      "region": "china",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-25T12:00:09.000Z",
-      "originalTitle": "Beyond Beijing: why so many world leaders went to China’s industrial hubs in 2026",
-      "title": "北京を超えて: 2026 年に多くの世界のリーダーが中国の産業拠点を訪れた理由",
-      "summary": "訪問する世界の指導者にとって、北京はもはやすべての話ではなく、2026年の中国訪問中、彼らはますます首都のレッドカーペットの儀礼を超えて産業の中心地に足を踏み入れるようになった。50人以上の外国指導者が訪問する",
       "translationStatus": "translated"
     }
   ]
