@@ -1,7 +1,427 @@
 {
-  "updatedAt": "2027-01-01T06:58:40.199Z",
+  "updatedAt": "2027-01-01T19:54:15.959Z",
   "isSample": false,
   "articles": [
+    {
+      "url": "https://www.arabnews.com/world/uk-pulls-diplomatic-staff-from-iran-on-security-grounds-3018519",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2027-01-01T19:46:45.000Z",
+      "originalTitle": "UK pulls diplomatic staff from Iran on security grounds",
+      "title": "英国、安全保障上の理由でイランから外交官を撤収",
+      "summary": "英国は治安情勢への懸念の中、安全策としてイランから外交官を駐留させた。これは、イランに対する米国の行動の可能性に関する報道を受けてのことだ。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/mcc-lets-aspirants-who-quit-seats-re-enter-neet-pg-round-3/articleshow/137233420.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2027-01-01T19:36:42.000Z",
+      "originalTitle": "MCC lets aspirants who quit seats re-enter NEET-PG Round 3",
+      "title": "MCC、席を外した志望者にNEET-PGラウンド3への再エントリーを許可",
+      "summary": "MCCは、所定の期間内に割り当てられた議席を辞退した候補者が、新規登録と支払いを通じてNEET-PG 2026カウンセリングの第3ラウンドに再参加することを許可しました。彼らの以前の選択はキャンセルされます。候補者は登録できます",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/books-gaming/what-we-are-reading-today-south-korean-novel-your-neighbours-table-is-an-unsettling-portrait-of-family-and-community-3018469",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2027-01-01T19:36:19.000Z",
+      "originalTitle": "What We Are Reading Today: South Korean novel ‘Your Neighbour’s Table’ is an unsettling portrait of family and community",
+      "title": "私たちが今日読んでいるもの：韓国の小説「あなたの隣人の食卓」は、家族とコミュニティの不安な肖像画です",
+      "summary": "翻訳文学の熱心な読者である私は、最近、友人と本屋を急遽訪れた際に、韓国の作家ク・ビョンモの『隣人の食卓』を手に取りました。 2024 年に Wildfire によって英語で出版され、翻訳されています",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/middle-east/palestinian-leadership-demands-halt-to-israeli-killings-aid-blockades-3018513",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2027-01-01T19:34:24.000Z",
+      "originalTitle": "Palestinian leadership demands halt to Israeli killings, aid blockades",
+      "title": "パレスチナ指導部、イスラエルによる殺害と援助封鎖の停止を要求",
+      "summary": "ラマラ：パレスチナ大統領報道官のナビル・アブ・ルデイネは、ガザ地区で進行中のイスラエルの軍事作戦とパレスチナ人に対する攻撃がもたらす危険について警告し、今回の事件で1人が死亡したと指摘した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/middle-east/al-sharaa-discusses-damascus-gate-reconstruction-project-with-ministers-3018511",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2027-01-01T19:34:21.000Z",
+      "originalTitle": "Al-Sharaa discusses ‘Damascus Gate’ reconstruction project with ministers",
+      "title": "アル・シャラア、閣僚らと「ダマスカス門」再建プロジェクトについて協議",
+      "summary": "ダマスカス：アフマド・アル・シャラー大統領はダマスカスの人民宮殿で閣僚らと会合を開き、首都とその周辺のいくつかの地域の再建を目的とした「ダマスカス門」計画案について話し合った。会議はアットでした",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/opinion/cartoon-by-amjad-rasmi-courtesy-of-asharq-al-awsat-3018494",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2027-01-01T19:34:08.000Z",
+      "originalTitle": "Cartoon by Amjad Rasmi. (Courtesy of Asharq Al-Awsat)",
+      "title": "アムジャド・ラスミによる漫画。 (アシャルク・アル・アウサット氏提供)",
+      "summary": "アムジャド・ラスミによる漫画。 (アシャルク・アル・アウサット氏提供)",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.nytimes.com/2027/01/01/us/brendan-dassey-commutation-wisconsin-making-a-murderer-netflix.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2027-01-01T19:29:13.000Z",
+      "originalTitle": "Brendan Dassey, Who Was Featured in ‘Making a Murderer’, Gets Commutation Nod",
+      "title": "「メイキング・ア・マーダラー」に出演したブレンダン・ダッシー、降板のうなずきを受ける",
+      "summary": "ブレンダン・ダッシーが2007年に10代で有罪判決を受けた様子は、「Making a Murderer」で特集された。彼は2048年まで仮釈放のない終身刑で服役していた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2027-01-01T19:27:56.000Z",
+      "originalTitle": "TingTing Liu, Lawyer Under Investigation as Chinese Spy, Asserts Innocence",
+      "title": "中国スパイとして捜査中の弁護士、ティンティン・リウ氏が無罪を主張",
+      "summary": "「私はスパイではありません」と彼女は言いました。司法省は、この女性、ティンティン・リウが北京の米国法律事務所での立場を利用して米国外交官を性的に脅迫したかどうかを調査している。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/farmers-demand-water-release-from-kuppanatham-dam-in-tiruvannamalai-for-standing-crops/article71880268.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2027-01-01T19:26:00.000Z",
+      "originalTitle": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
+      "title": "農民たちはティルヴァンナーマライのクッパナタムダムから立ち上がった作物のために放水を要求",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/two-held-in-tirupattur-for-possession-of-ganja/article71880258.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2027-01-01T19:25:35.000Z",
+      "originalTitle": "Two held in Tirupattur for possession of ganja",
+      "title": "ティルパトゥルで2人がガンジャ所持で拘留される",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2027-01-01T19:24:35.000Z",
+      "originalTitle": "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
+      "title": "カルナータカ州：トマトの価格が急落、農家は栽培に投資した資金を回収するのに苦労している",
+      "summary": "ほとんどのAPMCの卸売価格は1kgあたり₹15ですが、コーラー地区とベンガルール南地区のAPMCは金曜日（2027年1月1日）には、それぞれ1kgあたり₹6と₹8という低価格を記録しました。バンガルペット APMC は 1kg あたり ₹10 を記録しました。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/vellore-corporation-demolishes-encroachments-at-new-bus-terminus/article71880263.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2027-01-01T19:24:14.000Z",
+      "originalTitle": "Vellore Corporation demolishes encroachments at new bus terminus",
+      "title": "Vellore Corporation、新しいバス停留所の侵入物を取り壊す",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-01T19:23:44.000Z",
+      "originalTitle": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "title": "エルサレム日報：イスラエル軍の車両がジャーナリストを轢こうとする",
+      "summary": "エルサレム日報：イスラエル軍の車両がジャーナリストを轢こうとする",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2027-01-01T19:22:55.000Z",
+      "originalTitle": "Telangana High Court sets norms for AI usage in administration",
+      "title": "テランガーナ高等裁判所が行政における AI 利用の基準を定める",
+      "summary": "N.V.シュラヴァン・クマール判事は、独立した検証や精神の適用なしに、所轄官庁に代わってAIにデジタル署名したり、正式な手続きを発行したりすることを許可することは許されないことを明確にしています。プロットを置きます",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/7-burnt-alive-in-andhra-pradesh-as-india-sees-30-road-deaths-on-1st-day-of-year/articleshow/137233264.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2027-01-01T19:16:47.000Z",
+      "originalTitle": "7 burnt alive in Andhra Pradesh as India sees 30 road deaths on 1st day of year",
+      "title": "アーンドラプラデーシュ州で7人が生きたまま焼かれる インドでは今年1月1日に30人が交通事故で死亡",
+      "summary": "12月31日以来、インド全土で複数の交通事故が発生し、少なくとも30人が死亡、20人が負傷した。アンドラプラデシュ州では、国道44号線でコンテナトラックが車両に衝突し、7人が生きたまま焼かれるという最悪の事故が発生したと報告された。オット",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-01T19:15:02.000Z",
+      "originalTitle": "Venezuelan opposition leader Machado calls for protests demanding elections",
+      "title": "ベネズエラ野党指導者マチャド氏、選挙を求める抗議活動を呼びかけ",
+      "summary": "マリア・コリーナ・マチャド氏は、暫定政府に大統領投票にコミットするよう圧力をかけようとしている。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2027-01-01T19:12:21.000Z",
+      "originalTitle": "Cuba Has Been Increasing Drone Development, U.S. Spy Agencies Assert",
+      "title": "キューバはドローン開発を強化していると米国スパイ機関が主張",
+      "summary": "米情報機関は議会に宛てた書簡の中で、キューバによる攻撃用無人機開発の取り組みは米国を脅かす可能性があると述べた。議会の民主党議員らは懐疑的だ。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/after-muizzus-attack-delhi-says-maldives-remains-an-important-ally/articleshow/137233144.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2027-01-01T19:08:31.000Z",
+      "originalTitle": "After Muizzu's attack, Delhi says Maldives remains an important ally",
+      "title": "ムイズ氏の襲撃後、デリーはモルディブは引き続き重要な同盟国であると語る",
+      "summary": "インドは、モハメド・ムイズ大統領によるインドの不当な影響力疑惑をめぐる緊張のさなか、チェンナイ空港でモルディブ政府当局者のモハメド・ラシーフ氏の入国を拒否する入国手続きが行われたと発表した。政府筋の話としてはラシーフ氏",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/death-toll-in-avalanche-hit-gurez-valley-rises-to-72-overall-85-one-rescued-alive/articleshow/137232754.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2027-01-01T18:49:50.000Z",
+      "originalTitle": "Death toll in avalanche-hit Gurez valley rises to 72, overall 85, one rescued alive",
+      "title": "雪崩に見舞われたグレズ渓谷の死者数は72人、全体では85人に増加、うち1人は生存者救助",
+      "summary": "カシミール北部のグレズ渓谷では雪崩に見舞われ少なくとも72人が死亡し、金曜日にはGGシェイク村とアブドゥラハン村から24人の遺体が収容された。 12 月 26 日以降、ジャンムー・カシミール州とラダック全域で約 85 人の死亡が報告されている。A1",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2027-01-01T18:46:27.000Z",
+      "originalTitle": "Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1",
+      "title": "ダイエット薬、ペット、ジェットスキー：1月1日に発効する米国の新法",
+      "summary": "金曜日、新年を迎え数百もの新しい法律が全国各地で施行されました。ここでは知っておくべき法律をいくつか紹介します。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-01T18:37:02.000Z",
+      "originalTitle": "What might happen if the global cost of living crisis continues?",
+      "title": "世界的な生活費危機が続いたらどうなるでしょうか?",
+      "summary": "政府は国際危機による国内への影響に取り組んでいます。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/teenager-rescued-after-5-days-buried-under-snow-wreckage-in-north-kashmir/articleshow/137232328.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2027-01-01T18:29:53.000Z",
+      "originalTitle": "Teenager rescued after 5 days buried under snow, wreckage in north Kashmir",
+      "title": "カシミール北部の残骸、雪の下に5日間埋もれていた少年が救出される",
+      "summary": "カシミール北部のトゥライル渓谷にあるGGシェイク村で雪崩が発生し、17歳の少年ウマル君が雪と自宅の残骸の下に5日間埋もれて過ごした後、金曜日に生きて救助された。彼の父親は震災で亡くなりました。ウマル",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-01T18:19:04.000Z",
+      "originalTitle": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+      "title": "政府、イエメンのタイズのモスクを砲撃したフーシ派を非難",
+      "summary": "イエメン軍は、タイズを見下ろす山中のマシュラとハドナンで反撃を開始したと発表した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2027-01-01T18:18:52.000Z",
+      "originalTitle": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+      "title": "ケネディセンターの混乱におけるトランプ管理委員の役割",
+      "summary": "法律により、ケネディ センターの評議員会は施設を維持し、保護します。その代わり、舞台芸術センターとその理事会はボロボロになっている。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-01T17:42:13.000Z",
+      "originalTitle": "Cuba relying on China to develop drones, US intel assessment claims",
+      "title": "キューバ、無人機開発で中国に依存、米国の情報評価が主張",
+      "summary": "新しい報告書は、米国の攻撃に対する疑問が高まる中、ハバナと中国との軍事関係が増大していることを明らかにした。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+      "region": "us",
+      "source": "NPR News",
+      "publishedAt": "2027-01-01T17:24:12.000Z",
+      "originalTitle": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+      "title": "新年の嵐がカリフォルニアを襲い、山ではさらに豪雨と吹雪が発生",
+      "summary": "豪雨により道路が冠水し、南カリフォルニア全域で土砂崩れが発生した。その間、山では目がくらむほどの雪が降り、インチではなくフィート単位で測られるようになりました。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-eu-2092-rdf",
+      "region": "eu",
+      "source": "DW",
+      "publishedAt": "2027-01-01T16:14:00.000Z",
+      "originalTitle": "Europe's crucial elections: What to expect in 2027",
+      "title": "ヨーロッパの重要な選挙: 2027 年に何が予想されるか",
+      "summary": "ヨーロッパのいくつかの国では 2027 年に選挙が行われます。極右政党が大きな勝者となる可能性があります。これはEUにとって何を意味するのでしょうか？",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+      "region": "us",
+      "source": "NPR News",
+      "publishedAt": "2027-01-01T14:44:40.000Z",
+      "originalTitle": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+      "title": "記者ノート：ケネディセンターをひっくり返した一年を振り返る",
+      "summary": "1 年前、ケネディ センターではまだいくつかの公演が開催されていました。年の終わりが近づいても、本館は改装の目処も立たず、暗いままです。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3380036/why-donald-trumps-white-house-revolving-door-expected-keep-spinning",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2027-01-01T14:00:26.000Z",
+      "originalTitle": "Why Donald Trump’s White House revolving door is expected to keep on spinning",
+      "title": "ドナルド・トランプ大統領のホワイトハウスの回転ドアが回り続けると予想される理由",
+      "summary": "12月初旬、ドナルド・トランプ大統領が各国首脳を訪問するレッドカーペットを敷き、習近平国家主席をマイアミのトランプ・ドラル・クラブでのプライベートディナーに歓迎したとき、変化はすでに政権と側近に波紋を広げていた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379472/ice-detainee-speaks-jacky-liang-funeral-labubu-under-fire-7-us-china-relations-reads",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2027-01-01T14:00:17.000Z",
+      "originalTitle": "ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads",
+      "title": "ICE拘束者が語る、ジャッキー・リャンの葬儀、銃撃を受けるラブブ：7つの米中関係を読む",
+      "summary": "過去数週間の米中関係を取り上げた最も興味深く重要なニュース記事を7つ厳選しました。私たちのレポートをさらにご覧になりたい場合は、購読をご検討ください。 1. 米中、釜山貿易協定を延長",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/world/3380424/dont-forget-survivors-bereaved-mark-swiss-bar-fire-a-year-on",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2027-01-01T12:45:00.000Z",
+      "originalTitle": "'Don't forget': Survivors, bereaved mark Swiss bar fire a year on",
+      "title": "「忘れるな」：生存者、遺族らはスイスのバー火災から1年を迎える",
+      "summary": "クランズモンタナ（スイス）－１年前に新年を楽しんでいた41人が死亡したスイスのバー火災で悲しみに暮れる家族や生存者らが金曜日、犠牲者に感動的な追悼の意を表した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/world/3380427/pope-urges-mozambique-to-protect-religious-freedom-after-attacks",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2027-01-01T12:45:00.000Z",
+      "originalTitle": "Pope urges Mozambique to protect religious freedom after attacks",
+      "title": "教皇、攻撃後のモザンビークに信教の自由を守るよう要請",
+      "summary": "バチカン市国 - モザンビーク国内のキリスト教徒に対する致命的な聖戦攻撃から数日後、教皇レオ14世は金曜日、モザンビークに信教の自由を守るよう訴えた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/politics/article/3380086/corruption-could-lead-downfall-party-chinese-leader-xi-jinping-warns",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2027-01-01T12:19:15.000Z",
+      "originalTitle": "Corruption could ‘lead to the downfall of the party’, Chinese leader Xi Jinping warns",
+      "title": "中国の習近平指導者、汚職は「党の崩壊につながる可能性がある」と警告",
+      "summary": "中国の習近平国家主席は、元旦に初めて公開された演説の中で、汚職対策を怠れば経済を狂わせ、社会混乱を引き起こし、さらには共産党の支配を脅かす可能性があると警告した。出版されました",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/asia/india-weather-2026-hottest-year-met-6745811",
+      "region": "sea",
+      "source": "CNA",
+      "publishedAt": "2027-01-01T11:32:00.000Z",
+      "originalTitle": "India recorded its hottest year in 2026: Met office",
+      "title": "インドは2026年に最も暑い年を記録：気象庁",
+      "summary": "インド気象局によると、インドで最も暑い年が記録されたのは過去20年間のうち5年で、前回の最も暑かった年は2024年だった。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2027-01-01T11:05:47.000Z",
+      "originalTitle": "China to keep up energy aid to Cuba in aftermath of US air strikes",
+      "title": "中国、米空爆を受けキューバへのエネルギー支援継続へ",
+      "summary": "米国によるカリブ海諸国に対する奇襲攻撃を受け、中国はキューバの電力不足への取り組みを支援し、その他の支援を提供し続けるとハバナの中国政府トップが述べた。金曜日の大使館の声明の中で、中国の華欣大使は、",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3380031/how-us-porcupine-act-will-fast-track-taiwan-arms-sales-and-allied-transfers",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2027-01-01T11:00:10.000Z",
+      "originalTitle": "How the US Porcupine Act will fast-track Taiwan arms sales and allied transfers",
+      "title": "米国のヤマアラシ法は台湾の武器売却と同盟国への移転をどのように迅速化するのか",
+      "summary": "12月30日にドナルド・トランプ米大統領が署名した超党派の法案は、台湾への武器売却問題を巡り、すでに脆弱になっている中国と米国の関係にさらなる緊張をもたらすと予想されている。提供するO",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/world/3380415/tens-of-thousands-join-gaza-rally-in-istanbul",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2027-01-01T10:45:00.000Z",
+      "originalTitle": "Tens of thousands join Gaza rally in Istanbul",
+      "title": "イスタンブールでのガザ集会に数万人が参加",
+      "summary": "イスタンブール - 金曜日の夜明けからイスタンブールで始まったガザの毎年恒例の新年集会に数万人が参加し、内戦で引き裂かれたパレスチナ領土での暴力の終結を訴えた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/life/social-and-lifestyle/3380417/your-weekly-horoscope-for-jan-17",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2027-01-01T10:28:00.000Z",
+      "originalTitle": "Your weekly horoscope for Jan 1–7",
+      "title": "1月1日から7日までの毎週の星占い",
+      "summary": "バンコク ポストの正確な占い師として知られるグルによる、仕事、お金、人間関係に関する的確な毎週の星占い。今週、そしてその後どうなるか見てみましょう。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/thailand/general/3380409/chiang-mai-festival-charged-over-illegal-lantern-release",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2027-01-01T10:03:00.000Z",
+      "originalTitle": "Chiang Mai festival charged over illegal lantern release",
+      "title": "チェンマイのフェスティバル、ランタンの違法放流で告発",
+      "summary": "チェンマイ：メーオン地区当局は、チェンマイCADコムロイ・スカイ・ランタン・フェスティバルに対して、明示的に禁止されているにもかかわらず、新年のお祝い中に無許可でスカイ・ランタンの放流を許可した疑いで4件の告発を起こした。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/asia/indonesia-sulawesi-island-flash-floods-dead-missing-6745681",
+      "region": "sea",
+      "source": "CNA",
+      "publishedAt": "2027-01-01T09:33:49.000Z",
+      "originalTitle": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
+      "title": "インドネシアのスラウェシ島で鉄砲水が発生、少なくとも4人が死亡、13人が行方不明となった",
+      "summary": "洪水は中部スラウェシ州パリギ・ムートン地区の３つの村を襲った。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+      "region": "us",
+      "source": "NPR News",
+      "publishedAt": "2027-01-01T09:17:40.000Z",
+      "originalTitle": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+      "title": "計画委員会、大晦日のマラソン会議でトランプ大統領の計画を前進させる",
+      "summary": "国家首都計画委員会は、民主党が委員会の議席と議会の過半数を獲得する数日前に、国民の何時間もの反対にもかかわらず、トランプ大統領の建設計画を推進した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
+      "region": "us",
+      "source": "NPR News",
+      "publishedAt": "2027-01-01T09:17:05.000Z",
+      "originalTitle": "New year, new chapter",
+      "title": "新しい年、新しい章",
+      "summary": "今年の元旦に、StoryCorps は始まりに関する 2 つのストーリーを紹介します。",
+      "translationStatus": "translated"
+    },
     {
       "url": "https://www.thehindu.com/news/national/west-bengal/wb-mine-blast-rescue-efforts-hit-fresh-hurdle-as-dewatering-exercise-halted/article71879033.ece",
       "region": "india",
@@ -340,6 +760,16 @@
       "originalTitle": "Iraqi prime minister performs Umrah",
       "title": "イラク首相がウムラを奉納",
       "summary": "リヤド：イラクのアリ・アル・ザイディ首相は木曜日、ウムラを行うためサウジアラビアを訪れた。メッカの大モスクで、イフラームの白い布を着たイラク指導者がウムラを完成させたとサウジ通信が金曜日に報じた。グランドMにて",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.sixthtone.com/news/1019460/Time%20Out:%20China%20Gives%20Parents%20More%20Control%20of%20Kids%E2%80%99%20Smartwatches",
+      "region": "china",
+      "source": "Sixth Tone",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "originalTitle": "Time Out: China Gives Parents More Control of Kids’ Smartwatches",
+      "title": "タイムアウト: 中国、保護者による子供用スマートウォッチの制御を強化",
+      "summary": "新しい規則では、広告、支払い、データ収集が制限される一方、AI を活用した機能にはより厳しい制限が課されます。",
       "translationStatus": "translated"
     },
     {
@@ -770,436 +1200,6 @@
       "originalTitle": "Johor Bahru-Singapore RTS Link completes systems testing, trial runs ahead of planned February 2027 opening",
       "title": "ジョホールバル-シンガポール間RTSリンクがシステムテストを完了し、予定されていた2027年2月の開通に先駆けて試運転を開始",
       "summary": "国境を越えた鉄道サービスは今後、旅客サービスを開始する前に規制上の認可段階に移行する。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-eu-2092-rdf",
-      "region": "eu",
-      "source": "DW",
-      "publishedAt": "2026-12-31T09:48:00.000Z",
-      "originalTitle": "Ban on Czech beer? Government looks to restrict alcohol sales",
-      "title": "チェコビール禁止？政府はアルコール販売の制限を検討",
-      "summary": "チェコ共和国では、飲酒は日常生活の一部です。しかし、年間数千人のアルコール関連死亡者を考慮すると、政府は夜間のアルコール販売を制限したいと考えている。政府関係者全員が同意しているわけではない。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6076860/georgias-ocmulgee-mounds-is-the-countrys-newest-national-park",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-31T09:47:26.000Z",
-      "originalTitle": "Georgia's Ocmulgee Mounds is the country's newest national park",
-      "title": "ジョージア州のオクマルギマウンズは、この国で最も新しい国立公園です",
-      "summary": "ジョージア州中央部にあるオクマルギ マウンドは、州初の国立公園です。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.channelnewsasia.com/asia/60-people-feared-dead-avalanche-indian-kashmir-6743431",
-      "region": "sea",
-      "source": "CNA",
-      "publishedAt": "2026-12-31T08:42:00.000Z",
-      "originalTitle": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
-      "title": "インド・カシミールで数十年で最悪の降雪の中、雪崩で少なくとも65人死亡",
-      "summary": "ここ数十年で最大の大雪がヒマラヤ地方を襲い、村々が寸断され、数千人が足止めされ、救助活動が妨げられている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.channelnewsasia.com/asia/cambodia-detains-north-korean-us12-billion-cryptocurrency-fraud-charges-6744241",
-      "region": "sea",
-      "source": "CNA",
-      "publishedAt": "2026-12-31T06:58:00.000Z",
-      "originalTitle": "Cambodia detains North Korean on US$1.2 billion cryptocurrency fraud charges",
-      "title": "カンボジア、12億ドルの仮想通貨詐欺容疑で北朝鮮を拘束",
-      "summary": "地元メディアの報道によると、この事件はアメリカ人とカナダ人をターゲットにした複数のオンライン詐欺グループに関連しているという。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/your-list-of-failures-keeps-growing-kharges-year-end-recap-for-pm-modi-over-delimitation-inflation-student-protests/articleshow/137189692.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-31T06:20:18.000Z",
-      "originalTitle": "'Your list of failures keeps growing': Kharge's year-end 'recap' for PM Modi over delimitation, inflation, student protests",
-      "title": "「失敗リストは増え続けている」：境界線設定、インフレ、学生運動をめぐるモディ首相へのカージ氏の年末「総括」",
-      "summary": "カージ氏の最も鋭い批判は、元最高裁判所判事サティシュ・チャンドラ・シャルマ氏を委員長とし、CECギャネシュ・クマール氏を職権委員とする境界線委員会を構成する水曜日の通知に向けられた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/kerala/after-20-years-rajashree-warrier-returns-to-a-waiting-audience-in-keralams-palakkad/article71873256.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-31T06:03:26.000Z",
-      "originalTitle": "After 20 years, Rajashree Warrier returns to a waiting audience in Keralam’s Palakkad",
-      "title": "20年の時を経て、ラジャシュリー・ウォリアーがケーララム州パルカッドで待つ聴衆の元に戻る",
-      "summary": "ラパディ野外講堂でのスワララヤ・サマンワヤムでのリサイタルで、ダンサーは3つの作品を通してバラタナティヤムのさまざまな色合いを探求した",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.euronews.com/2026/12/31/five-trade-battles-that-will-define-eu-us-relations-in-2027",
-      "region": "eu",
-      "source": "Euronews",
-      "publishedAt": "2026-12-31T06:02:49.000Z",
-      "originalTitle": "Five trade battles that will define EU-US relations in 2027",
-      "title": "2027年のEU・米国関係を決定づける5つの貿易戦争",
-      "summary": "デジタル規制や半導体の輸出から鉄鋼関税、ワインや医薬品の価格に至るまで、5つの未解決の紛争が2027年に大西洋を越えた貿易摩擦を再燃させる恐れがある。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T06:01:34.000Z",
-      "originalTitle": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
-      "title": "ランド・ノリス、オリンピックチャンピオンが英国の新年栄誉者リストに選出",
-      "summary": "2025年にマクラーレンで初のF1タイトルを獲得したノリスは、モータースポーツと慈善活動への貢献によりMBEを受賞した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.scmp.com/news/china/military/article/3379880/pla-showcases-missile-bristled-amphibious-tank-killer-taiwan-landing-force-video",
-      "region": "china",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-31T06:00:14.000Z",
-      "originalTitle": "PLA showcases missile-bristled amphibious ‘tank killer’ in Taiwan landing force video",
-      "title": "人民解放軍、台湾上陸部隊のビデオでミサイルを積んだ水陸両用「戦車キラー」を披露",
-      "summary": "人民解放軍が潜在的な台湾海峡攻撃に必要な重火力への取り組みを加速させる中、中国は12連ミサイル発射装置を備えた水陸両用「タンクキラー」をデビューさせた。新型車両のスピードがわかる",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/ayurveda-gurukuls-debut-sees-15-applicants-per-seat/articleshow/137189769.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-31T05:59:34.000Z",
-      "originalTitle": "Ayurveda gurukuls’ debut sees 15 applicants per seat",
-      "title": "アーユルヴェーダ グルクルのデビューには 1 席あたり 15 名の応募者がいる",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-coal-mine-blast-fifth-accused-arrested-10000-detonators-seized/article71875479.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-31T05:57:36.000Z",
-      "originalTitle": "Meghalaya coal mine blast: Fifth accused arrested, 10,000 detonators seized",
-      "title": "メガラヤ炭鉱爆発：5人目の容疑者逮捕、起爆装置1万個押収",
-      "summary": "警察は押収した電気起爆装置の出所、使用目的、地区内での違法採掘活動との関連の可能性を捜査している。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/cities/Delhi/investment-scams-account-takeovers-upi-frauds-dominate-delhi-cybercrime-crackdown-arrests-rise-72-in-2026/article71872972.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-31T05:56:33.000Z",
-      "originalTitle": "Investment scams and UPI frauds dominate Delhi cybercrime crackdown; arrests rise 72% in 2026",
-      "title": "投資詐欺と UPI 詐欺がデリーのサイバー犯罪取り締まりの大半を占めています。 2026 年には逮捕者が 72% 増加",
-      "summary": "デリー警察は 5 つの主要な詐欺カテゴリーにわたって 3,000 件以上の事件を解決し、被害者に 7,343 億ルピーを還元しました。 4回にわたるサイホーク作戦で2,741人が逮捕された",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/iaf-choppers-rescue-civilians-in-avalanche-hit-kashmir-ladakh/article71875435.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-31T05:53:36.000Z",
-      "originalTitle": "IAF choppers rescue 195 civilians in avalanche-hit Kashmir, Ladakh",
-      "title": "IAF choppers rescue 195 civilians in avalanche-hit Kashmir, Ladakh",
-      "summary": "カルギルのIAF機動部隊は、協調した対応を確実にするため、地元行政、国家災害対応部隊(NDRF)、その他の機関と捜索、救助、救援活動を調整していると当局者らは述べた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T05:52:50.000Z",
-      "originalTitle": "AI in 2027: What experts and investment banks predict",
-      "title": "2027 年の AI: 専門家と投資銀行は何を予測するか",
-      "summary": "AI 支出は 2027 年も急増し、より多くの AI エージェントが稼働し、セキュリティ上の脅威が増大すると予想されています。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/entertainment/movies/top-5-best-malayalam-movies-of-2026-bethlehem-kudumba-unit-balan-the-boy/article71867981.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-31T05:48:30.000Z",
-      "originalTitle": "Top 5 Malayalam films of 2026: ‘Bethlehem Kudumba Unit,’ ‘Balan The Boy’, and more",
-      "title": "2026 年のマラヤーラム語映画トップ 5: 『ベツレヘム クドゥンバ部隊』、『バラン・ザ・ボーイ』など",
-      "summary": "2026年はマラヤーラム語映画にとって干ばつの年で、トップ10リストに入るまともなタイトルはほとんどなかった。しかし、時折、業界は時の試練に耐える逸品を生み出すことができました。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-31T05:47:21.000Z",
-      "originalTitle": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-      "title": "米航空会社、トランプ大統領にブラジル航空機に関税を課さないよう要請",
-      "summary": "複数の航空会社や業界団体は、ブラジル発航空機に提案されている10％の関税は運航に混乱をもたらし、運賃の値上げにつながる可能性があると述べた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T05:45:53.000Z",
-      "originalTitle": "Why is Palestine uniting football’s fiercest rivals?",
-      "title": "なぜパレスチナはサッカーの最も激しいライバルたちを団結させているのでしょうか?",
-      "summary": "イスタンブールからサンティアゴまで、パレスチナはサッカーの最も激しいライバルたちを団結させています。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.channelnewsasia.com/east-asia/china-consumer-subsidy-demand-problem-6744186",
-      "region": "sea",
-      "source": "CNA",
-      "publishedAt": "2026-12-31T05:42:00.000Z",
-      "originalTitle": "China’s consumer subsidy boom fades, leaving demand problem unsolved",
-      "title": "中国の消費者補助金ブームは下火になり、需要問題は未解決のまま",
-      "summary": "公式統計によると、中国の消費財下取りプログラムは、2025年に2兆6000億元以上の売上高を生み出すのに貢献した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.bangkokpost.com/thailand/general/3380160/orangelevel-smog-blankets-bangkok-nearby-provinces",
-      "region": "sea",
-      "source": "Bangkok Post",
-      "publishedAt": "2026-12-31T05:27:00.000Z",
-      "originalTitle": "Orange-level smog blankets Bangkok, nearby provinces",
-      "title": "オレンジレベルのスモッグがバンコクと近郊の州を覆う",
-      "summary": "バンコクと近隣の14の県は木曜日の朝、オレンジレベルの（有害な）スモッグに覆われ、いくつかの場所がレッドゾーンに属し、危険なレベルの大気汚染が南部を除く国全体を覆ったと報じた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T05:17:32.000Z",
-      "originalTitle": "Brazilian footballer Diogenes dies in speedboat accident",
-      "title": "ブラジルのサッカー選手ディオゲネスがスピードボート事故で死亡",
-      "summary": "ブラジル人ゴールキーパー、ディオゲネス・ヴィニシウスがスピードボートの事故により母親と生後11か月の赤ちゃんとともに亡くなった。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/middle-east/a-defiant-netanyahu-draws-accusations-of-incitement-with-campaign-against-his-rival-3018366",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-31T05:10:55.000Z",
-      "originalTitle": "A defiant Netanyahu draws accusations of incitement with campaign against his rival",
-      "title": "反抗的なネタニヤフ首相、ライバルに対する選挙キャンペーンで扇動したとして非難される",
-      "summary": "ベンヤミン・ネタニヤフ首相は選挙でガディ・アイゼンコット氏に敗れたことを受け、暴力と分裂を扇動した疑いで告発されている。新政府の正統性に異議を唱える抗議活動が勃発した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T05:07:34.000Z",
-      "originalTitle": "Inside the US exit from UNESCO and the $757m left unpaid",
-      "title": "米国のユネスコ脱退と未払いの7億5,700万ドルの内部",
-      "summary": "ワシントンの辞任は、中国の影響力に対抗する目的で国連機関に復帰してからわずか3年後に行われた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-31T05:01:03.000Z",
-      "originalTitle": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
-      "title": "南カリフォルニアを嵐が襲い、ローズパレードが史上初延期",
-      "summary": "主催者らは、1世紀以上にわたって元旦の伝統となっているパサデナのパレードが1日遅れて開催される可能性が高いと述べた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/world/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned-3018365",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-31T04:41:40.000Z",
-      "originalTitle": "Trump has formally notified Congress of Cuba strikes, calls attack ‘limited, measured, planned’",
-      "title": "トランプ大統領、キューバ攻撃を正式に議会に通知、攻撃を「限定的、慎重、計画的」と呼ぶ",
-      "summary": "トランプ大統領はハバナの海軍造船所への空爆を議会に通知し、国家安全保障を目的とした限定的な措置であると説明した。マルコ・ルビオ国務長官はキューバ当局者とこの作戦について話し合った。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.bangkokpost.com/business/general/3380162/trump-extends-us-ban-on-chinese-cars-through-2042",
-      "region": "sea",
-      "source": "Bangkok Post",
-      "publishedAt": "2026-12-31T04:37:00.000Z",
-      "originalTitle": "Trump extends US ban on Chinese cars through 2042",
-      "title": "トランプ大統領、中国車の輸入禁止を2042年まで延長",
-      "summary": "ワシントン - 米国議員らが国家安全保障と雇用への懸念に警鐘を鳴らした後、ドナルド・トランプ大統領は水曜日、少なくとも2042年まで中国製自動車を禁止する法案に署名したとホワイトハウス当局者がロイターに語った。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.channelnewsasia.com/asia/magnitude-6-earthquake-indonesia-java-island-6744206",
-      "region": "sea",
-      "source": "CNA",
-      "publishedAt": "2026-12-31T04:31:09.000Z",
-      "originalTitle": "Magnitude 6.0 earthquake strikes off Indonesia's Java island",
-      "title": "インドネシアのジャワ島沖でマグニチュード6.0の地震が発生",
-      "summary": "マグニチュード6.0の地震により、東ジャワ州のいくつかの政府庁舎が損傷し、バリ島とロンボク島でも感じられた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://en.mercopress.com/2026/12/31/happy-new-year-to-all-our-readers?utm_source=feed&utm_medium=rss&utm_content=latin-america&utm_campaign=rss",
-      "region": "latam",
-      "source": "MercoPress",
-      "publishedAt": "2026-12-31T04:30:00.000Z",
-      "originalTitle": "Happy New Year to all our readers!",
-      "title": "読者の皆様、明けましておめでとうございます。",
-      "summary": "2026 年が終わりに近づく中、MercoPress 全員が世界中の購読者と読者に温かい願いを捧げます。このホリデーシーズンが、あなたに平和と健康、そして最も大切な人々との時間をもたらしますように。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://en.mercopress.com/2026/12/31/rio-de-janeiro-prepares-to-welcome-2027-with-millions-on-copacabana-beach?utm_source=feed&utm_medium=rss&utm_content=latin-america&utm_campaign=rss",
-      "region": "latam",
-      "source": "MercoPress",
-      "publishedAt": "2026-12-31T04:28:00.000Z",
-      "originalTitle": "Rio de Janeiro prepares to welcome 2027 with millions on Copacabana beach",
-      "title": "リオデジャネイロ、数百万人がコパカバーナビーチで2027年を迎える準備を整える",
-      "summary": "リオデジャネイロは、2027年を約250万人がコパカバーナビーチで迎えると予想しており、ギネス世界記録では世界最大の大晦日パーティーとみなされている。市全体では、市政府は以上のものを推定しています",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.scmp.com/news/china/science/article/3379888/china-boosts-sea-hydrogen-production-160-times-megawatt-power-trial",
-      "region": "china",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-31T04:12:39.000Z",
-      "originalTitle": "China takes step closer to clean hydrogen fuel with megawatt-power trial",
-      "title": "中国、メガワット出力試験でクリーンな水素燃料に一歩近づく",
-      "summary": "中国は、海水から直接水素を製造する技術の世界最大規模の海上試験を実施し、洋上風力を製鉄所から貨物船、ロケットに至るまであらゆるものに使用できるクリーンな燃料に変えることに近づいた。テーマ",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.channelnewsasia.com/east-asia/xi-putin-maintain-close-exchanges-2027-6744166",
-      "region": "sea",
-      "source": "CNA",
-      "publishedAt": "2026-12-31T03:58:14.000Z",
-      "originalTitle": "Xi tells Putin will 'maintain close exchanges' in 2027",
-      "title": "習主席、プーチン大統領に2027年も「緊密な交流を維持」すると語る",
-      "summary": "中国の習近平国家主席は新年の挨拶の中で、記録的な貿易とエネルギー協力の拡大を挙げて、ロシアとの二国間関係の進展を称賛した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/will-redraw-electoral-map-congress-questions-ex-sc-judge-sc-sharma-cec-gyanesh-kumars-appointment-to-delimitation-panel/articleshow/137186579.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-31T03:51:51.000Z",
-      "originalTitle": "'Will redraw electoral map': Congress questions ex-SC judge SC Sharma, CEC Gyanesh Kumar's appointment to delimitation panel",
-      "title": "「選挙地図を描き直す」：議会、元SC判事SCシャルマ氏、CECギャネシュ・クマール氏の境界設定パネルへの任命に疑問を呈",
-      "summary": "同センターは、元最高裁判所判事S・C・シャルマ氏が率いる境界設定委員会を設立した。議会は、息子の選挙管理委員会の役割や世論調査機関が関与する事件に関連した紛争の可能性について懸念を表明した。それもポイ",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/nmc-moves-to-fix-discrepancies-in-doctors-records-ends-direct-registration-of-additional-qualifications/articleshow/137187432.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2026-12-31T03:50:56.000Z",
-      "originalTitle": "NMC moves to fix discrepancies in doctors' records, ends direct registration of additional qualifications",
-      "title": "NMC、医師の記録の不一致修正に動き、追加資格の直接登録を終了",
-      "summary": "1月1日から、医師は追加の資格を州議会に登録する必要がある。州および国のデータベースを同期するための統合ポータル",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.bangkokpost.com/world/3380152/outgunned-cuba-banks-on-popular-resistance",
-      "region": "sea",
-      "source": "Bangkok Post",
-      "publishedAt": "2026-12-31T03:13:00.000Z",
-      "originalTitle": "Outgunned Cuba banks on popular resistance",
-      "title": "Outgunned Cuba banks on popular resistance",
-      "summary": "ハバナ - キューバ軍は老朽化し、兵力が劣っており、アメリカの空爆に対して非常に脆弱である。しかし、フィデル・カストロが考案した数十年前の戦略により、米国の侵略は依然として高価な計画となる可能性がある。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.channelnewsasia.com/world/trump-signs-legislation-ban-chinese-cars-least-2042-6744106",
-      "region": "sea",
-      "source": "CNA",
-      "publishedAt": "2026-12-31T03:13:00.000Z",
-      "originalTitle": "Trump signs legislation to ban Chinese cars through at least 2042",
-      "title": "トランプ大統領、少なくとも2042年まで中国車を禁止する法案に署名",
-      "summary": "米国の雇用と国家安全保障に対する懸念を受け、この法案は中国の自動車メーカーを少なくとも一世代にわたり米国市場から事実上締め出す可能性がある。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-31T03:13:00.000Z",
-      "originalTitle": "Trump Weighs New Round of Major Strikes Against Iran",
-      "title": "トランプ大統領、イランに対する新たな大規模攻撃を検討",
-      "summary": "政権当局者らは選択肢を協議するために会合し、イスラエル軍は厳戒態勢を敷いた。トランプ大統領はまだ最終決定を下しておらず、攻撃の時期や規模は依然として不透明だ。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/middle-east/trump-mulling-new-attacks-on-iran-axios-and-nyt-3018352",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-31T03:10:22.000Z",
-      "originalTitle": "Trump mulling new attacks on Iran: Axios and NYT",
-      "title": "トランプ大統領、イランへの新たな攻撃を検討：アクシオスとNYT",
-      "summary": "トランプ大統領の国家安全保障チームは、経済的圧力が続く中、イランに関する潜在的な行動について話し合うため、マール・ア・ラーゴに招集された。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.batimes.com.ar/news/world/notable-deaths-of-2026.phtml",
-      "region": "latam",
-      "source": "Buenos Aires Times",
-      "publishedAt": "2026-12-31T03:01:00.000Z",
-      "originalTitle": "Notable deaths of 2026",
-      "title": "2026 年の注目すべき死亡者数",
-      "summary": "最高指導者やフェミニストの先駆者からデザイナー、哲学者、経済学者、ホロコースト生存者まで、2026 年に最も注目すべき死の一部を紹介します。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.batimes.com.ar/news/world/ten-events-that-defined-2026.phtml",
-      "region": "latam",
-      "source": "Buenos Aires Times",
-      "publishedAt": "2026-12-31T03:01:00.000Z",
-      "originalTitle": "Ten events that defined 2026",
-      "title": "2026 年を定義した 10 の出来事",
-      "summary": "中東での戦争、熱波と山火事、AI の進歩 – 2026 年を特徴づけた 10 の出来事をご紹介します。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.scmp.com/news/china/military/article/3379795/china-worlds-factory-can-it-put-more-industrial-might-military-use",
-      "region": "china",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-31T03:00:15.000Z",
-      "originalTitle": "China is the world’s factory. Can it put more of that industrial might to military use?",
-      "title": "中国は世界の工場です。その産業力をさらに軍事利用できるだろうか？",
-      "summary": "中国トップの国防技術大学は、より多くの軍事研究を研究室から生産に移すという中国政府の呼びかけに応えることを目的とした新しい会議で、将来の製造業者や投資家に100以上のイノベーションを披露した。の",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-31T02:56:38.000Z",
-      "originalTitle": "‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy",
-      "title": "「90マイル」：ケネディ以来、大統領はキューバの親密さを呼び起こしてきた",
-      "summary": "これは外交だけでなく距離の尺度でもあり、キューバの指導者たちを圧迫したり、彼らに手を差し伸べたりする理由とみている人もいる。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.channelnewsasia.com/east-asia/nvidia-taiwan-investment-headquarters-office-jensen-huang-6744016",
-      "region": "sea",
-      "source": "CNA",
-      "publishedAt": "2026-12-31T02:45:30.000Z",
-      "originalTitle": "Nvidia deepens Taiwan presence with US$45 million office investment",
-      "title": "Nvidia、4,500万米ドルのオフィス投資で台湾でのプレゼンスを強化",
-      "summary": "同社の最高経営責任者（CEO）ジェンスン・ファン氏は以前、台湾はAI革命の中心地であり、半導体大手の同島への年間支出は1500億米ドルに達すると予想されていると述べた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.bangkokpost.com/world/3380155/new-us-congress-sets-trump-on-collision-course-with-democrats",
-      "region": "sea",
-      "source": "Bangkok Post",
-      "publishedAt": "2026-12-31T02:45:00.000Z",
-      "originalTitle": "New US Congress sets Trump on collision course with Democrats",
-      "title": "米国の新議会、トランプ氏が民主党と衝突コースに",
-      "summary": "ワシントン - ドナルド・トランプ米大統領は日曜日に民主党が議会を掌握し、大統領に復帰以来初めて自身の権力に対する継続的なチェックに直面し、対外紛争や国内紛争を巡る2年間の激しい対決を約束した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/tennis/musetti-downs-djokovic-to-win-lucrative-six-kings-slam-3018363",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2026-12-31T02:28:03.000Z",
-      "originalTitle": "Musetti downs Djokovic to win lucrative Six Kings Slam",
-      "title": "ムセッティがジョコビッチを破り、高額賞金となるシックス・キングス・スラムを制覇",
-      "summary": "ロレンソ・ムセッティはリヤドで開催されたシックス・キングス・スラムのエキシビション・トーナメントでノバク・ジョコビッチを破り優勝し、賞金600万ドルを獲得した。",
       "translationStatus": "translated"
     }
   ]
