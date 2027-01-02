@@ -1,7 +1,377 @@
 {
-  "updatedAt": "2027-01-02T06:21:48.777Z",
+  "updatedAt": "2027-01-02T18:26:05.626Z",
   "isSample": false,
   "articles": [
+    {
+      "url": "https://www.arabnews.com/world/wildfire-forces-evacuations-in-southern-spain-3018602",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2027-01-02T18:21:38.000Z",
+      "originalTitle": "Wildfire forces evacuations in southern Spain",
+      "title": "山火事によりスペイン南部で避難民が続出",
+      "summary": "スペイン南部の山火事では、強風により火災が拡大したため、居住地からの避難が発生した。ラゴスとルハルの住民は予防措置として避難した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/middle-east/trump-strikes-killed-irans-supreme-leader-mojtaba-khamenei-3018598",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2027-01-02T18:19:06.000Z",
+      "originalTitle": "Trump: Strikes killed Iran's supreme leader Mojtaba Khamenei",
+      "title": "トランプ大統領「ストライキでイラン最高指導者モジタバ・ハメネイ師死亡」",
+      "summary": "トランプ前大統領は、イランの最高指導者が最近の攻撃で殺害されたと主張したが、イラン政府はこの主張に反論した。この状況は、アラビア湾での報復行為に続いている。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/world/venezuelans-torn-between-hope-and-frustration-a-year-after-maduros-capture-3018601",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2027-01-02T18:15:11.000Z",
+      "originalTitle": "Venezuelans torn between hope and frustration a year after Maduro’s capture",
+      "title": "マドゥロ大統領拘束から1年、希望と挫折の間で引き裂かれるベネズエラ人",
+      "summary": "カラカス：米軍作戦によりニコラス・マドゥロ大統領が追放され、拘束されてから1年が経ったが、何百万人ものベネズエラ人が今も望んでいた変化を待っている。それは、長期にわたる停電の終結、生活できる賃金と年金、そして生活の安定である。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/middle-east/lebanon-fears-hezbollah-could-drag-country-into-another-regional-war-3018600",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2027-01-02T18:13:17.000Z",
+      "originalTitle": "Lebanon fears Hezbollah could drag country into another regional war",
+      "title": "レバノン、ヒズボラが国を新たな地域戦争に引きずり込む可能性を懸念",
+      "summary": "ベイルート：土曜日、イスラエルの無人機がレバノン領空、特にベイルートの南郊外での低空飛行を強化したが、これは米国とイスラエルの対イラン軍事作戦と時を同じくし、ヒズボラの攻撃による懸念が高まったものである。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.nytimes.com/2027/01/02/us/rose-parade-california-storms.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2027-01-02T18:09:07.000Z",
+      "originalTitle": "Tournament of Roses Parade Kicks Off a Day Late, but Under Sunny Skies",
+      "title": "トーナメント・オブ・ローゼズのパレードは1日遅れながらも晴天の下で開幕",
+      "summary": "南カリフォルニアに集中豪雨と洪水をもたらした嵐により、伝統的に元旦に行われるパレードの延期を余儀なくされた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-02T18:05:07.000Z",
+      "originalTitle": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
+      "title": "モジタバ・ハメネイ師：イラン最高指導者トランプ氏、米国とイスラエルによって「殺害された」と主張",
+      "summary": "ドナルド・トランプ米大統領がイラン最高指導者がストライキで死亡したと発表した後、イランはまだ同最高指導者の死亡を確認していない。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/india-walks-diplomatic-tightrope-as-pm-seeks-restraint-safety-of-indians/articleshow/137256153.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2027-01-02T18:00:26.000Z",
+      "originalTitle": "India walks diplomatic tightrope as PM seeks restraint, safety of Indians",
+      "title": "首相が自制とインド国民の安全を求める中、インドは外交綱渡り",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-02T17:55:42.000Z",
+      "originalTitle": "Trump claims Iran’s supreme leader Mojtaba Khamenei killed in strikes",
+      "title": "トランプ大統領、イラン最高指導者モジタバ・ハメネイ師が空爆で殺害されたと主張",
+      "summary": "イランは死亡を確認していない。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/centre-frames-quality-and-safety-standard-for-school-shoes/article71883805.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2027-01-02T17:54:53.000Z",
+      "originalTitle": "Centre frames quality and safety standard for school shoes",
+      "title": "学生靴のセンターフレームの品質と安全基準",
+      "summary": "同省は「学校靴は毎日数時間履かれるため、その耐久性、快適さ、安全性が子どもの福祉と消費者保護にとって重要な考慮事項となっている」と述べた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/what-the-new-congress-means-for-donald-trump?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-02T17:49:02.000Z",
+      "originalTitle": "What the new Congress means for Donald Trump",
+      "title": "ドナルド・トランプにとって新しい議会が意味するもの",
+      "summary": "アルジャジーラのアーメド・ゴネイム氏は、新しい米国議会がドナルド・トランプ大統領の最後の2年間の任期をどのように変える可能性があるかを説明する。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.arabnews.com/middle-east/us-negotiating-with-bombs-as-trump-seeks-total-victory-over-iran-3018597",
+      "region": "mideast",
+      "source": "Arab News",
+      "publishedAt": "2027-01-02T17:36:18.000Z",
+      "originalTitle": "US 'negotiating with bombs' as Trump seeks total victory over Iran",
+      "title": "トランプ大統領がイランに対する完全な勝利を目指す中、米国は「爆弾を使って交渉」",
+      "summary": "パームビーチ、米国：ドナルド・トランプ大統領は土曜日、イランにおける米国とイスラエルの新たな爆撃作戦はイラン軍を破壊し「完全な勝利」をもたらすことを目的としていると述べた。 「イランの軍事力を破壊するまで米軍は活動を続けるだろう」",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/bihar/bihar-cm-samrat-choudhary-makes-u-turn-orders-35-reservation-for-women-in-government-jobs-to-be-left-unchanged/article71883957.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2027-01-02T17:33:52.000Z",
+      "originalTitle": "Bihar CM Samrat Choudhary makes U-turn, orders 35% reservation for women in government jobs to be left unchanged",
+      "title": "ビハール州CMサムラット・チョーダリー氏がＵターン、政府職に就く女性の35％確保を据え置くよう命令",
+      "summary": "これに先立ち、ビハール州首相は女性専用の空席を男性候補者で埋める提案を承認していた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-sir-650-duplicate-triplicate-entries-in-rajendranagar-constituency-cast-a-shadow-over-the-entire-process/article71883522.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2027-01-02T17:32:27.000Z",
+      "originalTitle": "Telangana SIR: 650 duplicate & triplicate entries in Rajendranagar constituency cast a shadow over the entire process",
+      "title": "Telangana SIR: ラジェンドラナガル選挙区での 650 件の重複および三重のエントリーがプロセス全体に影を落とす",
+      "summary": "TPCCは、ラジェンドラナガルだけで重複した名前の13件を含む650件の繰り返し記載を引用し、列挙、検証、ソフトウェア精査に欠陥があったと主張し、独立した調査と説明責任を求めている。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/opinions/2027/1/2/trumps-strategy-for-the-third-phase-of-the-iran-war?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-02T17:28:48.000Z",
+      "originalTitle": "Trump’s strategy for the third phase of the Iran war",
+      "title": "トランプ大統領のイラン戦争第3段階戦略",
+      "summary": "米国大統領はイランでの仕事を終わらせなければならないことを承知しており、民主党が大統領を止めるのは難しいかもしれない。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/karnataka/pm-modi-distributes-71000-appointment-letters-says-pm-vbry-created-50-lakh-jobs/article71884470.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2027-01-02T17:28:04.000Z",
+      "originalTitle": "PM Modi distributes 71,000 appointment letters, says PM-VBRY created 50 lakh jobs",
+      "title": "モディ首相、71,000通の任命書を配布、PM-VBRYが500万の雇用を創出したと発表",
+      "summary": "首相は、任命状を受け取った人の中には2万人以上の女性が含まれていると述べた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/forecast-of-fresh-snowfall-causes-panic-in-gurez-stranded-locals-urge-govt-to-intensify-evacuation/article71884351.ece",
+      "region": "india",
+      "source": "The Hindu",
+      "publishedAt": "2027-01-02T17:25:37.000Z",
+      "originalTitle": "Forecast of fresh snowfall causes panic in Gurez; stranded locals urge govt. to intensify evacuation",
+      "title": "新雪の予報でグレズはパニックに陥る。足止めされた地元住民が政府に要請。避難を強化する",
+      "summary": "ニティヤナンド・ライ内務大臣はシュリーナガルでのハイレベル会合に出席し、「気象混乱を考慮した避難計画の作成と実行」を呼びかけた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/white-house-dismisses-claims-cuba-poses-a-small-threat-to-us?traffic_source=rss",
+      "region": "mideast",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-02T17:24:46.000Z",
+      "originalTitle": "White House dismisses claims Cuba poses a ‘small’ threat to US",
+      "title": "ホワイトハウス、キューバが米国にとって「小さな」脅威となっている主張を却下",
+      "summary": "ホワイトハウスのマイク・ウォルツ報道官は、ドナルド・トランプ大統領が「無人機と海洋の脅威」を理由にキューバに対して行動したと述べた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/army-led-multi-agency-rescue-operations-intensify-in-avalanche-hit-gurez-181-evacuated-in-24hrs/articleshow/137253823.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2027-01-02T16:35:33.000Z",
+      "originalTitle": "Army-led multi-agency rescue operations intensify in avalanche-hit Gurez, 181 evacuated in 24hrs",
+      "title": "雪崩に見舞われたグレズで軍主導の複数機関による救助活動が強化、24時間で181人が避難",
+      "summary": "土曜日、ジャンムー・カシミール各地で降雪に伴う雪崩により84人が死亡し、救助隊は民間人181人を避難させた。死者のほとんどは統制ライン近くのグレズの村で発生しており、72人が死亡、10人が行方不明となっている。腕",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.euronews.com/2027/01/02/french-and-italian-warships-head-to-cyprus-after-iran-strikes",
+      "region": "eu",
+      "source": "Euronews",
+      "publishedAt": "2027-01-02T16:16:01.000Z",
+      "originalTitle": "French and Italian warships head to Cyprus after Iran strikes",
+      "title": "イラン攻撃後、フランスとイタリアの軍艦がキプロスへ向かう",
+      "summary": "この動きは、米国とイスラエルによるイランへの共同攻撃後の拡大拡大への懸念の中で行われた。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/sanatan-in-danger-akhilesh-alleges-239-seers-priests-killed-under-bjp-rule-in-up/articleshow/137253119.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2027-01-02T16:13:37.000Z",
+      "originalTitle": "'Sanatan in danger': Akhilesh alleges 239 seers, priests killed under BJP rule in UP",
+      "title": "「サナタンが危険にさらされている」：アキレシュ、インド人民党の統治下で239人の聖見者と司祭が殺害されたと主張",
+      "summary": "アキレシュ・ヤダフは、BJPの10年間の統治中にウッタル・プラデーシュ州で239人の聖見者と司祭が殺害されたと主張した。同党は、その数字はメディア報道と現場での検証に基づいていると述べたが、特定の情報源は明らかにしなかった。プレゼンテーション",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/amid-defections-aap-rewards-ticket-denied-mlas-with-key-punjab-party-positions/articleshow/137252935.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2027-01-02T15:44:47.000Z",
+      "originalTitle": "Amid defections, AAP rewards ticket-denied MLAs with key Punjab party positions",
+      "title": "離反のさなか、AAPはチケットを拒否されたMLAにパンジャブ州の重要な党職で報奨金を与える",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3380134/trump-defends-iran-strikes-boasts-about-greenland-venezuela",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2027-01-02T14:51:11.000Z",
+      "originalTitle": "Trump says Iran’s supreme leader is dead after latest US-Israel strikes",
+      "title": "トランプ大統領、最近の米国とイスラエルの攻撃を受けてイランの最高指導者が死亡したと発言",
+      "summary": "ドナルド・トランプ米大統領は土曜日、最近の米国とイスラエルの攻撃でイラン最高指導者モジタバ・ハメネイ師が多数の同国最高位の将軍らとともに殺害されたと述べた。ソーシャルメディアでの声明の中で、トランプ氏は",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/bjp-revamps-minority-morcha-announces-new-team-of-national-office-bearers/articleshow/137251402.cms",
+      "region": "india",
+      "source": "Times of India",
+      "publishedAt": "2027-01-02T14:45:08.000Z",
+      "originalTitle": "BJP revamps Minority Morcha, announces new team of national office-bearers",
+      "title": "BJP、マイノリティ・モルカを刷新、国家公務員の新チームを発表",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/military/article/3380082/beyond-us-golden-dome-what-chinas-reported-orbital-test-means-space-arms-race",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2027-01-02T14:00:34.000Z",
+      "originalTitle": "Beyond US’ Golden Dome: what China’s reported orbital test means for the space arms race",
+      "title": "米国のゴールデンドームを超えて：中国が報じた軌道実験が宇宙軍拡競争に何を意味するか",
+      "summary": "中国による宇宙配備型ミサイル防衛システムの実験報告は、大国間の戦略的競争の激化を浮き彫りにし、抑止力の計算を再構築し、宇宙での軍拡競争を激化させる可能性があるとアナリストらは指摘する。テストが行​​われます",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3380002/crypto-panic-uncrewed-stealth-fighter-g20s-hot-dresses-7-global-relations-reads",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2027-01-02T14:00:21.000Z",
+      "originalTitle": "Crypto panic, uncrewed stealth fighter, G20’s hot dresses: 7 global relations reads",
+      "title": "暗号通貨パニック、無人ステルス戦闘機、G20の注目のドレス: 7つの世界関係に関する読み物",
+      "summary": "過去数週間の国際関係をカバーする最も興味深く重要なニュース記事を 7 つ厳選しました。私たちのレポートをさらにご覧になりたい場合は、購読をご検討ください。 1. 論文の読み間違い、市場のパニック、そして",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379997/fury-over-cuba-attack-g20-rejection-china-currency-swap-7-latin-america-relations-reads",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2027-01-02T14:00:12.000Z",
+      "originalTitle": "Fury over Cuba attack, G20 rejection, China currency swap: 7 Latin America relations reads",
+      "title": "キューバ攻撃、G20拒否、中国通貨スワップに対する激怒：ラテンアメリカ関係に関する7つの読み物",
+      "summary": "過去数週間の中から、ラテンアメリカ関係を取り上げた最も興味深く重要なニュース記事を 7 つ厳選しました。私たちのレポートをさらにご覧になりたい場合は、購読をご検討ください。 1. トランプ大統領のキューバ攻撃の引き金",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/asia/bangladesh-clashes-dead-sheikh-hasina-6746266",
+      "region": "sea",
+      "source": "CNA",
+      "publishedAt": "2027-01-02T13:48:53.000Z",
+      "originalTitle": "Nine dead in Bangladesh clashes in ex-PM Hasina's home district",
+      "title": "バングラデシュ、ハシナ元首相の地元で衝突、９人死亡",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/east-asia/japan-snow-flights-affected-6746811",
+      "region": "sea",
+      "source": "CNA",
+      "publishedAt": "2027-01-02T13:17:47.000Z",
+      "originalTitle": "Heavy snowfall grounds more than 130 flights in Japan",
+      "title": "大雪で日本国内130便以上が着陸",
+      "summary": "",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/world/3380644/us-unleashes-10tonne-mother-of-all-bombs",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2027-01-02T12:45:00.000Z",
+      "originalTitle": "US unleashes 10-tonne ‘Mother of All Bombs’",
+      "title": "米国が10トンの「すべての爆弾の母」を発射",
+      "summary": "米国・イスラエルによるイスラム共和国に対する攻撃が再開される中、米国は土曜日、「あらゆる爆弾の母」と呼ばれる自国最大の非核兵器をイランに対して使用したことを確認した。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.scmp.com/news/china/military/article/3380128/what-mother-all-bombs-us-unleashes-massive-weapon-over-iranian-island",
+      "region": "china",
+      "source": "South China Morning Post",
+      "publishedAt": "2027-01-02T12:08:19.000Z",
+      "originalTitle": "What is the ‘mother of all bombs’? US unleashes massive weapon over Iranian island",
+      "title": "「すべての爆弾の母」とは何ですか？米国がイラン島上空に大型兵器を発射",
+      "summary": "米国は金曜日、イランに対する新たな攻撃の波として、保有している中で最も強力な非核爆弾――「あらゆる爆弾の母」（モアブ）と呼ばれる約10トンの爆弾――をイランの島に投下した。からキノコ雲が立ち上った",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/thailand/general/3380641/bus-operator-prepares-for-returnee-surge-to-bangkok",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2027-01-02T11:38:00.000Z",
+      "originalTitle": "Bus operator prepares for returnee surge to Bangkok",
+      "title": "バス運行会社、バンコクへの帰国者急増に備える",
+      "summary": "国営交通会社は、年末年始休暇後にバンコクに戻る乗客の急増に備えており、1月2日から5日まで毎日約10万人がバスで移動すると予想されている。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/world/3380637/air-spaces-closed-flights-diverted-in-mideast",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2027-01-02T11:30:00.000Z",
+      "originalTitle": "Air spaces closed, flights diverted in Mideast",
+      "title": "空域閉鎖、フライトは中東で目的地変更",
+      "summary": "米国とイスラエルによるイラン空爆の再開とイスラム国による報復により、土曜日、地域内外全域で空の旅が混乱した。タイ時間1月2日午後5時時点での航空旅行への影響をまとめたものです。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.euronews.com/2027/01/02/european-leaders-call-for-maximum-restraint-as-us-and-israel-resume-strikes-on-iran",
+      "region": "eu",
+      "source": "Euronews",
+      "publishedAt": "2027-01-02T11:21:41.000Z",
+      "originalTitle": "European leaders call for 'maximum restraint' as US and Israel resume strikes on Iran",
+      "title": "米国とイスラエルがイラン攻撃を再開する中、欧州首脳ら「最大限の自制」を呼び掛ける",
+      "summary": "ブリュッセルは世界のエネルギー安全保障と欧州産業に深刻な影響を与えると警告し、英国はロンドンがドナルド・トランプに軍事行動の代替案を検討するよう促したことを明らかにした。欧州の大手航空会社は運航を停止し、",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.bangkokpost.com/thailand/general/3380635/mideast-war-affecting-many-flights-in-thai-skies",
+      "region": "sea",
+      "source": "Bangkok Post",
+      "publishedAt": "2027-01-02T10:55:00.000Z",
+      "originalTitle": "Mideast war affecting many flights in Thai skies",
+      "title": "中東戦争でタイ空の多くの航空便に影響",
+      "summary": "運輸当局によると、激化する中東戦争により土曜日、タイ空を飛ぶ多くの便、特にプーケット空港発着の海外旅行客の便に影響が出た。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.nytimes.com/2027/01/02/us/politics/mail-ballots-trump-2026-midterms.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2027-01-02T10:01:30.000Z",
+      "originalTitle": "Trump Tried to Limit Voting by Mail. Voters Did Not Seem to Care.",
+      "title": "トランプ大統領は郵便投票を制限しようとした。有権者は気にしていないようだった。",
+      "summary": "2026年の中間選挙では約3,500万人の有権者が不在者投票を返送した。これは2022年の合計と同じペースだった。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.nytimes.com/2027/01/02/us/trump-accounts-parent-politics.html",
+      "region": "us",
+      "source": "The New York Times",
+      "publishedAt": "2027-01-02T10:01:20.000Z",
+      "originalTitle": "Trump Accounts Have Parents Balancing Their Wallets and Their Politics",
+      "title": "トランプ氏のアカウントでは、親が財布と政治のバランスを考えている",
+      "summary": "すでに資金が含まれているにもかかわらず、何百万ものトランプ口座が請求されていないままです。",
+      "translationStatus": "translated"
+    },
+    {
+      "url": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-eu-2092-rdf",
+      "region": "eu",
+      "source": "DW",
+      "publishedAt": "2027-01-02T08:52:00.000Z",
+      "originalTitle": "From asylum rules to citizenship: How Europe has changed for migrants",
+      "title": "亡命規則から市民権へ: 移民にとってヨーロッパはどう変わったか",
+      "summary": "ヨーロッパ全土で、誰が亡命を認められ、誰が送還され、誰が市民になれるかに関する規則が変化しつつある。 DWは、どこでどのような条件で移民を受け入れているのかを調査している。",
+      "translationStatus": "translated"
+    },
     {
       "url": "https://www.thehindu.com/news/national/telangana/telangana-ias-transfers-jan-2027-major-reshuffle-rv-karnan-is-new-md-of-hyderabad-water-board/article71882750.ece",
       "region": "india",
@@ -830,376 +1200,6 @@
       "originalTitle": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
       "title": "計画委員会、大晦日のマラソン会議でトランプ大統領の計画を前進させる",
       "summary": "国家首都計画委員会は、民主党が委員会の議席と議会の過半数を獲得する数日前に、国民の何時間もの反対にもかかわらず、トランプ大統領の建設計画を推進した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2027-01-01T09:17:05.000Z",
-      "originalTitle": "New year, new chapter",
-      "title": "新しい年、新しい章",
-      "summary": "今年の元旦に、StoryCorps は始まりに関する 2 つのストーリーを紹介します。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/west-bengal/wb-mine-blast-rescue-efforts-hit-fresh-hurdle-as-dewatering-exercise-halted/article71879033.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2027-01-01T06:54:15.000Z",
-      "originalTitle": "Bengal mine blast: Dewatering exercise resumes after halt over methane gas build-up",
-      "title": "ベンガル鉱山の爆発：メタンガスの蓄積により中止後、脱水訓練が再開",
-      "summary": "12月13日の爆発以来、合計320の地雷救助チームが出動した。別の当局者によると、現在、２つの救助チームが地下で活動しており、別の２チームが地上で待機しているという",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2027-01-01T06:52:50.000Z",
-      "originalTitle": "J&K avalanche LIVE updates: Eight Army teams reach avalanche-hit Gurez village after 10-hour trek; 107 rescued",
-      "title": "J&K 雪崩ライブ最新情報: 陸軍 8 チームが 10 時間のトレッキングを経て、雪崩に見舞われたグレズ村に到着。 107人が救出された",
-      "summary": "他に少なくとも26人が行方不明と報告されている。 12のJ&K地区に雪崩警報が発令されました",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/gurez-avalanche-jammu-and-kashmir-chief-minister-omar-abdullah-rescue-operations/article71879349.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2027-01-01T06:49:32.000Z",
-      "originalTitle": "Gurez avalanche: Heavy snowfall hampering rescue efforts, says J&K CM",
-      "title": "グレズ雪崩：大雪で救助活動が妨げられているとJ&K CMが語る",
-      "summary": "オマル・アブドラ首相は、政府は雪崩の下に埋もれた人々を救出し、負傷者を移動させようとしていると語った。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/lifestyle/hbos-harry-potter-is-a-magical-return-to-the-wizarding-world-3018384",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2027-01-01T06:49:00.000Z",
-      "originalTitle": "HBO’s ‘Harry Potter’ is a magical return to the wizarding world",
-      "title": "HBO の「ハリー・ポッター」は魔法の世界への魔法の帰還です",
-      "summary": "ドバイ：HBO の野心的な新しい「ハリー・ポッター」シリーズは、JK ローリングの本の魔法を取り戻すことに成功し、同時にそのクリエイターが世界最大のシリーズの 1 つに独自の特徴を加えることができました。各本に電子が与えられます",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/kerala/vigilance-summons-cpim-leader-pp-divya-in-corruption-case/article71879287.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2027-01-01T06:48:10.000Z",
-      "originalTitle": "Vigilance summons CPI(M) leader P.P. Divya in corruption case",
-      "title": "警戒はCPI(M)リーダーP.P.を召喚する。ディヴィヤ汚職事件",
-      "summary": "通知は1月4日に発行される。10月、内務大臣は、元カンヌール地区パンチャヤト大統領として、民間企業と1200万ルピーでモジュール式トイレの建設を契約するという、投資なしでのディヴィヤの決定について調査を命じた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/lifestyle/brad-pitt-charms-again-in-the-further-mis-adventures-of-cliff-booth-3018433",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2027-01-01T06:47:18.000Z",
-      "originalTitle": "Brad Pitt charms again in ‘The Further Mis-Adventures of Cliff Booth’",
-      "title": "ブラッド・ピット、『クリフ・ブースのさらなる失敗』で再び魅力を発揮",
-      "summary": "ドバイ：クエンティン・タランティーノ監督による2019年の60年代を舞台にしたコメディドラマ『ワンス・アポン・ア・タイム・イン・ハリウッド』の続編/スピンオフでは、ブラッド・ピットがスタントマンのクリフ・ブース役を再演する。タランティーノが脚本を書き、デヴィッド・フィンチャーが監督を務める。設定は8年後です",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/lifestyle/nahar-marzooq-repetition-of-elements-is-an-exercise-in-presence-3018435",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2027-01-01T06:45:45.000Z",
-      "originalTitle": "Nahar Marzooq: ‘Repetition of elements is an exercise in presence’",
-      "title": "ナハール・マルズーク: 「要素の反復は臨場感の訓練である」",
-      "summary": "リヤド：リヤドのギャラリー・ナイラにある2つの最も小さな絵画では、カーバ神殿が群衆の中心に座っており、全体が白、青、グレーの短い縦線で描かれている。孤立した数字は一つもありません。近くで見ると、明らかにブラシです",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/are-banks-open-or-closed-today-across-india-sbi-icici-hdfc-axis-pnb-rbi-holiday-list-january-1-2027/article71878911.ece",
-      "region": "india",
-      "source": "The Hindu",
-      "publishedAt": "2027-01-01T06:43:52.000Z",
-      "originalTitle": "Bank holiday today: Are banks open or closed on January 1?",
-      "title": "今日の銀行休業日: 1 月 1 日は銀行は営業していますか、それとも休業していますか?",
-      "summary": "銀行支店は 2027 年 1 月 1 日も 8 つの州で引き続き閉鎖されます。さらに読んでリストを確認してください。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/ncp-sp-chief-sharad-pawar-admitted-to-mumbai-hospital-for-follow-up-tests/articleshow/137217880.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2027-01-01T06:42:15.000Z",
-      "originalTitle": "NCP (SP) chief Sharad Pawar admitted to Mumbai hospital for follow-up tests",
-      "title": "NCP (SP) のシャラド・パワール長官が追跡検査のためムンバイの病院に入院",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/royalty-not-democracy-rjd-calls-bihar-cm-samrat-choudhary-nawab-over-luxury-convoy-upgrade/articleshow/137217583.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2027-01-01T06:26:33.000Z",
-      "originalTitle": "'Royalty, not democracy': RJD calls Bihar CM Samrat Choudhary 'nawab' over luxury convoy upgrade",
-      "title": "「民主主義ではなくロイヤルティ」：RJD、豪華護送船団アップグレードを巡りビハール州CMサムラット・チョードリー氏を「ナワブ」と呼ぶ",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/snape-went-gangster-ravi-kishan-became-a-meme-and-ai-fruits-found-love-the-internet-in-2026/articleshow/137173549.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2027-01-01T06:13:25.000Z",
-      "originalTitle": "Snape went gangster, Ravi Kishan became a meme, and AI fruits found love: The internet in 2026",
-      "title": "スネイプはギャングになり、ラヴィ・キシャンはミームになり、AI フルーツは愛を見つけた：2026 年のインターネット",
-      "summary": "「GTA VI」やバイラルなミームから、AI への執着、セレブのドラマ、世界を感動させた瞬間まで。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T06:02:08.000Z",
-      "originalTitle": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
-      "title": "16歳のセンセーション、J・J・ガブリエルがマン・ユナイテッド退団後、レアル・マドリードに加入",
-      "summary": "将来のスーパースターになる可能性があるガブリエルは、３部リーグでプレーするレアル・マドリードのリザーブチームに加わることが予想されている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T06:01:15.000Z",
-      "originalTitle": "Putin hails war effort as Russians wish for peace",
-      "title": "ロシア国民が平和を望む中、プーチン大統領は戦争努力を称賛",
-      "summary": "ロシアのウラジーミル・プーチン大統領はウクライナ戦争を支持した国民に感謝し、勝利を誓った。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-eu-2092-rdf",
-      "region": "eu",
-      "source": "DW",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "originalTitle": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
-      "title": "トルコ：プレッシャーにさらされているLGBTQ+コミュニティは2027年にはさらに悪化すると予想",
-      "summary": "今年はトルコのLGBTQ+の人々にとって厳しい年でした。活動家らは2027年に状況が悪化するのではないかと懸念しているが、抵抗には備えている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T05:59:38.000Z",
-      "originalTitle": "Photos: World welcomes 2027 with fireworks, music and tradition",
-      "title": "写真: 世界は花火、音楽、伝統で 2027 年を迎える",
-      "summary": "オークランドやシドニーから香港、イスタンブール、ベルリン、ロンドン、ニューヨークまで、人々は花火で 2027 年を歓迎しています。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T05:54:42.000Z",
-      "originalTitle": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
-      "title": "ウクライナのゼレンシキー大統領、ロシアに対して毅然とした態度を取るよう要請",
-      "summary": "ウクライナのウォロディミル・ゼレンシキー大統領はウクライナ国民に対し、ロシアの侵略との戦いを続けるよう呼び掛けた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.bangkokpost.com/world/3380386/beijing-vows-countermeasures-after-us-bans-chinese-car-sales",
-      "region": "sea",
-      "source": "Bangkok Post",
-      "publishedAt": "2027-01-01T05:54:00.000Z",
-      "originalTitle": "Beijing vows 'countermeasures' after US bans Chinese car sales",
-      "title": "米国が中国製自動車の販売を禁止したことを受け、中国政府は「対抗措置」を誓う",
-      "summary": "北京 - 中国は金曜日、米国政府が米国での自動車販売を禁止したことを受け、この動きを「卑劣」だと非難し、報復措置を講じると誓った。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high",
-      "region": "eu",
-      "source": "Euronews",
-      "publishedAt": "2027-01-01T05:53:23.000Z",
-      "originalTitle": "EU's Russian LNG ban marks historic break with Moscow but energy bills will remain high",
-      "title": "EUのロシアLNG禁止はロシアとの歴史的決別を示すも、エネルギー料金は高止まり",
-      "summary": "ロシアの液化天然ガス輸入に対するEUの禁止措置は1月1日に完全発効し、ロシアの対ウクライナ戦争にもかかわらず続いた有利な取引に終止符が打たれることになる。ただし、ヨーロッパの消費者はエネルギーの低下を期待すべきではありません。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/iaf-mobilises-helicopters-across-avalanche-hit-kashmir-and-ladakh-as-gurez-toll-mounts-videos/articleshow/137216781.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2027-01-01T05:52:04.000Z",
-      "originalTitle": "IAF mobilises helicopters across avalanche-hit Kashmir and Ladakh as Gurez toll mounts - videos",
-      "title": "グレズの通行料が増加する中、IAFが雪崩に見舞われたカシミールとラダックにヘリコプターを出動 - ビデオ",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.bangkokpost.com/world/3380389/indian-kashmir-avalanche-toll-at-30-at-least-26-still-missing",
-      "region": "sea",
-      "source": "Bangkok Post",
-      "publishedAt": "2027-01-01T05:45:00.000Z",
-      "originalTitle": "Indian Kashmir avalanche toll at 30, at least 26 still missing",
-      "title": "インド・カシミール雪崩被害者30人、少なくとも26人が行方不明",
-      "summary": "スリナガル — インド軍は金曜日、夜間活動した緊急救助チームが30人の遺体を回収したと発表したが、インド統治下のカシミール地方で雪崩に見舞われた村では依然として少なくとも26人の地元民が閉じ込められている恐れがあると発表した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.channelnewsasia.com/east-asia/us-chinese-car-sales-ban-beijing-countermeasures-6745651",
-      "region": "sea",
-      "source": "CNA",
-      "publishedAt": "2027-01-01T05:43:00.000Z",
-      "originalTitle": "Beijing vows 'countermeasures' after US bans Chinese car sales",
-      "title": "米国が中国製自動車の販売を禁止したことを受け、中国政府は「対抗措置」を誓う",
-      "summary": "ドナルド・トランプ米大統領は今週初め、少なくとも2042年まで国内市場での中国車の販売を禁止する法案に署名した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3018466",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2027-01-01T05:21:15.000Z",
-      "originalTitle": "Donald Trump says Iran strikes not imminent as Tehran seeks regional talks",
-      "title": "ドナルド・トランプ大統領、イランが地域協議を求める中、イラン攻撃は差し迫ったものではないと発言",
-      "summary": "ロイター通信が報じたところによると、ドナルド・トランプ米大統領は木曜日、イラン攻撃に関して「差し迫った何もない」と述べ、一方イラン政府は地域諸国との協議を主催する計画だと述べた。ロイター通信は、エネルギー価格が5倍以上上昇したと報じた。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.bangkokpost.com/thailand/general/3380379/seriously-harmful-levels-of-smog-blanket-bangkok-19-provinces",
-      "region": "sea",
-      "source": "Bangkok Post",
-      "publishedAt": "2027-01-01T05:18:00.000Z",
-      "originalTitle": "Seriously harmful levels of smog blanket Bangkok, 19 provinces",
-      "title": "深刻な有害レベルのスモッグがバンコク、19の県を覆う",
-      "summary": "地理情報・宇宙技術開発局（G）によると、金曜日の朝、バンコクと19の県は赤色レベル（深刻な有害）のスモッグに覆われ、危険なレベルの超微細粉塵がタイの大部分を覆った。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
-      "region": "mideast",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T05:17:12.000Z",
-      "originalTitle": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
-      "title": "AI関連の雇用喪失への懸念が高まる中、テスラがヒューマノイドを披露",
-      "summary": "AI関連の雇用喪失に対する懸念が高まる中、テスラは人型ロボットを披露した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/india/please-respect-the-mark-of-namaz-on-my-forehead-sp-leader-azam-khan-defends-tilak-remark/articleshow/137216001.cms",
-      "region": "india",
-      "source": "Times of India",
-      "publishedAt": "2027-01-01T05:14:42.000Z",
-      "originalTitle": "'Please respect the mark of namaz on my forehead': SP leader Azam Khan defends 'tilak' remark",
-      "title": "「私の額にあるナマズの跡を尊重してください」：SPリーダーのアザム・カーンが「ティラック」発言を擁護",
-      "summary": "",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.bangkokpost.com/thailand/general/3380378/firework-blast-kills-tourist-injures-another-on-phuket-beach",
-      "region": "sea",
-      "source": "Bangkok Post",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "originalTitle": "Firework blast kills tourist, injures another on Phuket beach",
-      "title": "プーケットのビーチで花火の爆発で観光客死亡、負傷者も",
-      "summary": "プーケット - 元旦の金曜日早朝、この島州ムアン地区のカロンビーチで花火が爆発し、タイ人観光客が死亡した。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.scmp.com/news/china/politics/article/3379958/what-arts-body-chinas-first-lady-peng-liyuan-helps-lead",
-      "region": "china",
-      "source": "South China Morning Post",
-      "publishedAt": "2027-01-01T04:00:17.000Z",
-      "originalTitle": "What is the arts body China’s first lady Peng Liyuan helps lead?",
-      "title": "中国の彭麗媛夫人が主導する芸術団体とは何ですか?",
-      "summary": "先月、中国文学芸術サークル連盟（CFLAC）の最新全国大会後に参加者が踊る動画が中国のソーシャルメディアで拡散し、チン国以外ではほとんど知られていないこの組織に対する好奇心が新たになった",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2027-01-01T03:58:20.000Z",
-      "originalTitle": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
-      "title": "カリフォルニア州最高裁判所、死刑囚の釈放を求めるニューサムの要求を却下",
-      "summary": "この判決は、カリフォルニア州の死刑囚547人のうち約70パーセントが引き続き死刑判決を受けることを意味する。知事の要請により、異例の法廷劇が始まった。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.bangkokpost.com/world/3380377/the-same-or-worse-venezuelans-question-maduros-capture",
-      "region": "sea",
-      "source": "Bangkok Post",
-      "publishedAt": "2027-01-01T03:56:00.000Z",
-      "originalTitle": "'The same or worse': Venezuelans question Maduro's capture",
-      "title": "「同じかそれ以上」：ベネズエラ国民、マドゥロ氏拘束に疑問",
-      "summary": "カラカス - 石油会社や企業の幹部らが新たな投資機会に熱心に取り組む一方で、ベネズエラ国民は米国によるニコラス・マドゥロ大統領の追放から何か本当に良いものがもたらされたのか自問している。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2027-01-01T03:51:20.000Z",
-      "originalTitle": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
-      "title": "トランプ大統領がEPAを選択リー・ゼルディン長官が国連大使代理に就任",
-      "summary": "トランプ大統領はソーシャルメディアへの投稿で、ゼルディン氏が直ちに新しい役職に就くと述べた。彼は今後もEPAを率いていきます。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/31/us/politics/nancy-mace-ethics-report-housing-reimbursement.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2027-01-01T02:28:27.000Z",
-      "originalTitle": "Ethics Review Faults Nancy Mace Over Charges for Housing Expenses",
-      "title": "倫理審査でナンシー・メイス氏、住居費請求で違反",
-      "summary": "下院倫理委員会の報告書によると、彼女は当時婚約者とともに所有していたワシントンのタウンハウスの費用として、特別住宅基金に追加で1万1000ドルを請求していたという。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
-      "region": "us",
-      "source": "The New York Times",
-      "publishedAt": "2027-01-01T02:10:06.000Z",
-      "originalTitle": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
-      "title": "トランプ大統領がイランに対するエスカレーションを検討する中、一部の共和党議員はトランプ大統領にそうしないよう警告している",
-      "summary": "戦争は党内を分裂させており、中間選挙の大きな責任とみなされた。大統領の次の行動が不透明な中、再び緊張が高まっている。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379975/taiwan-question-and-tech-rivalry-test-us-china-ties-2027-wang-jisi-warns",
-      "region": "china",
-      "source": "South China Morning Post",
-      "publishedAt": "2027-01-01T02:00:35.000Z",
-      "originalTitle": "Taiwan question and tech rivalry to test US-China ties in 2027, Wang Jisi warns",
-      "title": "台湾問題と技術競争が2027年の米中関係を試すと王吉思氏が警告",
-      "summary": "2027年に米中関係が完全に逆転する可能性は低いが、摩擦と周期的な変動を避けるのは難しいだろうと、北京大学のベテラン学者、王吉思氏は予測する。 「安定は両国の指導者がどれだけ頻繁に会談するかだけで決まるわけではない」",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.arabnews.com/saudi-arabia/iraqi-prime-minister-performs-umrah-3018443",
-      "region": "mideast",
-      "source": "Arab News",
-      "publishedAt": "2027-01-01T00:44:16.000Z",
-      "originalTitle": "Iraqi prime minister performs Umrah",
-      "title": "イラク首相がウムラを奉納",
-      "summary": "リヤド：イラクのアリ・アル・ザイディ首相は木曜日、ウムラを行うためサウジアラビアを訪れた。メッカの大モスクで、イフラームの白い布を着たイラク指導者がウムラを完成させたとサウジ通信が金曜日に報じた。グランドMにて",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.sixthtone.com/news/1019460/Time%20Out:%20China%20Gives%20Parents%20More%20Control%20of%20Kids%E2%80%99%20Smartwatches",
-      "region": "china",
-      "source": "Sixth Tone",
-      "publishedAt": "2027-01-01T00:00:00.000Z",
-      "originalTitle": "Time Out: China Gives Parents More Control of Kids’ Smartwatches",
-      "title": "タイムアウト: 中国、保護者による子供用スマートウォッチの制御を強化",
-      "summary": "新しい規則では、広告、支払い、データ収集が制限される一方、AI を活用した機能にはより厳しい制限が課されます。",
-      "translationStatus": "translated"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-      "region": "us",
-      "source": "NPR News",
-      "publishedAt": "2026-12-31T23:16:36.000Z",
-      "originalTitle": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
-      "title": "連邦計画委員会、トランプ大統領のDCゴルフコース計画を承認も法的ハードルは残る",
-      "summary": "トランプ大統領に好意的な計画委員会は、大晦日の投票で7対4の投票で同氏のDCゴルフコース計画を承認した。しかし、物議を醸しているこのプロジェクトは依然として連邦判事によって阻止されている。",
       "translationStatus": "translated"
     }
   ]
